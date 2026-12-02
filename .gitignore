@@ -1,0 +1,27 @@
+node_modules
+dist
+.env*
+*.local
+
+# Firebase (cache do deploy)
+.firebase/
+# Claude Code: preferências locais
+.claude/settings.local.json
+*.tsbuildinfo
+
+# Permite o modelo de configuração (o .env* acima ignora o resto)
+!.env.example
+
+# Arquivos de trabalho locais (não vão para o GitHub)
+CLAUDE.local.md
+PLANO-VERSAO-PUBLICA.md
+CONFERIR.md
+ESTADO-ATUAL.md
+RAIOX-POR-AULA.md
+docs/HISTORICO.md
+
+# Nome do projeto Firebase de cada pessoa (criado pelo firebase use --add)
+.firebaserc
+
+# Guia de publicação (só deste PC)
+PUBLICAR.md

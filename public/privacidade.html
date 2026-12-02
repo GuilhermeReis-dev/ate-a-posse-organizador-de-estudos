@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade — Até a Posse</title>
+<style>
+  html { background: #08080a; }
+  body { margin: 0; background: #08080a; color: #e8e8ec; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 1.6rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 6px; color: #fff; }
+  p, li { margin: 8px 0; }
+  ul { padding-left: 22px; }
+  .data { color: #9a9aa6; font-size: .9rem; }
+  a { color: #8ab4ff; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de privacidade — Até a Posse</h1>
+  <p class="data">Atualizada em 02/12/2026</p>
+
+  <p>O Até a Posse é um app de ciclo de estudos que roda no seu navegador. Esta página explica, em palavras simples, quais dados ele guarda e onde.</p>
+
+  <h2>Quais dados o app guarda</h2>
+  <p>Só o que você mesmo cadastra e usa no app: matérias, aulas, registros de estudo, questões feitas e acertos, histórico, anotações e ajustes (tema, som, voz, data da prova etc.). O app começa vazio e não traz dado nenhum de ninguém.</p>
+
+  <h2>Onde os dados ficam</h2>
+  <ul>
+    <li><strong>No seu aparelho:</strong> uma cópia fica sempre no armazenamento do navegador (localStorage). Alguns itens ficam só no aparelho, como a música escolhida para o fim do bloco, o tema do aparelho e o cronômetro em andamento.</li>
+    <li><strong>Na nuvem, só se você entrar com Google:</strong> os dados do app são gravados no Firestore, o banco do Firebase ligado a este app, separados por conta (cada pessoa só tem a sua área). Sem entrar, nada sai do seu aparelho. Se o app estiver sem Firebase configurado, o login nem aparece e tudo fica só no aparelho.</li>
+  </ul>
+
+  <h2>O que o login com Google usa</h2>
+  <p>O login é feito pelo Firebase Authentication, numa janela do próprio Google. O app usa apenas a identificação da sua conta (um código interno e o e-mail, que aparece nos Ajustes para você saber em qual conta está). O app nunca vê a sua senha do Google.</p>
+
+  <h2>Anúncios, venda de dados e rastreamento</h2>
+  <p>O app não tem anúncios, não tem ferramentas de análise ou rastreamento (como Google Analytics) e não vende nem compartilha seus dados com ninguém. As únicas conversas com a internet são as do login Google e as do Firestore, quando você entra na sua conta.</p>
+
+  <h2>Como apagar seus dados</h2>
+  <ul>
+    <li><strong>No aparelho:</strong> ao apagar os dados da nuvem, escolha apagar também os dados deste aparelho. Ou apague os dados do site nas configurações do navegador (ou desinstale o app, se o instalou na tela inicial). Isso apaga a cópia local, a música e os ajustes daquele aparelho.</li>
+    <li><strong>Na nuvem:</strong> entre no app, vá em Ajustes e toque em "Apagar meus dados da nuvem". O app pede confirmação, apaga para sempre os seus dados guardados na nuvem e sai da sua conta. Depois ele pergunta se você quer apagar também os dados deste aparelho. Se preferir, também dá para pedir a remoção a quem mantém o Firebase usado pelo app (veja abaixo); quem instalou o próprio Firebase pode apagar os dados direto no console dele.</li>
+  </ul>
+
+  <h2>Quem instala o próprio Firebase</h2>
+  <p>O Até a Posse pode ser instalado com o seu próprio projeto Firebase (passo a passo no arquivo INSTALAR.md do projeto). Nesse caso, quem fez a instalação é a pessoa responsável pelos dados guardados naquele projeto, e deve cuidar das regras de acesso e do pedido de remoção de quem usa.</p>
+
+  <h2>Contato</h2>
+  <p>Dúvidas, suporte ou pedidos sobre os seus dados: <a href="mailto:suporteappciclodeestudo@gmail.com">suporteappciclodeestudo@gmail.com</a>. Se preferir, abra uma issue no repositório do projeto (a issue é pública: não escreva dados pessoais nela).</p>
+</main>
+</body>
+</html>

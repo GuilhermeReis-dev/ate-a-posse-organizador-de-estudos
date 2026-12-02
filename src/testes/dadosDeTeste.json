@@ -1,0 +1,7503 @@
+{
+ "materias": [
+  {
+   "id": "historia",
+   "nome": "História",
+   "abaRevisao": "História",
+   "abaGuerrilha": "História",
+   "modo": "leitura",
+   "aulas": [
+    {
+     "id": "00",
+     "rotulo": "Aula 00",
+     "tema": "Assunto da Aula 00",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 2.6,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 00",
+     "importado": {
+      "linha": 3
+     }
+    },
+    {
+     "id": "01",
+     "rotulo": "Aula 01",
+     "tema": "Assunto da Aula 01",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 4.56,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 01",
+     "importado": {
+      "linha": 4
+     }
+    },
+    {
+     "id": "02",
+     "rotulo": "Aula 02",
+     "tema": "Assunto da Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 10.3,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 02",
+     "importado": {
+      "linha": 5
+     }
+    },
+    {
+     "id": "03",
+     "rotulo": "Aula 03",
+     "tema": "Assunto da Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 2.12,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 03",
+     "importado": {
+      "linha": 6
+     }
+    },
+    {
+     "id": "04",
+     "rotulo": "Aula 04",
+     "tema": "Assunto da Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 7.24,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 04",
+     "importado": {
+      "linha": 7
+     }
+    },
+    {
+     "id": "05",
+     "rotulo": "Aula 05",
+     "tema": "Assunto da Aula 05",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 7.79,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 05",
+     "importado": {
+      "linha": 8
+     }
+    },
+    {
+     "id": "07",
+     "rotulo": "Aula 07",
+     "tema": "Assunto da Aula 07",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 0.42,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 07",
+     "importado": {
+      "linha": 9
+     }
+    },
+    {
+     "id": "08",
+     "rotulo": "Aula 08",
+     "tema": "Assunto da Aula 08",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.8,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 08",
+     "importado": {
+      "linha": 10
+     }
+    },
+    {
+     "id": "06",
+     "rotulo": "Aula 06",
+     "tema": "Assunto da Aula 06",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 0.79,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 06",
+     "importado": {
+      "linha": 11
+     }
+    },
+    {
+     "id": "09",
+     "rotulo": "Aula 09",
+     "tema": "Assunto da Aula 09",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 4.87,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 09",
+     "importado": {
+      "linha": 12
+     }
+    },
+    {
+     "id": "10",
+     "rotulo": "Aula 10",
+     "tema": "Assunto da Aula 10",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 2.37,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 10",
+     "importado": {
+      "linha": 13
+     }
+    },
+    {
+     "id": "12",
+     "rotulo": "Aula 12",
+     "tema": "Assunto da Aula 12",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.33,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "incidenciaConjunto": "12 e 13 (Grupo)",
+     "nomesTec": "Assunto TEC Aula 12",
+     "importado": {
+      "linha": 14
+     }
+    },
+    {
+     "id": "13",
+     "rotulo": "Aula 13",
+     "tema": "Assunto da Aula 13",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.33,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "incidenciaConjunto": "12 e 13 (Grupo)",
+     "nomesTec": "Assunto TEC Aula 13",
+     "importado": {
+      "linha": 15
+     }
+    },
+    {
+     "id": "11",
+     "rotulo": "Aula 11",
+     "tema": "Assunto da Aula 11",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 1.22,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 11",
+     "importado": {
+      "linha": 16
+     }
+    }
+   ],
+   "fila": [
+    {
+     "tipo": "aula",
+     "aulaId": "00"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "01"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "02"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "03"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "04"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "05"
+    },
+    {
+     "tipo": "fantasma",
+     "motivo": "Aula fora do edital: volta se o edital novo incluir"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "07"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "08"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "06"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "09"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "10"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "12"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "13"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "11"
+    }
+   ],
+   "sessaoAtual": null,
+   "ondeParei": {
+    "fase": "questoes",
+    "data": "2026-10-15",
+    "obs": "Tempo: 30 min"
+   },
+   "totalAulas": 13
+  },
+  {
+   "id": "portugues",
+   "nome": "Português",
+   "abaRevisao": "Português",
+   "abaGuerrilha": "Língua Portuguesa",
+   "modo": "leitura",
+   "aulas": [
+    {
+     "id": "00",
+     "rotulo": "Aula 00",
+     "tema": "Assunto da Aula 00",
+     "temQuestoes": false,
+     "baixaPrioridade": false,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "(somente PDF: sem questões no app)",
+     "importado": {
+      "linha": 3
+     }
+    },
+    {
+     "id": "01",
+     "rotulo": "Aula 01",
+     "tema": "Assunto da Aula 01",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 4.87,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 01",
+     "importado": {
+      "linha": 4
+     }
+    },
+    {
+     "id": "02",
+     "rotulo": "Aula 02",
+     "tema": "Assunto da Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 9.41,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 02",
+     "importado": {
+      "linha": 5
+     }
+    },
+    {
+     "id": "03",
+     "rotulo": "Aula 03",
+     "tema": "Assunto da Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 5.39,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 03",
+     "importado": {
+      "linha": 6
+     }
+    },
+    {
+     "id": "04",
+     "rotulo": "Aula 04",
+     "tema": "Assunto da Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 5.95,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 04",
+     "importado": {
+      "linha": 7
+     }
+    },
+    {
+     "id": "05",
+     "rotulo": "Aula 05",
+     "tema": "Assunto da Aula 05",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.36,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 05",
+     "importado": {
+      "linha": 8
+     }
+    },
+    {
+     "id": "06",
+     "rotulo": "Aula 06",
+     "tema": "Assunto da Aula 06",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 7.58,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 06",
+     "importado": {
+      "linha": 9
+     }
+    },
+    {
+     "id": "07",
+     "rotulo": "Aula 07",
+     "tema": "Assunto da Aula 07",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.14,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 07",
+     "importado": {
+      "linha": 10
+     }
+    },
+    {
+     "id": "08",
+     "rotulo": "Aula 08",
+     "tema": "Assunto da Aula 08",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 5.55,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 08",
+     "importado": {
+      "linha": 11
+     }
+    },
+    {
+     "id": "09",
+     "rotulo": "Aula 09",
+     "tema": "Assunto da Aula 09",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 9.52,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 09",
+     "importado": {
+      "linha": 12
+     }
+    },
+    {
+     "id": "10",
+     "rotulo": "Aula 10",
+     "tema": "Assunto da Aula 10",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 8.11,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 10",
+     "importado": {
+      "linha": 13
+     }
+    },
+    {
+     "id": "11",
+     "rotulo": "Aula 11",
+     "tema": "Assunto da Aula 11",
+     "temQuestoes": false,
+     "baixaPrioridade": false,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "(somente PDF: sem questões no app)",
+     "importado": {
+      "linha": 14
+     }
+    }
+   ],
+   "fila": [
+    {
+     "tipo": "aula",
+     "aulaId": "00"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "01"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "02"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "03"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "04"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "05"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "06"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "07"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "08"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "09"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "10"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "11"
+    }
+   ],
+   "sessaoAtual": null,
+   "ondeParei": {
+    "aulaId": "07",
+    "fase": "questoes",
+    "data": "2026-10-13",
+    "obs": "Tempo: 55 min"
+   },
+   "totalAulas": 11
+  },
+  {
+   "id": "raciocinio",
+   "nome": "Raciocínio Lógico",
+   "abaRevisao": "Raciocínio Lógico",
+   "abaGuerrilha": "Raciocínio Lógico",
+   "modo": "guerrilha",
+   "aulas": [
+    {
+     "id": "00+01",
+     "rotulo": "Aula 00 + 01",
+     "tema": "Assunto da Aula 00 + 01",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 2.15,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 00 + 01",
+     "importado": {
+      "linha": 3
+     }
+    },
+    {
+     "id": "02",
+     "rotulo": "Aula 02",
+     "tema": "Assunto da Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.79,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 02",
+     "importado": {
+      "linha": 4
+     }
+    },
+    {
+     "id": "03",
+     "rotulo": "Aula 03",
+     "tema": "Assunto da Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 5.08,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 03",
+     "importado": {
+      "linha": 5
+     }
+    },
+    {
+     "id": "04",
+     "rotulo": "Aula 04",
+     "tema": "Assunto da Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 4.12,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 04",
+     "importado": {
+      "linha": 6
+     }
+    },
+    {
+     "id": "06",
+     "rotulo": "Aula 06",
+     "tema": "Assunto da Aula 06",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.73,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 06",
+     "importado": {
+      "linha": 7,
+      "linhasPartes": {
+       "Associação de informações": 10
+      }
+     }
+    },
+    {
+     "id": "07",
+     "rotulo": "Aula 07",
+     "tema": "Assunto da Aula 07",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 13.24,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 07",
+     "importado": {
+      "linha": 8
+     }
+    },
+    {
+     "id": "08",
+     "rotulo": "Aula 08",
+     "tema": "Assunto da Aula 08",
+     "temQuestoes": false,
+     "baixaPrioridade": false,
+     "incidencia": 6.16,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 08",
+     "importado": {
+      "linha": 9
+     }
+    },
+    {
+     "id": "05",
+     "rotulo": "Aula 05",
+     "tema": "Assunto da Aula 05",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 3.31,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 05",
+     "importado": {
+      "linha": 11
+     }
+    }
+   ],
+   "fila": [
+    {
+     "tipo": "aula",
+     "aulaId": "00+01"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "02"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "03"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "04"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "06"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "07"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "08"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "05"
+    }
+   ],
+   "sessaoAtual": null,
+   "ondeParei": {
+    "fase": "questoes",
+    "data": "2026-10-09",
+    "obs": "Finalizada - Modo Revisão; tempo: 40 min"
+   },
+   "totalAulas": 10
+  },
+  {
+   "id": "matematica",
+   "nome": "Matemática",
+   "abaRevisao": "Matemática",
+   "abaGuerrilha": "Matemática",
+   "modo": "leitura",
+   "aulas": [
+    {
+     "id": "02",
+     "rotulo": "Aula 02",
+     "tema": "Assunto da Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.38,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 02",
+     "importado": {
+      "linha": 3
+     }
+    },
+    {
+     "id": "08",
+     "rotulo": "Aula 08",
+     "tema": "Assunto da Aula 08",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 12.02,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 08",
+     "importado": {
+      "linha": 4
+     }
+    },
+    {
+     "id": "04",
+     "rotulo": "Aula 04",
+     "tema": "Assunto da Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 4.09,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 04",
+     "importado": {
+      "linha": 5
+     }
+    },
+    {
+     "id": "05",
+     "rotulo": "Aula 05",
+     "tema": "Assunto da Aula 05",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.18,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 05",
+     "importado": {
+      "linha": 6
+     }
+    },
+    {
+     "id": "06",
+     "rotulo": "Aula 06",
+     "tema": "Assunto da Aula 06",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 06",
+     "importado": {
+      "linha": 7
+     }
+    },
+    {
+     "id": "07",
+     "rotulo": "Aula 07",
+     "tema": "Assunto da Aula 07",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 5.54,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 07",
+     "importado": {
+      "linha": 8
+     }
+    },
+    {
+     "id": "15",
+     "rotulo": "Aula 15",
+     "tema": "Assunto da Aula 15",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 11.25,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 15",
+     "importado": {
+      "linha": 9
+     }
+    },
+    {
+     "id": "16",
+     "rotulo": "Aula 16",
+     "tema": "Assunto da Aula 16",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 4.11,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 16",
+     "importado": {
+      "linha": 10
+     }
+    },
+    {
+     "id": "17",
+     "rotulo": "Aula 17",
+     "tema": "Assunto da Aula 17",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 3.89,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 17",
+     "importado": {
+      "linha": 11
+     }
+    },
+    {
+     "id": "18",
+     "rotulo": "Aula 18",
+     "tema": "Assunto da Aula 18",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 2.38,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 18",
+     "importado": {
+      "linha": 12
+     }
+    },
+    {
+     "id": "19",
+     "rotulo": "Aula 19",
+     "tema": "Assunto da Aula 19",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.7,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 19",
+     "importado": {
+      "linha": 13
+     }
+    },
+    {
+     "id": "14",
+     "rotulo": "Aula 14",
+     "tema": "Assunto da Aula 14",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 0.3,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 14",
+     "importado": {
+      "linha": 14
+     }
+    },
+    {
+     "id": "00",
+     "rotulo": "Aula 00",
+     "tema": "Assunto da Aula 00",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 2.98,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 00",
+     "importado": {
+      "linha": 15
+     }
+    },
+    {
+     "id": "13",
+     "rotulo": "Aula 13",
+     "tema": "Assunto da Aula 13",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 4.52,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 13",
+     "importado": {
+      "linha": 16
+     }
+    },
+    {
+     "id": "03",
+     "rotulo": "Aula 03",
+     "tema": "Assunto da Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 9.68,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 03",
+     "importado": {
+      "linha": 17
+     }
+    },
+    {
+     "id": "10",
+     "rotulo": "Aula 10",
+     "tema": "Assunto da Aula 10",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 7.64,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 10",
+     "importado": {
+      "linha": 18
+     }
+    },
+    {
+     "id": "01",
+     "rotulo": "Aula 01",
+     "tema": "Assunto da Aula 01",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 01",
+     "importado": {
+      "linha": 19
+     }
+    },
+    {
+     "id": "09",
+     "rotulo": "Aula 09",
+     "tema": "Assunto da Aula 09",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 09",
+     "importado": {
+      "linha": 20
+     }
+    },
+    {
+     "id": "11",
+     "rotulo": "Aula 11",
+     "tema": "Assunto da Aula 11",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 11",
+     "importado": {
+      "linha": 21
+     }
+    },
+    {
+     "id": "12",
+     "rotulo": "Aula 12",
+     "tema": "Assunto da Aula 12",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 12",
+     "importado": {
+      "linha": 22
+     }
+    }
+   ],
+   "fila": [
+    {
+     "tipo": "aula",
+     "aulaId": "02"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "08"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "04"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "05"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "06"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "07"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "15"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "16"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "17"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "18"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "19"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "14"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "00"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "13"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "03"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "10"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "01"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "09"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "11"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "12"
+    }
+   ],
+   "sessaoAtual": null,
+   "ondeParei": {
+    "aulaId": "04",
+    "fase": "leitura",
+    "paginaInicio": 7,
+    "data": "2026-10-08",
+    "obs": "Tempo: 45 min"
+   },
+   "totalAulas": 12
+  },
+  {
+   "id": "constitucional",
+   "nome": "D. Constitucional",
+   "abaRevisao": "D. Constitucional",
+   "abaGuerrilha": "Direito Constitucional",
+   "modo": "leitura",
+   "aulas": [
+    {
+     "id": "00",
+     "rotulo": "Aula 00",
+     "tema": "Assunto da Aula 00",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 00",
+     "importado": {
+      "linha": 3
+     }
+    },
+    {
+     "id": "01",
+     "rotulo": "Aula 01",
+     "tema": "Assunto da Aula 01",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 12.48,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 01",
+     "importado": {
+      "linha": 4
+     }
+    },
+    {
+     "id": "02",
+     "rotulo": "Aula 02",
+     "tema": "Assunto da Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 10.33,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 02",
+     "importado": {
+      "linha": 5
+     }
+    },
+    {
+     "id": "03",
+     "rotulo": "Aula 03",
+     "tema": "Assunto da Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.82,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 03",
+     "importado": {
+      "linha": 6
+     }
+    },
+    {
+     "id": "04",
+     "rotulo": "Aula 04",
+     "tema": "Assunto da Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.21,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 04",
+     "importado": {
+      "linha": 7
+     }
+    },
+    {
+     "id": "05",
+     "rotulo": "Aula 05",
+     "tema": "Assunto da Aula 05",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 4.72,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 05",
+     "importado": {
+      "linha": 8
+     }
+    },
+    {
+     "id": "06",
+     "rotulo": "Aula 06",
+     "tema": "Assunto da Aula 06",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 7.68,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 06",
+     "importado": {
+      "linha": 9
+     }
+    },
+    {
+     "id": "07",
+     "rotulo": "Aula 07",
+     "tema": "Assunto da Aula 07",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 07",
+     "importado": {
+      "linha": 10
+     }
+    },
+    {
+     "id": "08",
+     "rotulo": "Aula 08",
+     "tema": "Assunto da Aula 08",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.28,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 08",
+     "importado": {
+      "linha": 11
+     }
+    },
+    {
+     "id": "10",
+     "rotulo": "Aula 10",
+     "tema": "Assunto da Aula 10",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 13.0,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 10",
+     "importado": {
+      "linha": 12
+     }
+    },
+    {
+     "id": "09",
+     "rotulo": "Aula 09",
+     "tema": "Assunto da Aula 09",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 8.91,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 09",
+     "importado": {
+      "linha": 13
+     }
+    },
+    {
+     "id": "11",
+     "rotulo": "Aula 11",
+     "tema": "Assunto da Aula 11",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 8.1,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 11",
+     "importado": {
+      "linha": 14
+     }
+    },
+    {
+     "id": "12",
+     "rotulo": "Aula 12",
+     "tema": "Assunto da Aula 12",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 3.7,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 12",
+     "importado": {
+      "linha": 15
+     }
+    },
+    {
+     "id": "13",
+     "rotulo": "Aula 13",
+     "tema": "Assunto da Aula 13",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 9.45,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 13",
+     "importado": {
+      "linha": 16
+     }
+    },
+    {
+     "id": "14",
+     "rotulo": "Aula 14",
+     "tema": "Assunto da Aula 14",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 4.8,
+     "fonteA": "pdf",
+     "fonteRevisao": "pdf",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 14",
+     "importado": {
+      "linha": 17
+     }
+    }
+   ],
+   "fila": [
+    {
+     "tipo": "aula",
+     "aulaId": "00"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "01"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "02"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "03"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "04"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "05"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "06"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "07"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "08"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "10"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "09"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "11"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "12"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "13"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "14"
+    }
+   ],
+   "sessaoAtual": null,
+   "ondeParei": {
+    "aulaId": "11",
+    "fase": "leitura",
+    "data": "2026-10-17",
+    "obs": "Tempo: 65 min"
+   },
+   "totalAulas": 14
+  },
+  {
+   "id": "administrativo",
+   "nome": "D. Administrativo",
+   "abaRevisao": "D. Administrativo",
+   "abaGuerrilha": "Direito Administrativo",
+   "modo": "leitura",
+   "aulas": [
+    {
+     "id": "00+01",
+     "rotulo": "Aula 00 + 01",
+     "tema": "Assunto da Aula 00 + 01",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 11.33,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 3
+     }
+    },
+    {
+     "id": "02",
+     "rotulo": "Aula 02",
+     "tema": "Assunto da Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 12.31,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 4
+     }
+    },
+    {
+     "id": "03",
+     "rotulo": "Aula 03",
+     "tema": "Assunto da Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.13,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 5
+     }
+    },
+    {
+     "id": "04",
+     "rotulo": "Aula 04",
+     "tema": "Assunto da Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.5,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 6
+     }
+    },
+    {
+     "id": "05",
+     "rotulo": "Aula 05",
+     "tema": "Assunto da Aula 05",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 7.57,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 7
+     }
+    },
+    {
+     "id": "06",
+     "rotulo": "Aula 06",
+     "tema": "Assunto da Aula 06",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 12.18,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 8
+     }
+    },
+    {
+     "id": "07",
+     "rotulo": "Aula 07",
+     "tema": "Assunto da Aula 07",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 5.96,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 9
+     }
+    },
+    {
+     "id": "08",
+     "rotulo": "Aula 08",
+     "tema": "Assunto da Aula 08",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.21,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 10
+     }
+    },
+    {
+     "id": "09",
+     "rotulo": "Aula 09",
+     "tema": "Assunto da Aula 09",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 8.7,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 11
+     }
+    },
+    {
+     "id": "14",
+     "rotulo": "Aula 14",
+     "tema": "Assunto da Aula 14",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 12.43,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 12
+     }
+    },
+    {
+     "id": "18",
+     "rotulo": "Aula 18",
+     "tema": "Assunto da Aula 18",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 9.48,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 13
+     }
+    },
+    {
+     "id": "19",
+     "rotulo": "Aula 19",
+     "tema": "Assunto da Aula 19",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 7.26,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 14
+     }
+    },
+    {
+     "id": "15",
+     "rotulo": "Aula 15",
+     "tema": "Assunto da Aula 15",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.9,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 15
+     }
+    },
+    {
+     "id": "16",
+     "rotulo": "Aula 16",
+     "tema": "Assunto da Aula 16",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 4.19,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 16
+     }
+    },
+    {
+     "id": "17",
+     "rotulo": "Aula 17",
+     "tema": "Assunto da Aula 17",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 17
+     }
+    },
+    {
+     "id": "13",
+     "rotulo": "Aula 13",
+     "tema": "Assunto da Aula 13",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 18
+     }
+    },
+    {
+     "id": "11",
+     "rotulo": "Aula 11",
+     "tema": "Assunto da Aula 11",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 19
+     }
+    },
+    {
+     "id": "12",
+     "rotulo": "Aula 12",
+     "tema": "Assunto da Aula 12",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 20
+     }
+    },
+    {
+     "id": "10",
+     "rotulo": "Aula 10",
+     "tema": "Assunto da Aula 10",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "importado": {
+      "linha": 21
+     }
+    }
+   ],
+   "fila": [
+    {
+     "tipo": "aula",
+     "aulaId": "00+01"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "02"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "03"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "04"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "05"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "06"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "07"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "08"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "09"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "14"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "18"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "19"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "15"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "16"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "17"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "13"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "11"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "12"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "10"
+    }
+   ],
+   "sessaoAtual": null,
+   "ondeParei": {
+    "aulaId": "14",
+    "fase": "questoes",
+    "data": "2026-10-16",
+    "obs": "Tempo: 70 min"
+   },
+   "totalAulas": 15
+  },
+  {
+   "id": "geografia",
+   "nome": "Geografia",
+   "abaRevisao": "Geografia",
+   "abaGuerrilha": "Geografia",
+   "modo": "leitura",
+   "aulas": [
+    {
+     "id": "base-00",
+     "rotulo": "Aula 00",
+     "tema": "Assunto da Aula 00",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 3.92,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 00",
+     "importado": {
+      "linha": 3
+     }
+    },
+    {
+     "id": "base-01",
+     "rotulo": "Aula 01 (I e II)",
+     "tema": "Assunto da Aula 01 (I e II)",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "importado": {
+      "linha": 4
+     }
+    },
+    {
+     "id": "base-02",
+     "rotulo": "Aula 02 (I e II)",
+     "tema": "Assunto da Aula 02 (I e II)",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 3.09,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 02 (I e II)",
+     "importado": {
+      "linha": 5
+     }
+    },
+    {
+     "id": "base-04",
+     "rotulo": "Aula 04",
+     "tema": "Assunto da Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.28,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 04",
+     "importado": {
+      "linha": 6
+     }
+    },
+    {
+     "id": "base-03+14",
+     "rotulo": "Aula 03 + 14",
+     "tema": "Assunto da Aula 03 + 14",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 0.94,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 03 + 14",
+     "importado": {
+      "linha": 7
+     }
+    },
+    {
+     "id": "base-05",
+     "rotulo": "Aula 05",
+     "tema": "Assunto da Aula 05",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.32,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 05",
+     "importado": {
+      "linha": 8
+     }
+    },
+    {
+     "id": "base-13",
+     "rotulo": "Aula 13",
+     "tema": "Assunto da Aula 13",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 0.64,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 13",
+     "importado": {
+      "linha": 9
+     }
+    },
+    {
+     "id": "base-06",
+     "rotulo": "Aula 06",
+     "tema": "Assunto da Aula 06",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 3.44,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 06",
+     "importado": {
+      "linha": 10
+     }
+    },
+    {
+     "id": "base-16",
+     "rotulo": "Aula 16",
+     "tema": "Assunto da Aula 16",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 11.11,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 16",
+     "importado": {
+      "linha": 11
+     }
+    },
+    {
+     "id": "extra-00",
+     "rotulo": "Aula 00",
+     "tema": "Assunto da Aula 00",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 5.9,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Extra",
+     "nomesTec": "Assunto TEC Aula 00",
+     "importado": {
+      "linha": 12
+     }
+    },
+    {
+     "id": "extra-03",
+     "rotulo": "Aula 03",
+     "tema": "Assunto da Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.14,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Extra",
+     "nomesTec": "Assunto TEC Aula 03",
+     "importado": {
+      "linha": 13
+     }
+    },
+    {
+     "id": "extra-01",
+     "rotulo": "Aula 01",
+     "tema": "Assunto da Aula 01",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 4.58,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Extra",
+     "nomesTec": "Assunto TEC Aula 01",
+     "importado": {
+      "linha": 14
+     }
+    },
+    {
+     "id": "extra-02",
+     "rotulo": "Aula 02",
+     "tema": "Assunto da Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 5.7,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Extra",
+     "nomesTec": "Assunto TEC Aula 02",
+     "importado": {
+      "linha": 15
+     }
+    },
+    {
+     "id": "base-12",
+     "rotulo": "Aula 12",
+     "tema": "Assunto da Aula 12",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 12.31,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 12",
+     "importado": {
+      "linha": 16
+     }
+    },
+    {
+     "id": "base-23",
+     "rotulo": "Aula 23",
+     "tema": "Assunto da Aula 23",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 0.4,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 23",
+     "importado": {
+      "linha": 17
+     }
+    },
+    {
+     "id": "base-07",
+     "rotulo": "Aula 07",
+     "tema": "Assunto da Aula 07",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 11.28,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 07",
+     "importado": {
+      "linha": 18
+     }
+    },
+    {
+     "id": "base-09",
+     "rotulo": "Aula 09",
+     "tema": "Assunto da Aula 09",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 8.71,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 09",
+     "importado": {
+      "linha": 19
+     }
+    },
+    {
+     "id": "base-10",
+     "rotulo": "Aula 10",
+     "tema": "Assunto da Aula 10",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 10.31,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 10",
+     "importado": {
+      "linha": 20
+     }
+    },
+    {
+     "id": "base-28",
+     "rotulo": "Aula 28",
+     "tema": "Assunto da Aula 28",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 0.87,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 28",
+     "importado": {
+      "linha": 21
+     }
+    },
+    {
+     "id": "base-27",
+     "rotulo": "Aula 27",
+     "tema": "Assunto da Aula 27",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "importado": {
+      "linha": 22
+     }
+    },
+    {
+     "id": "base-29",
+     "rotulo": "Aula 29",
+     "tema": "Assunto da Aula 29",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 13.66,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 29",
+     "importado": {
+      "linha": 23
+     }
+    },
+    {
+     "id": "base-17",
+     "rotulo": "Aula 17",
+     "tema": "Assunto da Aula 17",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 11.84,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 17",
+     "importado": {
+      "linha": 24
+     }
+    },
+    {
+     "id": "extra-06",
+     "rotulo": "Aula 06",
+     "tema": "Assunto da Aula 06",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 0.66,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Extra",
+     "nomesTec": "Assunto TEC Aula 06",
+     "importado": {
+      "linha": 25
+     }
+    },
+    {
+     "id": "extra-04",
+     "rotulo": "Aula 04",
+     "tema": "Assunto da Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 9.01,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Extra",
+     "nomesTec": "Assunto TEC Aula 04",
+     "importado": {
+      "linha": 26
+     }
+    },
+    {
+     "id": "extra-07",
+     "rotulo": "Aula 07",
+     "tema": "Assunto da Aula 07",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 5.85,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Extra",
+     "nomesTec": "Assunto TEC Aula 07",
+     "importado": {
+      "linha": 27
+     }
+    },
+    {
+     "id": "base-15",
+     "rotulo": "Aula 15",
+     "tema": "Assunto da Aula 15",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 10.14,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 15",
+     "importado": {
+      "linha": 28
+     }
+    },
+    {
+     "id": "apro-01",
+     "rotulo": "Aula 01",
+     "tema": "Assunto da Aula 01",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 1.37,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Aprofundamento",
+     "nomesTec": "Assunto TEC Aula 01",
+     "importado": {
+      "linha": 29
+     }
+    },
+    {
+     "id": "apro-02",
+     "rotulo": "Aula 02",
+     "tema": "Assunto da Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 5.85,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Aprofundamento",
+     "nomesTec": "Assunto TEC Aula 02",
+     "importado": {
+      "linha": 30
+     }
+    },
+    {
+     "id": "apro-03",
+     "rotulo": "Aula 03",
+     "tema": "Assunto da Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 10.01,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Aprofundamento",
+     "nomesTec": "Assunto TEC Aula 03",
+     "importado": {
+      "linha": 31
+     }
+    },
+    {
+     "id": "base-08",
+     "rotulo": "Aula 08",
+     "tema": "Assunto da Aula 08",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 12.04,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 08",
+     "importado": {
+      "linha": 32
+     }
+    },
+    {
+     "id": "base-20",
+     "rotulo": "Aula 20",
+     "tema": "Assunto da Aula 20",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 8.67,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 20",
+     "importado": {
+      "linha": 33
+     }
+    },
+    {
+     "id": "base-11",
+     "rotulo": "Aula 11",
+     "tema": "Assunto da Aula 11",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 6.15,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 11",
+     "importado": {
+      "linha": 34
+     }
+    },
+    {
+     "id": "base-19",
+     "rotulo": "Aula 19",
+     "tema": "Assunto da Aula 19",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 9.18,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 19",
+     "importado": {
+      "linha": 35
+     }
+    },
+    {
+     "id": "base-21",
+     "rotulo": "Aula 21",
+     "tema": "Assunto da Aula 21",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 6.44,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 21",
+     "importado": {
+      "linha": 36
+     }
+    },
+    {
+     "id": "base-22",
+     "rotulo": "Aula 22",
+     "tema": "Assunto da Aula 22",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "importado": {
+      "linha": 37
+     }
+    },
+    {
+     "id": "base-24",
+     "rotulo": "Aula 24",
+     "tema": "Assunto da Aula 24",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 0.39,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 24",
+     "importado": {
+      "linha": 38
+     }
+    },
+    {
+     "id": "base-25",
+     "rotulo": "Aula 25",
+     "tema": "Assunto da Aula 25",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "importado": {
+      "linha": 39
+     }
+    },
+    {
+     "id": "base-26",
+     "rotulo": "Aula 26",
+     "tema": "Assunto da Aula 26",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "importado": {
+      "linha": 40
+     }
+    },
+    {
+     "id": "base-30",
+     "rotulo": "Aula 30",
+     "tema": "Assunto da Aula 30",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "importado": {
+      "linha": 41
+     }
+    },
+    {
+     "id": "base-31",
+     "rotulo": "Aula 31",
+     "tema": "Assunto da Aula 31",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": 10.72,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Base",
+     "nomesTec": "Assunto TEC Aula 31",
+     "importado": {
+      "linha": 42
+     }
+    },
+    {
+     "id": "extra-05",
+     "rotulo": "Aula 05",
+     "tema": "Assunto da Aula 05",
+     "temQuestoes": true,
+     "baixaPrioridade": true,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "curso": "Extra",
+     "importado": {
+      "linha": 43
+     }
+    }
+   ],
+   "fila": [
+    {
+     "tipo": "aula",
+     "aulaId": "base-00"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-01"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-02"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-04"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-03+14"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-05"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-13"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-06"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-16"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "extra-00"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "extra-03"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "extra-01"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "extra-02"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-12"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-23"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-07"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-09"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-10"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-28"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-27"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-29"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-17"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "extra-06"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "extra-04"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "extra-07"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-15"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "apro-01"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "apro-02"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "apro-03"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-08"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-20"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-11"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-19"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-21"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-22"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-24"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-25"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-26"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-30"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "base-31"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "extra-05"
+    }
+   ],
+   "sessaoAtual": null,
+   "ondeParei": {
+    "aulaId": "extra-01",
+    "fase": "questoes",
+    "data": "2026-10-14",
+    "obs": "bloco extra; tempo: 55 min"
+   },
+   "totalAulas": 22
+  },
+  {
+   "id": "penal",
+   "nome": "Direito Penal",
+   "abaRevisao": null,
+   "abaGuerrilha": "Direito Penal",
+   "modo": "leitura",
+   "aulas": [
+    {
+     "id": "00",
+     "rotulo": "Aula 00",
+     "tema": "Assunto da Aula 00",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 13.04,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 00"
+    },
+    {
+     "id": "01",
+     "rotulo": "Aula 01",
+     "tema": "Assunto da Aula 01",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 9.69,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 01"
+    },
+    {
+     "id": "02",
+     "rotulo": "Aula 02",
+     "tema": "Assunto da Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.79,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 02"
+    },
+    {
+     "id": "04",
+     "rotulo": "Aula 04",
+     "tema": "Assunto da Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 13.64,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 04"
+    },
+    {
+     "id": "07",
+     "rotulo": "Aula 07",
+     "tema": "Assunto da Aula 07",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 8.79,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 07"
+    },
+    {
+     "id": "08",
+     "rotulo": "Aula 08",
+     "tema": "Assunto da Aula 08",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.04,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 08"
+    },
+    {
+     "id": "03",
+     "rotulo": "Aula 03",
+     "tema": "Assunto da Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 11.74,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 03"
+    },
+    {
+     "id": "05",
+     "rotulo": "Aula 05",
+     "tema": "Assunto da Aula 05",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 10.82,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 05"
+    },
+    {
+     "id": "06",
+     "rotulo": "Aula 06",
+     "tema": "Assunto da Aula 06",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 7.82,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 06"
+    }
+   ],
+   "fila": [
+    {
+     "tipo": "aula",
+     "aulaId": "00"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "01"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "02"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "04"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "07"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "08"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "03"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "05"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "06"
+    }
+   ],
+   "sessaoAtual": null,
+   "ondeParei": null,
+   "totalAulas": 9
+  },
+  {
+   "id": "biologia",
+   "nome": "Biologia",
+   "abaRevisao": "Biologia",
+   "abaGuerrilha": "Biologia",
+   "modo": "leitura",
+   "aulas": [
+    {
+     "id": "I-0",
+     "rotulo": "Parte I - Aula 00",
+     "tema": "Assunto da Parte I - Aula 00",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 2.47,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Parte I - Aula 00"
+    },
+    {
+     "id": "I-1",
+     "rotulo": "Parte I - Aula 01",
+     "tema": "Assunto da Parte I - Aula 01",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 12.1,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Parte I - Aula 01"
+    },
+    {
+     "id": "I-2",
+     "rotulo": "Parte I - Aula 02",
+     "tema": "Assunto da Parte I - Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 3.14,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Parte I - Aula 02"
+    },
+    {
+     "id": "I-3",
+     "rotulo": "Parte I - Aula 03",
+     "tema": "Assunto da Parte I - Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 3.81,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Parte I - Aula 03"
+    },
+    {
+     "id": "I-4",
+     "rotulo": "Parte I - Aula 04",
+     "tema": "Assunto da Parte I - Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.54,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Parte I - Aula 04"
+    },
+    {
+     "id": "I-5",
+     "rotulo": "Parte I - Aula 05",
+     "tema": "Assunto da Parte I - Aula 05",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.11,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Parte I - Aula 05"
+    },
+    {
+     "id": "II-1",
+     "rotulo": "Parte II - Aula 01",
+     "tema": "Assunto da Parte II - Aula 01",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 12.46,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Parte II - Aula 01"
+    },
+    {
+     "id": "I-6",
+     "rotulo": "Parte I - Aula 06",
+     "tema": "Assunto da Parte I - Aula 06",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 11.41,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Parte I - Aula 06"
+    },
+    {
+     "id": "II-2",
+     "rotulo": "Parte II - Aula 02",
+     "tema": "Assunto da Parte II - Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 13.99,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Parte II - Aula 02"
+    },
+    {
+     "id": "II-3",
+     "rotulo": "Parte II - Aula 03",
+     "tema": "Assunto da Parte II - Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.97,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Parte II - Aula 03"
+    },
+    {
+     "id": "II-4",
+     "rotulo": "Parte II - Aula 04",
+     "tema": "Assunto da Parte II - Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 5.01,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Parte II - Aula 04"
+    },
+    {
+     "id": "I-7",
+     "rotulo": "Parte I - Aula 07",
+     "tema": "Assunto da Parte I - Aula 07",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 12.91,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Parte I - Aula 07"
+    }
+   ],
+   "fila": [
+    {
+     "tipo": "aula",
+     "aulaId": "I-0"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "I-1"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "I-2"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "I-3"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "I-4"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "I-5"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "II-1"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "I-6"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "II-2"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "II-3"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "II-4"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "I-7"
+    }
+   ],
+   "sessaoAtual": null,
+   "ondeParei": null,
+   "totalAulas": 12
+  },
+  {
+   "id": "etica",
+   "nome": "Ética",
+   "abaRevisao": null,
+   "abaGuerrilha": "Ética",
+   "modo": "leitura",
+   "aulas": [
+    {
+     "id": "00",
+     "rotulo": "Aula 00",
+     "tema": "Assunto da Aula 00",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 11.26,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 00"
+    },
+    {
+     "id": "01",
+     "rotulo": "Aula 01",
+     "tema": "Assunto da Aula 01",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 1.85,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 01"
+    },
+    {
+     "id": "02",
+     "rotulo": "Aula 02",
+     "tema": "Assunto da Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 3.7,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 02"
+    },
+    {
+     "id": "03",
+     "rotulo": "Aula 03",
+     "tema": "Assunto da Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 8.74,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 03"
+    },
+    {
+     "id": "04",
+     "rotulo": "Aula 04",
+     "tema": "Assunto da Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": null,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 04"
+    }
+   ],
+   "fila": [
+    {
+     "tipo": "aula",
+     "aulaId": "00"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "01"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "02"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "03"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "04"
+    }
+   ],
+   "sessaoAtual": null,
+   "ondeParei": null,
+   "totalAulas": 5
+  },
+  {
+   "id": "ti",
+   "nome": "Tecnologia da Informação",
+   "abaRevisao": null,
+   "abaGuerrilha": "Tecnologia da Informação",
+   "modo": "leitura",
+   "aulas": [
+    {
+     "id": "00",
+     "rotulo": "Aula 00",
+     "tema": "Assunto da Aula 00",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 4.83,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 00"
+    },
+    {
+     "id": "01",
+     "rotulo": "Aula 01",
+     "tema": "Assunto da Aula 01",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 11.73,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 01"
+    },
+    {
+     "id": "02",
+     "rotulo": "Aula 02",
+     "tema": "Assunto da Aula 02",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 7.33,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 02"
+    },
+    {
+     "id": "03",
+     "rotulo": "Aula 03",
+     "tema": "Assunto da Aula 03",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.03,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 03"
+    },
+    {
+     "id": "04",
+     "rotulo": "Aula 04",
+     "tema": "Assunto da Aula 04",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 6.77,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 04"
+    },
+    {
+     "id": "05",
+     "rotulo": "Aula 05",
+     "tema": "Assunto da Aula 05",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 5.93,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 05"
+    },
+    {
+     "id": "06",
+     "rotulo": "Aula 06",
+     "tema": "Assunto da Aula 06",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 11.32,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 06"
+    },
+    {
+     "id": "07",
+     "rotulo": "Aula 07",
+     "tema": "Assunto da Aula 07",
+     "temQuestoes": true,
+     "baixaPrioridade": false,
+     "incidencia": 7.2,
+     "fonteA": "pdf",
+     "fonteRevisao": "site",
+     "caderno": {
+      "existe": false
+     },
+     "nomesTec": "Assunto TEC Aula 07"
+    }
+   ],
+   "fila": [
+    {
+     "tipo": "aula",
+     "aulaId": "00"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "01"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "02"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "03"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "04"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "05"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "06"
+    },
+    {
+     "tipo": "aula",
+     "aulaId": "07"
+    }
+   ],
+   "sessaoAtual": null,
+   "ondeParei": null,
+   "totalAulas": 8
+  }
+ ],
+ "registros": [
+  {
+   "id": "imp-0001",
+   "materiaId": "historia",
+   "aulaId": "00",
+   "grupo": "A",
+   "feitas": 16,
+   "acertos": 11,
+   "data": "2026-09-26",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0002",
+   "materiaId": "historia",
+   "aulaId": "00",
+   "grupo": "B",
+   "feitas": 6,
+   "acertos": 3,
+   "data": "2026-09-26",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0003",
+   "materiaId": "historia",
+   "aulaId": "00",
+   "grupo": "C",
+   "feitas": 5,
+   "acertos": 4,
+   "data": "2026-09-26",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0004",
+   "materiaId": "historia",
+   "aulaId": "00",
+   "grupo": "D",
+   "feitas": 20,
+   "acertos": 20,
+   "data": "2026-09-26",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0005",
+   "materiaId": "historia",
+   "aulaId": "01",
+   "grupo": "A",
+   "feitas": 11,
+   "acertos": 7,
+   "data": "2026-09-26",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0006",
+   "materiaId": "historia",
+   "aulaId": "01",
+   "grupo": "B",
+   "feitas": 14,
+   "acertos": 9,
+   "data": "2026-09-26",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0007",
+   "materiaId": "historia",
+   "aulaId": "01",
+   "grupo": "C",
+   "feitas": 14,
+   "acertos": 8,
+   "data": "2026-09-27",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0008",
+   "materiaId": "historia",
+   "aulaId": "01",
+   "grupo": "D",
+   "feitas": 8,
+   "acertos": 5,
+   "data": "2026-09-27",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0009",
+   "materiaId": "historia",
+   "aulaId": "02",
+   "grupo": "A",
+   "feitas": 10,
+   "acertos": 4,
+   "data": "2026-09-27",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0010",
+   "materiaId": "historia",
+   "aulaId": "02",
+   "grupo": "B",
+   "feitas": 6,
+   "acertos": 4,
+   "data": "2026-09-27",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0011",
+   "materiaId": "historia",
+   "aulaId": "02",
+   "grupo": "C",
+   "feitas": 10,
+   "acertos": 10,
+   "data": "2026-09-27",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0012",
+   "materiaId": "historia",
+   "aulaId": "02",
+   "grupo": "D",
+   "feitas": 0,
+   "acertos": 0,
+   "data": "2026-09-28",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0013",
+   "materiaId": "historia",
+   "aulaId": "03",
+   "grupo": "A",
+   "feitas": 13,
+   "acertos": 6,
+   "data": "2026-09-28",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0014",
+   "materiaId": "historia",
+   "aulaId": "03",
+   "grupo": "B",
+   "feitas": 7,
+   "acertos": 7,
+   "data": "2026-09-28",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0015",
+   "materiaId": "historia",
+   "aulaId": "03",
+   "grupo": "C",
+   "feitas": 3,
+   "acertos": 3,
+   "data": "2026-09-28",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0016",
+   "materiaId": "historia",
+   "aulaId": "04",
+   "grupo": "A",
+   "feitas": 14,
+   "acertos": 10,
+   "data": "2026-09-28",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0017",
+   "materiaId": "historia",
+   "aulaId": "04",
+   "grupo": "B",
+   "feitas": 3,
+   "acertos": 2,
+   "data": "2026-09-28",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0018",
+   "materiaId": "historia",
+   "aulaId": "04",
+   "grupo": "C",
+   "feitas": 8,
+   "acertos": 3,
+   "data": "2026-09-29",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0019",
+   "materiaId": "historia",
+   "aulaId": "05",
+   "grupo": "A",
+   "feitas": 8,
+   "acertos": 8,
+   "data": "2026-09-29",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0020",
+   "materiaId": "historia",
+   "aulaId": "05",
+   "grupo": "B",
+   "feitas": 11,
+   "acertos": 11,
+   "data": "2026-09-29",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0021",
+   "materiaId": "historia",
+   "aulaId": "05",
+   "grupo": "C",
+   "feitas": 21,
+   "acertos": 20,
+   "data": "2026-09-29",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0022",
+   "materiaId": "historia",
+   "aulaId": "07",
+   "grupo": "A",
+   "feitas": 16,
+   "acertos": 13,
+   "data": "2026-09-29",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0023",
+   "materiaId": "historia",
+   "aulaId": "07",
+   "grupo": "B",
+   "feitas": 13,
+   "acertos": 10,
+   "data": "2026-09-30",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0024",
+   "materiaId": "historia",
+   "aulaId": "08",
+   "grupo": "A",
+   "feitas": 14,
+   "acertos": 11,
+   "data": "2026-09-30",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0025",
+   "materiaId": "historia",
+   "aulaId": "08",
+   "grupo": "B",
+   "feitas": 18,
+   "acertos": 15,
+   "data": "2026-09-30",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0026",
+   "materiaId": "historia",
+   "aulaId": "06",
+   "grupo": "A",
+   "feitas": 6,
+   "acertos": 4,
+   "data": "2026-09-30",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0027",
+   "materiaId": "historia",
+   "aulaId": "06",
+   "grupo": "B",
+   "feitas": 6,
+   "acertos": 4,
+   "data": "2026-09-30",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0028",
+   "materiaId": "historia",
+   "aulaId": "09",
+   "grupo": "A",
+   "feitas": 30,
+   "acertos": 19,
+   "data": "2026-09-30",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0029",
+   "materiaId": "historia",
+   "aulaId": "09",
+   "grupo": "B",
+   "feitas": 14,
+   "acertos": 8,
+   "data": "2026-10-01",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0030",
+   "materiaId": "historia",
+   "aulaId": "10",
+   "grupo": "A",
+   "feitas": 12,
+   "acertos": 8,
+   "data": "2026-10-01",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0031",
+   "materiaId": "portugues",
+   "aulaId": "01",
+   "grupo": "A",
+   "feitas": 27,
+   "acertos": 11,
+   "data": "2026-10-01",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0032",
+   "materiaId": "portugues",
+   "aulaId": "01",
+   "grupo": "B",
+   "feitas": 0,
+   "acertos": 0,
+   "data": "2026-10-01",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0033",
+   "materiaId": "portugues",
+   "aulaId": "01",
+   "grupo": "C",
+   "feitas": 0,
+   "acertos": 0,
+   "data": "2026-10-01",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0034",
+   "materiaId": "portugues",
+   "aulaId": "02",
+   "grupo": "A",
+   "feitas": 23,
+   "acertos": 11,
+   "data": "2026-10-02",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0035",
+   "materiaId": "portugues",
+   "aulaId": "02",
+   "grupo": "B",
+   "feitas": 21,
+   "acertos": 16,
+   "data": "2026-10-02",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0036",
+   "materiaId": "portugues",
+   "aulaId": "02",
+   "grupo": "C",
+   "feitas": 18,
+   "acertos": 18,
+   "data": "2026-10-02",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0037",
+   "materiaId": "portugues",
+   "aulaId": "03",
+   "grupo": "A",
+   "feitas": 11,
+   "acertos": 5,
+   "data": "2026-10-02",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0038",
+   "materiaId": "portugues",
+   "aulaId": "03",
+   "grupo": "B",
+   "feitas": 7,
+   "acertos": 2,
+   "data": "2026-10-02",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0039",
+   "materiaId": "portugues",
+   "aulaId": "03",
+   "grupo": "C",
+   "feitas": 3,
+   "acertos": 2,
+   "data": "2026-10-02",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0040",
+   "materiaId": "portugues",
+   "aulaId": "04",
+   "grupo": "A",
+   "feitas": 10,
+   "acertos": 5,
+   "data": "2026-10-03",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0041",
+   "materiaId": "portugues",
+   "aulaId": "04",
+   "grupo": "B",
+   "feitas": 11,
+   "acertos": 6,
+   "data": "2026-10-03",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0042",
+   "materiaId": "portugues",
+   "aulaId": "05",
+   "grupo": "A",
+   "feitas": 21,
+   "acertos": 18,
+   "data": "2026-10-03",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0043",
+   "materiaId": "portugues",
+   "aulaId": "05",
+   "grupo": "B",
+   "feitas": 7,
+   "acertos": 2,
+   "data": "2026-10-03",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0044",
+   "materiaId": "portugues",
+   "aulaId": "06",
+   "grupo": "A",
+   "feitas": 13,
+   "acertos": 6,
+   "data": "2026-10-03",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0045",
+   "materiaId": "raciocinio",
+   "aulaId": "00+01",
+   "grupo": "A",
+   "feitas": 28,
+   "acertos": 24,
+   "data": "2026-10-04",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0046",
+   "materiaId": "raciocinio",
+   "aulaId": "00+01",
+   "grupo": "B",
+   "feitas": 3,
+   "acertos": 1,
+   "data": "2026-10-04",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0047",
+   "materiaId": "raciocinio",
+   "aulaId": "00+01",
+   "grupo": "C",
+   "feitas": 3,
+   "acertos": 2,
+   "data": "2026-10-04",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0048",
+   "materiaId": "raciocinio",
+   "aulaId": "00+01",
+   "grupo": "D",
+   "feitas": 15,
+   "acertos": 6,
+   "data": "2026-10-04",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0049",
+   "materiaId": "raciocinio",
+   "aulaId": "02",
+   "grupo": "A",
+   "feitas": 23,
+   "acertos": 23,
+   "data": "2026-10-04",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0050",
+   "materiaId": "raciocinio",
+   "aulaId": "02",
+   "grupo": "B",
+   "feitas": 12,
+   "acertos": 5,
+   "data": "2026-10-04",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0051",
+   "materiaId": "raciocinio",
+   "aulaId": "02",
+   "grupo": "C",
+   "feitas": 0,
+   "acertos": 0,
+   "data": "2026-10-05",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0052",
+   "materiaId": "raciocinio",
+   "aulaId": "03",
+   "grupo": "A",
+   "feitas": 27,
+   "acertos": 16,
+   "data": "2026-10-05",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0053",
+   "materiaId": "raciocinio",
+   "aulaId": "03",
+   "grupo": "B",
+   "feitas": 5,
+   "acertos": 3,
+   "data": "2026-10-05",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0054",
+   "materiaId": "raciocinio",
+   "aulaId": "03",
+   "grupo": "C",
+   "feitas": 9,
+   "acertos": 6,
+   "data": "2026-10-05",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0055",
+   "materiaId": "raciocinio",
+   "aulaId": "04",
+   "grupo": "A",
+   "feitas": 4,
+   "acertos": 1,
+   "data": "2026-10-05",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0056",
+   "materiaId": "raciocinio",
+   "aulaId": "04",
+   "grupo": "B",
+   "feitas": 14,
+   "acertos": 11,
+   "data": "2026-10-06",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0057",
+   "materiaId": "raciocinio",
+   "aulaId": "04",
+   "grupo": "C",
+   "feitas": 11,
+   "acertos": 4,
+   "data": "2026-10-06",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0058",
+   "materiaId": "raciocinio",
+   "aulaId": "06",
+   "grupo": "A",
+   "feitas": 13,
+   "acertos": 13,
+   "data": "2026-10-06",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0059",
+   "materiaId": "raciocinio",
+   "aulaId": "06",
+   "grupo": "B",
+   "feitas": 4,
+   "acertos": 2,
+   "data": "2026-10-06",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0060",
+   "materiaId": "raciocinio",
+   "aulaId": "06",
+   "grupo": "C",
+   "feitas": 13,
+   "acertos": 8,
+   "data": "2026-10-06",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0061",
+   "materiaId": "raciocinio",
+   "aulaId": "07",
+   "grupo": "A",
+   "feitas": 13,
+   "acertos": 13,
+   "data": "2026-10-06",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0062",
+   "materiaId": "raciocinio",
+   "aulaId": "07",
+   "grupo": "B",
+   "feitas": 10,
+   "acertos": 10,
+   "data": "2026-10-07",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0063",
+   "materiaId": "raciocinio",
+   "aulaId": "07",
+   "grupo": "C",
+   "feitas": 10,
+   "acertos": 6,
+   "data": "2026-10-07",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0064",
+   "materiaId": "raciocinio",
+   "aulaId": "05",
+   "grupo": "A",
+   "feitas": 4,
+   "acertos": 2,
+   "data": "2026-10-07",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0065",
+   "materiaId": "raciocinio",
+   "aulaId": "05",
+   "grupo": "B",
+   "feitas": 0,
+   "acertos": 0,
+   "data": "2026-10-07",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0066",
+   "materiaId": "raciocinio",
+   "aulaId": "05",
+   "grupo": "C",
+   "feitas": null,
+   "acertos": null,
+   "data": "2026-10-07",
+   "origem": "importado",
+   "obs": "Verde, importado, sem números"
+  },
+  {
+   "id": "imp-0067",
+   "materiaId": "raciocinio",
+   "aulaId": "05",
+   "grupo": "D",
+   "feitas": null,
+   "acertos": null,
+   "data": "2026-10-08",
+   "origem": "importado",
+   "obs": "Verde, importado, sem números"
+  },
+  {
+   "id": "imp-0068",
+   "materiaId": "raciocinio",
+   "aulaId": "06",
+   "grupo": "A",
+   "feitas": 11,
+   "acertos": 11,
+   "data": "2026-10-08",
+   "origem": "importado",
+   "parte": "Parte 2"
+  },
+  {
+   "id": "imp-0069",
+   "materiaId": "raciocinio",
+   "aulaId": "06",
+   "grupo": "B",
+   "feitas": 12,
+   "acertos": 11,
+   "data": "2026-10-08",
+   "origem": "importado",
+   "parte": "Parte 2"
+  },
+  {
+   "id": "imp-0070",
+   "materiaId": "matematica",
+   "aulaId": "02",
+   "grupo": "A",
+   "feitas": 7,
+   "acertos": 3,
+   "data": "2026-10-08",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0071",
+   "materiaId": "matematica",
+   "aulaId": "02",
+   "grupo": "B",
+   "feitas": 14,
+   "acertos": 14,
+   "data": "2026-10-08",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0072",
+   "materiaId": "matematica",
+   "aulaId": "08",
+   "grupo": "A",
+   "feitas": 4,
+   "acertos": 1,
+   "data": "2026-10-08",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0073",
+   "materiaId": "matematica",
+   "aulaId": "04",
+   "grupo": "A",
+   "feitas": 3,
+   "acertos": 2,
+   "data": "2026-10-09",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0074",
+   "materiaId": "constitucional",
+   "aulaId": "00",
+   "grupo": "A",
+   "feitas": 28,
+   "acertos": 12,
+   "data": "2026-10-09",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0075",
+   "materiaId": "constitucional",
+   "aulaId": "00",
+   "grupo": "B",
+   "feitas": 9,
+   "acertos": 5,
+   "data": "2026-10-09",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0076",
+   "materiaId": "constitucional",
+   "aulaId": "00",
+   "grupo": "C",
+   "feitas": 23,
+   "acertos": 15,
+   "data": "2026-10-09",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0077",
+   "materiaId": "constitucional",
+   "aulaId": "00",
+   "grupo": "D",
+   "feitas": 13,
+   "acertos": 13,
+   "data": "2026-10-09",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0078",
+   "materiaId": "constitucional",
+   "aulaId": "01",
+   "grupo": "A",
+   "feitas": 12,
+   "acertos": 7,
+   "data": "2026-10-10",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0079",
+   "materiaId": "constitucional",
+   "aulaId": "01",
+   "grupo": "B",
+   "feitas": 4,
+   "acertos": 3,
+   "data": "2026-10-10",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0080",
+   "materiaId": "constitucional",
+   "aulaId": "01",
+   "grupo": "C",
+   "feitas": 9,
+   "acertos": 5,
+   "data": "2026-10-10",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0081",
+   "materiaId": "constitucional",
+   "aulaId": "01",
+   "grupo": "D",
+   "feitas": 26,
+   "acertos": 25,
+   "data": "2026-10-10",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0082",
+   "materiaId": "constitucional",
+   "aulaId": "02",
+   "grupo": "A",
+   "feitas": 10,
+   "acertos": 6,
+   "data": "2026-10-10",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0083",
+   "materiaId": "constitucional",
+   "aulaId": "02",
+   "grupo": "B",
+   "feitas": 9,
+   "acertos": 7,
+   "data": "2026-10-10",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0084",
+   "materiaId": "constitucional",
+   "aulaId": "02",
+   "grupo": "C",
+   "feitas": 11,
+   "acertos": 4,
+   "data": "2026-10-11",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0085",
+   "materiaId": "constitucional",
+   "aulaId": "02",
+   "grupo": "D",
+   "feitas": 9,
+   "acertos": 4,
+   "data": "2026-10-11",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0086",
+   "materiaId": "constitucional",
+   "aulaId": "03",
+   "grupo": "A",
+   "feitas": 21,
+   "acertos": 12,
+   "data": "2026-10-11",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0087",
+   "materiaId": "constitucional",
+   "aulaId": "03",
+   "grupo": "B",
+   "feitas": 11,
+   "acertos": 6,
+   "data": "2026-10-11",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0088",
+   "materiaId": "constitucional",
+   "aulaId": "03",
+   "grupo": "C",
+   "feitas": 4,
+   "acertos": 1,
+   "data": "2026-10-11",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0089",
+   "materiaId": "constitucional",
+   "aulaId": "04",
+   "grupo": "A",
+   "feitas": 26,
+   "acertos": 11,
+   "data": "2026-10-12",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0090",
+   "materiaId": "constitucional",
+   "aulaId": "04",
+   "grupo": "B",
+   "feitas": 20,
+   "acertos": 9,
+   "data": "2026-10-12",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0091",
+   "materiaId": "constitucional",
+   "aulaId": "04",
+   "grupo": "C",
+   "feitas": 7,
+   "acertos": 4,
+   "data": "2026-10-12",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0092",
+   "materiaId": "constitucional",
+   "aulaId": "05",
+   "grupo": "A",
+   "feitas": 25,
+   "acertos": 22,
+   "data": "2026-10-12",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0093",
+   "materiaId": "constitucional",
+   "aulaId": "05",
+   "grupo": "B",
+   "feitas": 6,
+   "acertos": 2,
+   "data": "2026-10-12",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0094",
+   "materiaId": "constitucional",
+   "aulaId": "05",
+   "grupo": "C",
+   "feitas": 14,
+   "acertos": 9,
+   "data": "2026-10-12",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0095",
+   "materiaId": "constitucional",
+   "aulaId": "06",
+   "grupo": "A",
+   "feitas": 11,
+   "acertos": 4,
+   "data": "2026-10-13",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0096",
+   "materiaId": "constitucional",
+   "aulaId": "06",
+   "grupo": "B",
+   "feitas": 4,
+   "acertos": 3,
+   "data": "2026-10-13",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0097",
+   "materiaId": "constitucional",
+   "aulaId": "06",
+   "grupo": "C",
+   "feitas": 18,
+   "acertos": 15,
+   "data": "2026-10-13",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0098",
+   "materiaId": "constitucional",
+   "aulaId": "07",
+   "grupo": "A",
+   "feitas": 13,
+   "acertos": 11,
+   "data": "2026-10-13",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0099",
+   "materiaId": "constitucional",
+   "aulaId": "07",
+   "grupo": "B",
+   "feitas": 11,
+   "acertos": 6,
+   "data": "2026-10-13",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0100",
+   "materiaId": "constitucional",
+   "aulaId": "08",
+   "grupo": "A",
+   "feitas": 3,
+   "acertos": 3,
+   "data": "2026-10-14",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0101",
+   "materiaId": "constitucional",
+   "aulaId": "08",
+   "grupo": "B",
+   "feitas": 12,
+   "acertos": 11,
+   "data": "2026-10-14",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0102",
+   "materiaId": "constitucional",
+   "aulaId": "10",
+   "grupo": "A",
+   "feitas": 12,
+   "acertos": 9,
+   "data": "2026-10-14",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0103",
+   "materiaId": "constitucional",
+   "aulaId": "10",
+   "grupo": "B",
+   "feitas": 14,
+   "acertos": 14,
+   "data": "2026-10-14",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0104",
+   "materiaId": "constitucional",
+   "aulaId": "09",
+   "grupo": "A",
+   "feitas": 12,
+   "acertos": 5,
+   "data": "2026-10-14",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0105",
+   "materiaId": "administrativo",
+   "aulaId": "00+01",
+   "grupo": "A",
+   "feitas": 30,
+   "acertos": 12,
+   "data": "2026-10-14",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0106",
+   "materiaId": "administrativo",
+   "aulaId": "00+01",
+   "grupo": "B",
+   "feitas": 17,
+   "acertos": 12,
+   "data": "2026-10-15",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0107",
+   "materiaId": "administrativo",
+   "aulaId": "00+01",
+   "grupo": "C",
+   "feitas": 20,
+   "acertos": 17,
+   "data": "2026-10-15",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0108",
+   "materiaId": "administrativo",
+   "aulaId": "00+01",
+   "grupo": "D",
+   "feitas": 4,
+   "acertos": 3,
+   "data": "2026-10-15",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0109",
+   "materiaId": "administrativo",
+   "aulaId": "02",
+   "grupo": "A",
+   "feitas": 6,
+   "acertos": 3,
+   "data": "2026-10-15",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0110",
+   "materiaId": "administrativo",
+   "aulaId": "02",
+   "grupo": "B",
+   "feitas": 3,
+   "acertos": 2,
+   "data": "2026-10-15",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0111",
+   "materiaId": "administrativo",
+   "aulaId": "02",
+   "grupo": "C",
+   "feitas": 5,
+   "acertos": 3,
+   "data": "2026-10-16",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0112",
+   "materiaId": "administrativo",
+   "aulaId": "03",
+   "grupo": "A",
+   "feitas": 21,
+   "acertos": 18,
+   "data": "2026-10-16",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0113",
+   "materiaId": "administrativo",
+   "aulaId": "03",
+   "grupo": "B",
+   "feitas": 22,
+   "acertos": 15,
+   "data": "2026-10-16",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0114",
+   "materiaId": "administrativo",
+   "aulaId": "03",
+   "grupo": "C",
+   "feitas": 27,
+   "acertos": 11,
+   "data": "2026-10-16",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0115",
+   "materiaId": "administrativo",
+   "aulaId": "04",
+   "grupo": "A",
+   "feitas": 12,
+   "acertos": 7,
+   "data": "2026-10-16",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0116",
+   "materiaId": "administrativo",
+   "aulaId": "04",
+   "grupo": "B",
+   "feitas": 12,
+   "acertos": 10,
+   "data": "2026-10-16",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0117",
+   "materiaId": "administrativo",
+   "aulaId": "04",
+   "grupo": "C",
+   "feitas": 12,
+   "acertos": 7,
+   "data": "2026-10-17",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0118",
+   "materiaId": "administrativo",
+   "aulaId": "05",
+   "grupo": "A",
+   "feitas": 6,
+   "acertos": 3,
+   "data": "2026-10-17",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0119",
+   "materiaId": "administrativo",
+   "aulaId": "05",
+   "grupo": "B",
+   "feitas": 11,
+   "acertos": 10,
+   "data": "2026-10-17",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0120",
+   "materiaId": "administrativo",
+   "aulaId": "05",
+   "grupo": "C",
+   "feitas": 8,
+   "acertos": 5,
+   "data": "2026-10-17",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0121",
+   "materiaId": "administrativo",
+   "aulaId": "06",
+   "grupo": "A",
+   "feitas": 13,
+   "acertos": 9,
+   "data": "2026-10-17",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0122",
+   "materiaId": "administrativo",
+   "aulaId": "06",
+   "grupo": "B",
+   "feitas": 14,
+   "acertos": 13,
+   "data": "2026-10-18",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0123",
+   "materiaId": "administrativo",
+   "aulaId": "07",
+   "grupo": "A",
+   "feitas": 4,
+   "acertos": 4,
+   "data": "2026-10-18",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0124",
+   "materiaId": "administrativo",
+   "aulaId": "07",
+   "grupo": "B",
+   "feitas": 10,
+   "acertos": 7,
+   "data": "2026-10-18",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0125",
+   "materiaId": "administrativo",
+   "aulaId": "08",
+   "grupo": "A",
+   "feitas": 21,
+   "acertos": 20,
+   "data": "2026-10-18",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0126",
+   "materiaId": "administrativo",
+   "aulaId": "08",
+   "grupo": "B",
+   "feitas": 27,
+   "acertos": 25,
+   "data": "2026-10-18",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0127",
+   "materiaId": "administrativo",
+   "aulaId": "09",
+   "grupo": "A",
+   "feitas": 17,
+   "acertos": 16,
+   "data": "2026-10-18",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0128",
+   "materiaId": "geografia",
+   "aulaId": "base-00",
+   "grupo": "A",
+   "feitas": 29,
+   "acertos": 26,
+   "data": "2026-10-19",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0129",
+   "materiaId": "geografia",
+   "aulaId": "base-00",
+   "grupo": "B",
+   "feitas": 23,
+   "acertos": 18,
+   "data": "2026-10-19",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0130",
+   "materiaId": "geografia",
+   "aulaId": "base-00",
+   "grupo": "C",
+   "feitas": 27,
+   "acertos": 11,
+   "data": "2026-10-19",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0131",
+   "materiaId": "geografia",
+   "aulaId": "base-00",
+   "grupo": "D",
+   "feitas": 23,
+   "acertos": 16,
+   "data": "2026-10-19",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0132",
+   "materiaId": "geografia",
+   "aulaId": "base-01",
+   "grupo": "A",
+   "feitas": 23,
+   "acertos": 22,
+   "data": "2026-10-19",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0133",
+   "materiaId": "geografia",
+   "aulaId": "base-01",
+   "grupo": "B",
+   "feitas": 22,
+   "acertos": 20,
+   "data": "2026-10-20",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0134",
+   "materiaId": "geografia",
+   "aulaId": "base-01",
+   "grupo": "C",
+   "feitas": 24,
+   "acertos": 15,
+   "data": "2026-10-20",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0135",
+   "materiaId": "geografia",
+   "aulaId": "base-01",
+   "grupo": "D",
+   "feitas": 22,
+   "acertos": 19,
+   "data": "2026-10-20",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0136",
+   "materiaId": "geografia",
+   "aulaId": "base-02",
+   "grupo": "A",
+   "feitas": 29,
+   "acertos": 29,
+   "data": "2026-10-20",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0137",
+   "materiaId": "geografia",
+   "aulaId": "base-02",
+   "grupo": "B",
+   "feitas": 29,
+   "acertos": 14,
+   "data": "2026-10-20",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0138",
+   "materiaId": "geografia",
+   "aulaId": "base-02",
+   "grupo": "C",
+   "feitas": 28,
+   "acertos": 22,
+   "data": "2026-10-20",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0139",
+   "materiaId": "geografia",
+   "aulaId": "base-04",
+   "grupo": "A",
+   "feitas": 10,
+   "acertos": 5,
+   "data": "2026-10-21",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0140",
+   "materiaId": "geografia",
+   "aulaId": "base-04",
+   "grupo": "B",
+   "feitas": 23,
+   "acertos": 19,
+   "data": "2026-10-21",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0141",
+   "materiaId": "geografia",
+   "aulaId": "base-04",
+   "grupo": "C",
+   "feitas": 8,
+   "acertos": 5,
+   "data": "2026-10-21",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0142",
+   "materiaId": "geografia",
+   "aulaId": "base-03+14",
+   "grupo": "A",
+   "feitas": 10,
+   "acertos": 4,
+   "data": "2026-10-21",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0143",
+   "materiaId": "geografia",
+   "aulaId": "base-03+14",
+   "grupo": "B",
+   "feitas": 21,
+   "acertos": 14,
+   "data": "2026-10-21",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0144",
+   "materiaId": "geografia",
+   "aulaId": "base-03+14",
+   "grupo": "C",
+   "feitas": 9,
+   "acertos": 4,
+   "data": "2026-10-22",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0145",
+   "materiaId": "geografia",
+   "aulaId": "base-05",
+   "grupo": "A",
+   "feitas": 3,
+   "acertos": 2,
+   "data": "2026-10-22",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0146",
+   "materiaId": "geografia",
+   "aulaId": "base-05",
+   "grupo": "B",
+   "feitas": 8,
+   "acertos": 8,
+   "data": "2026-10-22",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0147",
+   "materiaId": "geografia",
+   "aulaId": "base-05",
+   "grupo": "C",
+   "feitas": 22,
+   "acertos": 22,
+   "data": "2026-10-22",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0148",
+   "materiaId": "geografia",
+   "aulaId": "base-13",
+   "grupo": "A",
+   "feitas": 0,
+   "acertos": 0,
+   "data": "2026-10-22",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0149",
+   "materiaId": "geografia",
+   "aulaId": "base-13",
+   "grupo": "B",
+   "feitas": 0,
+   "acertos": 0,
+   "data": "2026-10-22",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0150",
+   "materiaId": "geografia",
+   "aulaId": "base-06",
+   "grupo": "A",
+   "feitas": 6,
+   "acertos": 5,
+   "data": "2026-10-23",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0151",
+   "materiaId": "geografia",
+   "aulaId": "base-06",
+   "grupo": "B",
+   "feitas": 5,
+   "acertos": 5,
+   "data": "2026-10-23",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0152",
+   "materiaId": "geografia",
+   "aulaId": "base-16",
+   "grupo": "A",
+   "feitas": 4,
+   "acertos": 2,
+   "data": "2026-10-23",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0153",
+   "materiaId": "geografia",
+   "aulaId": "base-16",
+   "grupo": "B",
+   "feitas": 16,
+   "acertos": 8,
+   "data": "2026-10-23",
+   "origem": "importado"
+  },
+  {
+   "id": "imp-0154",
+   "materiaId": "geografia",
+   "aulaId": "extra-03",
+   "grupo": "A",
+   "feitas": 17,
+   "acertos": 14,
+   "data": "2026-10-23",
+   "origem": "importado"
+  }
+ ],
+ "ciclo": {
+  "slots": [
+   {
+    "id": "s1",
+    "materiaId": "portugues",
+    "rotulo": "Português",
+    "minutos": 60
+   },
+   {
+    "id": "s2",
+    "materiaId": "historia",
+    "rotulo": "História",
+    "minutos": 75
+   },
+   {
+    "id": "s3",
+    "materiaId": "geografia",
+    "rotulo": "Geografia",
+    "minutos": 55
+   },
+   {
+    "id": "s4",
+    "materiaId": "constitucional",
+    "rotulo": "D. Constitucional",
+    "minutos": 65
+   },
+   {
+    "id": "s5",
+    "materiaId": "matematica",
+    "rotulo": "Matemática",
+    "minutos": 55
+   },
+   {
+    "id": "s6",
+    "materiaId": "administrativo",
+    "rotulo": "D. Administrativo",
+    "minutos": 75
+   },
+   {
+    "id": "s7",
+    "materiaId": "geografia",
+    "rotulo": "Geografia (2)",
+    "minutos": 50
+   },
+   {
+    "id": "s8",
+    "materiaId": "raciocinio",
+    "rotulo": "Raciocínio Lógico",
+    "minutos": 45
+   }
+  ],
+  "indice": 3,
+  "minutosFeitos": 0,
+  "rodada": 0
+ },
+ "temas": [
+  {
+   "id": "Raciocínio Lógico#0",
+   "aba": "Raciocínio Lógico",
+   "nome": "Assunto 1 de Raciocínio Lógico",
+   "incidencia": 25.9,
+   "baseQuestoes": 11,
+   "foraDoEdital": false,
+   "ordem": 0
+  },
+  {
+   "id": "Raciocínio Lógico#1",
+   "aba": "Raciocínio Lógico",
+   "nome": "Assunto 2 de Raciocínio Lógico",
+   "incidencia": 24.4,
+   "baseQuestoes": 9,
+   "foraDoEdital": false,
+   "ordem": 1
+  },
+  {
+   "id": "Raciocínio Lógico#2",
+   "aba": "Raciocínio Lógico",
+   "nome": "Assunto 3 de Raciocínio Lógico",
+   "incidencia": 16.9,
+   "baseQuestoes": 5,
+   "foraDoEdital": false,
+   "ordem": 2
+  },
+  {
+   "id": "Raciocínio Lógico#3",
+   "aba": "Raciocínio Lógico",
+   "nome": "Assunto 4 de Raciocínio Lógico",
+   "incidencia": 6.1,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 3
+  },
+  {
+   "id": "Raciocínio Lógico#4",
+   "aba": "Raciocínio Lógico",
+   "nome": "Assunto 5 de Raciocínio Lógico",
+   "incidencia": 16.2,
+   "baseQuestoes": 4,
+   "foraDoEdital": false,
+   "ordem": 4
+  },
+  {
+   "id": "Raciocínio Lógico#5",
+   "aba": "Raciocínio Lógico",
+   "nome": "Assunto 6 de Raciocínio Lógico",
+   "incidencia": 6.1,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 5
+  },
+  {
+   "id": "Raciocínio Lógico#6",
+   "aba": "Raciocínio Lógico",
+   "nome": "Assunto 7 de Raciocínio Lógico",
+   "incidencia": 4.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 6
+  },
+  {
+   "id": "Raciocínio Lógico#7",
+   "aba": "Raciocínio Lógico",
+   "nome": "Assunto 8 de Raciocínio Lógico",
+   "incidencia": 4.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 7
+  },
+  {
+   "id": "Raciocínio Lógico#8",
+   "aba": "Raciocínio Lógico",
+   "nome": "Assunto 9 de Raciocínio Lógico",
+   "incidencia": 4.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 8
+  },
+  {
+   "id": "Raciocínio Lógico#9",
+   "aba": "Raciocínio Lógico",
+   "nome": "Assunto 10 de Raciocínio Lógico",
+   "incidencia": 4.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 9
+  },
+  {
+   "id": "Raciocínio Lógico#10",
+   "aba": "Raciocínio Lógico",
+   "nome": "Assunto 11 de Raciocínio Lógico",
+   "incidencia": 4.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 10
+  },
+  {
+   "id": "Raciocínio Lógico#11",
+   "aba": "Raciocínio Lógico",
+   "nome": "Assunto 12 de Raciocínio Lógico",
+   "incidencia": 4.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 11
+  },
+  {
+   "id": "Matemática#0",
+   "aba": "Matemática",
+   "nome": "Assunto 1 de Matemática",
+   "incidencia": 29.0,
+   "baseQuestoes": 37,
+   "foraDoEdital": false,
+   "ordem": 0
+  },
+  {
+   "id": "Matemática#1",
+   "aba": "Matemática",
+   "nome": "Assunto 2 de Matemática",
+   "incidencia": 27.9,
+   "baseQuestoes": 34,
+   "foraDoEdital": false,
+   "ordem": 1
+  },
+  {
+   "id": "Matemática#2",
+   "aba": "Matemática",
+   "nome": "Assunto 3 de Matemática",
+   "incidencia": 25.2,
+   "baseQuestoes": 23,
+   "foraDoEdital": false,
+   "ordem": 2
+  },
+  {
+   "id": "Matemática#3",
+   "aba": "Matemática",
+   "nome": "Assunto 4 de Matemática",
+   "incidencia": 24.8,
+   "baseQuestoes": 21,
+   "foraDoEdital": false,
+   "ordem": 3
+  },
+  {
+   "id": "Matemática#4",
+   "aba": "Matemática",
+   "nome": "Assunto 5 de Matemática",
+   "incidencia": 17.1,
+   "baseQuestoes": 18,
+   "foraDoEdital": false,
+   "ordem": 4
+  },
+  {
+   "id": "Matemática#5",
+   "aba": "Matemática",
+   "nome": "Assunto 6 de Matemática",
+   "incidencia": 8.3,
+   "baseQuestoes": 15,
+   "foraDoEdital": false,
+   "ordem": 5
+  },
+  {
+   "id": "Matemática#6",
+   "aba": "Matemática",
+   "nome": "Assunto 7 de Matemática",
+   "incidencia": 8.0,
+   "baseQuestoes": 14,
+   "foraDoEdital": false,
+   "ordem": 6
+  },
+  {
+   "id": "Matemática#7",
+   "aba": "Matemática",
+   "nome": "Assunto 8 de Matemática",
+   "incidencia": 4.8,
+   "baseQuestoes": 8,
+   "foraDoEdital": false,
+   "ordem": 7
+  },
+  {
+   "id": "Matemática#8",
+   "aba": "Matemática",
+   "nome": "Assunto 9 de Matemática",
+   "incidencia": 4.8,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 8
+  },
+  {
+   "id": "Matemática#9",
+   "aba": "Matemática",
+   "nome": "Assunto 10 de Matemática",
+   "incidencia": 4.2,
+   "baseQuestoes": 4,
+   "foraDoEdital": false,
+   "ordem": 9
+  },
+  {
+   "id": "Matemática#10",
+   "aba": "Matemática",
+   "nome": "Assunto 11 de Matemática",
+   "incidencia": 1.1,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 10
+  },
+  {
+   "id": "Matemática#11",
+   "aba": "Matemática",
+   "nome": "Assunto 12 de Matemática",
+   "incidencia": 1.0,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 11
+  },
+  {
+   "id": "Matemática#12",
+   "aba": "Matemática",
+   "nome": "Assunto 13 de Matemática",
+   "incidencia": null,
+   "baseQuestoes": 24,
+   "foraDoEdital": true,
+   "ordem": 12
+  },
+  {
+   "id": "Matemática#13",
+   "aba": "Matemática",
+   "nome": "Assunto 14 de Matemática",
+   "incidencia": null,
+   "baseQuestoes": 17,
+   "foraDoEdital": true,
+   "ordem": 13
+  },
+  {
+   "id": "Matemática#14",
+   "aba": "Matemática",
+   "nome": "Assunto 15 de Matemática",
+   "incidencia": null,
+   "baseQuestoes": 8,
+   "foraDoEdital": true,
+   "ordem": 14
+  },
+  {
+   "id": "Matemática#15",
+   "aba": "Matemática",
+   "nome": "Assunto 16 de Matemática",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 15
+  },
+  {
+   "id": "Matemática#16",
+   "aba": "Matemática",
+   "nome": "Assunto 17 de Matemática",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 16
+  },
+  {
+   "id": "Matemática#novo-a-17",
+   "aba": "Matemática",
+   "nome": "Assunto 18 de Matemática",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 17
+  },
+  {
+   "id": "Matemática#novo-b-18",
+   "aba": "Matemática",
+   "nome": "Assunto 19 de Matemática",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 18
+  },
+  {
+   "id": "Matemática#novo-b-19",
+   "aba": "Matemática",
+   "nome": "Assunto 20 de Matemática",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 19
+  },
+  {
+   "id": "História#0",
+   "aba": "História",
+   "nome": "Assunto 1 de História",
+   "incidencia": 2.8,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 0,
+   "nomeImportado": "Assunto 1 de História (importado)"
+  },
+  {
+   "id": "História#1",
+   "aba": "História",
+   "nome": "Assunto 2 de História",
+   "incidencia": 34.1,
+   "baseQuestoes": 70,
+   "foraDoEdital": false,
+   "ordem": 1,
+   "nomeImportado": "Assunto 2 de História (importado)"
+  },
+  {
+   "id": "História#2",
+   "aba": "História",
+   "nome": "Assunto 3 de História",
+   "incidencia": 28.8,
+   "baseQuestoes": 16,
+   "foraDoEdital": false,
+   "ordem": 2
+  },
+  {
+   "id": "História#3",
+   "aba": "História",
+   "nome": "Assunto 4 de História",
+   "incidencia": 28.8,
+   "baseQuestoes": 15,
+   "foraDoEdital": false,
+   "ordem": 3
+  },
+  {
+   "id": "História#4",
+   "aba": "História",
+   "nome": "Assunto 5 de História",
+   "incidencia": 30.5,
+   "baseQuestoes": 19,
+   "foraDoEdital": false,
+   "ordem": 4
+  },
+  {
+   "id": "História#5",
+   "aba": "História",
+   "nome": "Assunto 6 de História",
+   "incidencia": null,
+   "baseQuestoes": 11,
+   "foraDoEdital": false,
+   "ordem": 5,
+   "apagado": true,
+   "juntadoEm": "História#1"
+  },
+  {
+   "id": "História#6",
+   "aba": "História",
+   "nome": "Assunto 7 de História",
+   "incidencia": 3.7,
+   "baseQuestoes": 10,
+   "foraDoEdital": false,
+   "ordem": 6
+  },
+  {
+   "id": "História#7",
+   "aba": "História",
+   "nome": "Assunto 8 de História",
+   "incidencia": 20.2,
+   "baseQuestoes": 14,
+   "foraDoEdital": false,
+   "ordem": 7,
+   "nomeImportado": "Assunto 8 de História (importado)"
+  },
+  {
+   "id": "História#8",
+   "aba": "História",
+   "nome": "Assunto 9 de História",
+   "incidencia": 3.0,
+   "baseQuestoes": 9,
+   "foraDoEdital": false,
+   "ordem": 8
+  },
+  {
+   "id": "História#9",
+   "aba": "História",
+   "nome": "Assunto 10 de História",
+   "incidencia": 2.9,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 9
+  },
+  {
+   "id": "História#10",
+   "aba": "História",
+   "nome": "Assunto 11 de História",
+   "incidencia": 2.9,
+   "baseQuestoes": 8,
+   "foraDoEdital": false,
+   "ordem": 10,
+   "nomeImportado": "Assunto 11 de História (importado)"
+  },
+  {
+   "id": "História#11",
+   "aba": "História",
+   "nome": "Assunto 12 de História",
+   "incidencia": 2.8,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 11
+  },
+  {
+   "id": "História#12",
+   "aba": "História",
+   "nome": "Assunto 13 de História",
+   "incidencia": 2.8,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 12
+  },
+  {
+   "id": "História#13",
+   "aba": "História",
+   "nome": "Assunto 14 de História",
+   "incidencia": null,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 13,
+   "apagado": true,
+   "juntadoEm": "História#1"
+  },
+  {
+   "id": "História#14",
+   "aba": "História",
+   "nome": "Assunto 15 de História",
+   "incidencia": 2.8,
+   "baseQuestoes": 6,
+   "foraDoEdital": false,
+   "ordem": 14
+  },
+  {
+   "id": "História#15",
+   "aba": "História",
+   "nome": "Assunto 16 de História",
+   "incidencia": null,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 15,
+   "apagado": true,
+   "juntadoEm": "História#1"
+  },
+  {
+   "id": "História#16",
+   "aba": "História",
+   "nome": "Assunto 17 de História",
+   "incidencia": 11.7,
+   "baseQuestoes": 12,
+   "foraDoEdital": false,
+   "ordem": 16,
+   "nomeImportado": "Assunto 17 de História (importado)"
+  },
+  {
+   "id": "História#17",
+   "aba": "História",
+   "nome": "Assunto 18 de História",
+   "incidencia": 2.5,
+   "baseQuestoes": 6,
+   "foraDoEdital": false,
+   "ordem": 17
+  },
+  {
+   "id": "História#18",
+   "aba": "História",
+   "nome": "Assunto 19 de História",
+   "incidencia": 0.5,
+   "baseQuestoes": 4,
+   "foraDoEdital": false,
+   "ordem": 18
+  },
+  {
+   "id": "História#19",
+   "aba": "História",
+   "nome": "Assunto 20 de História",
+   "incidencia": 0.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 19
+  },
+  {
+   "id": "História#20",
+   "aba": "História",
+   "nome": "Assunto 21 de História",
+   "incidencia": 3.0,
+   "baseQuestoes": 9,
+   "foraDoEdital": false,
+   "ordem": 20
+  },
+  {
+   "id": "História#21",
+   "aba": "História",
+   "nome": "Assunto 22 de História",
+   "incidencia": null,
+   "baseQuestoes": 20,
+   "foraDoEdital": true,
+   "ordem": 21
+  },
+  {
+   "id": "História#22",
+   "aba": "História",
+   "nome": "Assunto 23 de História",
+   "incidencia": null,
+   "baseQuestoes": 17,
+   "foraDoEdital": true,
+   "ordem": 22
+  },
+  {
+   "id": "História#23",
+   "aba": "História",
+   "nome": "Assunto 24 de História",
+   "incidencia": null,
+   "baseQuestoes": 17,
+   "foraDoEdital": true,
+   "ordem": 23
+  },
+  {
+   "id": "História#24",
+   "aba": "História",
+   "nome": "Assunto 25 de História",
+   "incidencia": null,
+   "baseQuestoes": 14,
+   "foraDoEdital": true,
+   "ordem": 24
+  },
+  {
+   "id": "História#25",
+   "aba": "História",
+   "nome": "Assunto 26 de História",
+   "incidencia": null,
+   "baseQuestoes": 8,
+   "foraDoEdital": true,
+   "ordem": 25
+  },
+  {
+   "id": "História#26",
+   "aba": "História",
+   "nome": "Assunto 27 de História",
+   "incidencia": null,
+   "baseQuestoes": 3,
+   "foraDoEdital": true,
+   "ordem": 26
+  },
+  {
+   "id": "História#27",
+   "aba": "História",
+   "nome": "Assunto 28 de História",
+   "incidencia": null,
+   "baseQuestoes": 3,
+   "foraDoEdital": true,
+   "ordem": 27
+  },
+  {
+   "id": "História#28",
+   "aba": "História",
+   "nome": "Assunto 29 de História",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 28
+  },
+  {
+   "id": "História#29",
+   "aba": "História",
+   "nome": "Assunto 30 de História",
+   "incidencia": null,
+   "baseQuestoes": 3,
+   "foraDoEdital": true,
+   "ordem": 29
+  },
+  {
+   "id": "História#30",
+   "aba": "História",
+   "nome": "Assunto 31 de História",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 30
+  },
+  {
+   "id": "História#31",
+   "aba": "História",
+   "nome": "Assunto 32 de História",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 31
+  },
+  {
+   "id": "História#novo-a-32",
+   "aba": "História",
+   "nome": "Assunto 33 de História",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 32
+  },
+  {
+   "id": "Biologia#0",
+   "aba": "Biologia",
+   "nome": "Assunto 1 de Biologia",
+   "incidencia": 35.7,
+   "baseQuestoes": 110,
+   "foraDoEdital": false,
+   "ordem": 0
+  },
+  {
+   "id": "Biologia#1",
+   "aba": "Biologia",
+   "nome": "Assunto 2 de Biologia",
+   "incidencia": 24.9,
+   "baseQuestoes": 45,
+   "foraDoEdital": false,
+   "ordem": 1
+  },
+  {
+   "id": "Biologia#2",
+   "aba": "Biologia",
+   "nome": "Assunto 3 de Biologia",
+   "incidencia": 20.3,
+   "baseQuestoes": 37,
+   "foraDoEdital": false,
+   "ordem": 2
+  },
+  {
+   "id": "Biologia#3",
+   "aba": "Biologia",
+   "nome": "Assunto 4 de Biologia",
+   "incidencia": 17.5,
+   "baseQuestoes": 35,
+   "foraDoEdital": false,
+   "ordem": 3
+  },
+  {
+   "id": "Biologia#4",
+   "aba": "Biologia",
+   "nome": "Assunto 5 de Biologia",
+   "incidencia": 10.0,
+   "baseQuestoes": 27,
+   "foraDoEdital": false,
+   "ordem": 4
+  },
+  {
+   "id": "Biologia#5",
+   "aba": "Biologia",
+   "nome": "Assunto 6 de Biologia",
+   "incidencia": 8.0,
+   "baseQuestoes": 19,
+   "foraDoEdital": false,
+   "ordem": 5
+  },
+  {
+   "id": "Biologia#6",
+   "aba": "Biologia",
+   "nome": "Assunto 7 de Biologia",
+   "incidencia": 3.6,
+   "baseQuestoes": 15,
+   "foraDoEdital": false,
+   "ordem": 6
+  },
+  {
+   "id": "Biologia#7",
+   "aba": "Biologia",
+   "nome": "Assunto 8 de Biologia",
+   "incidencia": 2.2,
+   "baseQuestoes": 13,
+   "foraDoEdital": false,
+   "ordem": 7
+  },
+  {
+   "id": "Biologia#8",
+   "aba": "Biologia",
+   "nome": "Assunto 9 de Biologia",
+   "incidencia": 1.7,
+   "baseQuestoes": 5,
+   "foraDoEdital": false,
+   "ordem": 8
+  },
+  {
+   "id": "Biologia#9",
+   "aba": "Biologia",
+   "nome": "Assunto 10 de Biologia",
+   "incidencia": 1.3,
+   "baseQuestoes": 5,
+   "foraDoEdital": false,
+   "ordem": 9
+  },
+  {
+   "id": "Biologia#10",
+   "aba": "Biologia",
+   "nome": "Assunto 11 de Biologia",
+   "incidencia": 0.3,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 10
+  },
+  {
+   "id": "Biologia#11",
+   "aba": "Biologia",
+   "nome": "Assunto 12 de Biologia",
+   "incidencia": null,
+   "baseQuestoes": 12,
+   "foraDoEdital": true,
+   "ordem": 11
+  },
+  {
+   "id": "Biologia#12",
+   "aba": "Biologia",
+   "nome": "Assunto 13 de Biologia",
+   "incidencia": null,
+   "baseQuestoes": 12,
+   "foraDoEdital": true,
+   "ordem": 12
+  },
+  {
+   "id": "Biologia#13",
+   "aba": "Biologia",
+   "nome": "Assunto 14 de Biologia",
+   "incidencia": null,
+   "baseQuestoes": 8,
+   "foraDoEdital": true,
+   "ordem": 13
+  },
+  {
+   "id": "Biologia#14",
+   "aba": "Biologia",
+   "nome": "Assunto 15 de Biologia",
+   "incidencia": null,
+   "baseQuestoes": 4,
+   "foraDoEdital": true,
+   "ordem": 14
+  },
+  {
+   "id": "Língua Portuguesa#0",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 1 de Língua Portuguesa",
+   "incidencia": 35.0,
+   "baseQuestoes": 181,
+   "foraDoEdital": false,
+   "ordem": 0
+  },
+  {
+   "id": "Língua Portuguesa#1",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 2 de Língua Portuguesa",
+   "incidencia": 20.7,
+   "baseQuestoes": 68,
+   "foraDoEdital": false,
+   "ordem": 1
+  },
+  {
+   "id": "Língua Portuguesa#2",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 3 de Língua Portuguesa",
+   "incidencia": 19.5,
+   "baseQuestoes": 40,
+   "foraDoEdital": false,
+   "ordem": 2
+  },
+  {
+   "id": "Língua Portuguesa#3",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 4 de Língua Portuguesa",
+   "incidencia": 17.5,
+   "baseQuestoes": 34,
+   "foraDoEdital": false,
+   "ordem": 3
+  },
+  {
+   "id": "Língua Portuguesa#4",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 5 de Língua Portuguesa",
+   "incidencia": 8.5,
+   "baseQuestoes": 28,
+   "foraDoEdital": false,
+   "ordem": 4
+  },
+  {
+   "id": "Língua Portuguesa#5",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 6 de Língua Portuguesa",
+   "incidencia": 4.1,
+   "baseQuestoes": 15,
+   "foraDoEdital": false,
+   "ordem": 5
+  },
+  {
+   "id": "Língua Portuguesa#6",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 7 de Língua Portuguesa",
+   "incidencia": 3.8,
+   "baseQuestoes": 13,
+   "foraDoEdital": false,
+   "ordem": 6
+  },
+  {
+   "id": "Língua Portuguesa#7",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 8 de Língua Portuguesa",
+   "incidencia": 3.8,
+   "baseQuestoes": 13,
+   "foraDoEdital": false,
+   "ordem": 7
+  },
+  {
+   "id": "Língua Portuguesa#8",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 9 de Língua Portuguesa",
+   "incidencia": 4.1,
+   "baseQuestoes": 15,
+   "foraDoEdital": false,
+   "ordem": 8
+  },
+  {
+   "id": "Língua Portuguesa#9",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 10 de Língua Portuguesa",
+   "incidencia": 4.2,
+   "baseQuestoes": 18,
+   "foraDoEdital": false,
+   "ordem": 9
+  },
+  {
+   "id": "Língua Portuguesa#10",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 11 de Língua Portuguesa",
+   "incidencia": 2.9,
+   "baseQuestoes": 11,
+   "foraDoEdital": false,
+   "ordem": 10
+  },
+  {
+   "id": "Língua Portuguesa#11",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 12 de Língua Portuguesa",
+   "incidencia": 1.3,
+   "baseQuestoes": 10,
+   "foraDoEdital": false,
+   "ordem": 11
+  },
+  {
+   "id": "Língua Portuguesa#12",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 13 de Língua Portuguesa",
+   "incidencia": 1.3,
+   "baseQuestoes": 10,
+   "foraDoEdital": false,
+   "ordem": 12
+  },
+  {
+   "id": "Língua Portuguesa#13",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 14 de Língua Portuguesa",
+   "incidencia": 0.6,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 13
+  },
+  {
+   "id": "Língua Portuguesa#14",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 15 de Língua Portuguesa",
+   "incidencia": 0.6,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 14
+  },
+  {
+   "id": "Língua Portuguesa#15",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 16 de Língua Portuguesa",
+   "incidencia": 0.5,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 15
+  },
+  {
+   "id": "Língua Portuguesa#16",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 17 de Língua Portuguesa",
+   "incidencia": 0.5,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 16
+  },
+  {
+   "id": "Língua Portuguesa#17",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 18 de Língua Portuguesa",
+   "incidencia": 0.5,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 17
+  },
+  {
+   "id": "Língua Portuguesa#18",
+   "aba": "Língua Portuguesa",
+   "nome": "Assunto 19 de Língua Portuguesa",
+   "incidencia": 0.5,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 18
+  },
+  {
+   "id": "Direito Constitucional#0",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 1 de Direito Constitucional",
+   "incidencia": 34.0,
+   "baseQuestoes": 42,
+   "foraDoEdital": false,
+   "ordem": 0
+  },
+  {
+   "id": "Direito Constitucional#1",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 2 de Direito Constitucional",
+   "incidencia": 31.3,
+   "baseQuestoes": 23,
+   "foraDoEdital": false,
+   "ordem": 1
+  },
+  {
+   "id": "Direito Constitucional#2",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 3 de Direito Constitucional",
+   "incidencia": 31.1,
+   "baseQuestoes": 19,
+   "foraDoEdital": false,
+   "ordem": 2
+  },
+  {
+   "id": "Direito Constitucional#3",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 4 de Direito Constitucional",
+   "incidencia": 31.1,
+   "baseQuestoes": 19,
+   "foraDoEdital": false,
+   "ordem": 3
+  },
+  {
+   "id": "Direito Constitucional#4",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 5 de Direito Constitucional",
+   "incidencia": 14.7,
+   "baseQuestoes": 15,
+   "foraDoEdital": false,
+   "ordem": 4
+  },
+  {
+   "id": "Direito Constitucional#5",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 6 de Direito Constitucional",
+   "incidencia": 19.7,
+   "baseQuestoes": 18,
+   "foraDoEdital": false,
+   "ordem": 5
+  },
+  {
+   "id": "Direito Constitucional#6",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 7 de Direito Constitucional",
+   "incidencia": 14.7,
+   "baseQuestoes": 15,
+   "foraDoEdital": false,
+   "ordem": 6
+  },
+  {
+   "id": "Direito Constitucional#7",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 8 de Direito Constitucional",
+   "incidencia": 8.2,
+   "baseQuestoes": 14,
+   "foraDoEdital": false,
+   "ordem": 7
+  },
+  {
+   "id": "Direito Constitucional#8",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 9 de Direito Constitucional",
+   "incidencia": 6.3,
+   "baseQuestoes": 13,
+   "foraDoEdital": false,
+   "ordem": 8
+  },
+  {
+   "id": "Direito Constitucional#9",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 10 de Direito Constitucional",
+   "incidencia": 3.4,
+   "baseQuestoes": 8,
+   "foraDoEdital": false,
+   "ordem": 9
+  },
+  {
+   "id": "Direito Constitucional#10",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 11 de Direito Constitucional",
+   "incidencia": 3.4,
+   "baseQuestoes": 9,
+   "foraDoEdital": false,
+   "ordem": 10
+  },
+  {
+   "id": "Direito Constitucional#11",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 12 de Direito Constitucional",
+   "incidencia": 2.4,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 11
+  },
+  {
+   "id": "Direito Constitucional#12",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 13 de Direito Constitucional",
+   "incidencia": 1.6,
+   "baseQuestoes": 6,
+   "foraDoEdital": false,
+   "ordem": 12
+  },
+  {
+   "id": "Direito Constitucional#13",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 14 de Direito Constitucional",
+   "incidencia": 1.6,
+   "baseQuestoes": 6,
+   "foraDoEdital": false,
+   "ordem": 13
+  },
+  {
+   "id": "Direito Constitucional#14",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 15 de Direito Constitucional",
+   "incidencia": 1.5,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 14
+  },
+  {
+   "id": "Direito Constitucional#15",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 16 de Direito Constitucional",
+   "incidencia": 1.5,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 15
+  },
+  {
+   "id": "Direito Constitucional#16",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 17 de Direito Constitucional",
+   "incidencia": 0.6,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 16
+  },
+  {
+   "id": "Direito Constitucional#17",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 18 de Direito Constitucional",
+   "incidencia": 0.6,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 17
+  },
+  {
+   "id": "Direito Constitucional#18",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 19 de Direito Constitucional",
+   "incidencia": null,
+   "baseQuestoes": 23,
+   "foraDoEdital": true,
+   "ordem": 18
+  },
+  {
+   "id": "Direito Constitucional#19",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 20 de Direito Constitucional",
+   "incidencia": null,
+   "baseQuestoes": 16,
+   "foraDoEdital": true,
+   "ordem": 19
+  },
+  {
+   "id": "Direito Constitucional#20",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 21 de Direito Constitucional",
+   "incidencia": null,
+   "baseQuestoes": 14,
+   "foraDoEdital": true,
+   "ordem": 20
+  },
+  {
+   "id": "Direito Constitucional#21",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 22 de Direito Constitucional",
+   "incidencia": null,
+   "baseQuestoes": 7,
+   "foraDoEdital": true,
+   "ordem": 21
+  },
+  {
+   "id": "Direito Constitucional#22",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 23 de Direito Constitucional",
+   "incidencia": null,
+   "baseQuestoes": 7,
+   "foraDoEdital": true,
+   "ordem": 22
+  },
+  {
+   "id": "Direito Constitucional#23",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 24 de Direito Constitucional",
+   "incidencia": null,
+   "baseQuestoes": 5,
+   "foraDoEdital": true,
+   "ordem": 23
+  },
+  {
+   "id": "Direito Constitucional#24",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 25 de Direito Constitucional",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 24
+  },
+  {
+   "id": "Direito Constitucional#novo-a-25",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 26 de Direito Constitucional",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 25
+  },
+  {
+   "id": "Direito Constitucional#novo-b-26",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 27 de Direito Constitucional",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 26
+  },
+  {
+   "id": "Direito Constitucional#novo-b-27",
+   "aba": "Direito Constitucional",
+   "nome": "Assunto 28 de Direito Constitucional",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 27
+  },
+  {
+   "id": "Direito Penal#0",
+   "aba": "Direito Penal",
+   "nome": "Assunto 1 de Direito Penal",
+   "incidencia": 34.7,
+   "baseQuestoes": 34,
+   "foraDoEdital": false,
+   "ordem": 0
+  },
+  {
+   "id": "Direito Penal#1",
+   "aba": "Direito Penal",
+   "nome": "Assunto 2 de Direito Penal",
+   "incidencia": 21.0,
+   "baseQuestoes": 22,
+   "foraDoEdital": false,
+   "ordem": 1
+  },
+  {
+   "id": "Direito Penal#2",
+   "aba": "Direito Penal",
+   "nome": "Assunto 3 de Direito Penal",
+   "incidencia": 19.8,
+   "baseQuestoes": 11,
+   "foraDoEdital": false,
+   "ordem": 2
+  },
+  {
+   "id": "Direito Penal#3",
+   "aba": "Direito Penal",
+   "nome": "Assunto 4 de Direito Penal",
+   "incidencia": 9.2,
+   "baseQuestoes": 10,
+   "foraDoEdital": false,
+   "ordem": 3
+  },
+  {
+   "id": "Direito Penal#4",
+   "aba": "Direito Penal",
+   "nome": "Assunto 5 de Direito Penal",
+   "incidencia": 7.5,
+   "baseQuestoes": 6,
+   "foraDoEdital": false,
+   "ordem": 4
+  },
+  {
+   "id": "Direito Penal#5",
+   "aba": "Direito Penal",
+   "nome": "Assunto 6 de Direito Penal",
+   "incidencia": 2.0,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 5
+  },
+  {
+   "id": "Direito Penal#6",
+   "aba": "Direito Penal",
+   "nome": "Assunto 7 de Direito Penal",
+   "incidencia": 2.0,
+   "baseQuestoes": 4,
+   "foraDoEdital": false,
+   "ordem": 6
+  },
+  {
+   "id": "Direito Penal#7",
+   "aba": "Direito Penal",
+   "nome": "Assunto 8 de Direito Penal",
+   "incidencia": 1.5,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 7
+  },
+  {
+   "id": "Direito Penal#8",
+   "aba": "Direito Penal",
+   "nome": "Assunto 9 de Direito Penal",
+   "incidencia": 1.5,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 8
+  },
+  {
+   "id": "Direito Penal#9",
+   "aba": "Direito Penal",
+   "nome": "Assunto 10 de Direito Penal",
+   "incidencia": null,
+   "baseQuestoes": 8,
+   "foraDoEdital": true,
+   "ordem": 9
+  },
+  {
+   "id": "Direito Penal#10",
+   "aba": "Direito Penal",
+   "nome": "Assunto 11 de Direito Penal",
+   "incidencia": null,
+   "baseQuestoes": 5,
+   "foraDoEdital": true,
+   "ordem": 10
+  },
+  {
+   "id": "Direito Penal#11",
+   "aba": "Direito Penal",
+   "nome": "Assunto 12 de Direito Penal",
+   "incidencia": null,
+   "baseQuestoes": 4,
+   "foraDoEdital": true,
+   "ordem": 11
+  },
+  {
+   "id": "Direito Penal#12",
+   "aba": "Direito Penal",
+   "nome": "Assunto 13 de Direito Penal",
+   "incidencia": null,
+   "baseQuestoes": 4,
+   "foraDoEdital": true,
+   "ordem": 12
+  },
+  {
+   "id": "Direito Penal#13",
+   "aba": "Direito Penal",
+   "nome": "Assunto 14 de Direito Penal",
+   "incidencia": null,
+   "baseQuestoes": 3,
+   "foraDoEdital": true,
+   "ordem": 13
+  },
+  {
+   "id": "Direito Penal#novo-a-14",
+   "aba": "Direito Penal",
+   "nome": "Assunto 15 de Direito Penal",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 14
+  },
+  {
+   "id": "Direito Penal#novo-a-15",
+   "aba": "Direito Penal",
+   "nome": "Assunto 16 de Direito Penal",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 15
+  },
+  {
+   "id": "Geografia#0",
+   "aba": "Geografia",
+   "nome": "Assunto 1 de Geografia",
+   "incidencia": 34.5,
+   "baseQuestoes": 37,
+   "foraDoEdital": false,
+   "ordem": 0
+  },
+  {
+   "id": "Geografia#1",
+   "aba": "Geografia",
+   "nome": "Assunto 2 de Geografia",
+   "incidencia": 34.5,
+   "baseQuestoes": 38,
+   "foraDoEdital": false,
+   "ordem": 1
+  },
+  {
+   "id": "Geografia#2",
+   "aba": "Geografia",
+   "nome": "Assunto 3 de Geografia",
+   "incidencia": 16.4,
+   "baseQuestoes": 31,
+   "foraDoEdital": false,
+   "ordem": 2
+  },
+  {
+   "id": "Geografia#3",
+   "aba": "Geografia",
+   "nome": "Assunto 4 de Geografia",
+   "incidencia": 23.2,
+   "baseQuestoes": 33,
+   "foraDoEdital": false,
+   "ordem": 3
+  },
+  {
+   "id": "Geografia#4",
+   "aba": "Geografia",
+   "nome": "Assunto 5 de Geografia",
+   "incidencia": 32.9,
+   "baseQuestoes": 35,
+   "foraDoEdital": false,
+   "ordem": 4
+  },
+  {
+   "id": "Geografia#5",
+   "aba": "Geografia",
+   "nome": "Assunto 6 de Geografia",
+   "incidencia": 9.1,
+   "baseQuestoes": 29,
+   "foraDoEdital": false,
+   "ordem": 5
+  },
+  {
+   "id": "Geografia#6",
+   "aba": "Geografia",
+   "nome": "Assunto 7 de Geografia",
+   "incidencia": 7.4,
+   "baseQuestoes": 27,
+   "foraDoEdital": false,
+   "ordem": 6
+  },
+  {
+   "id": "Geografia#7",
+   "aba": "Geografia",
+   "nome": "Assunto 8 de Geografia",
+   "incidencia": 4.2,
+   "baseQuestoes": 23,
+   "foraDoEdital": false,
+   "ordem": 7
+  },
+  {
+   "id": "Geografia#8",
+   "aba": "Geografia",
+   "nome": "Assunto 9 de Geografia",
+   "incidencia": 4.5,
+   "baseQuestoes": 26,
+   "foraDoEdital": false,
+   "ordem": 8
+  },
+  {
+   "id": "Geografia#9",
+   "aba": "Geografia",
+   "nome": "Assunto 10 de Geografia",
+   "incidencia": 3.4,
+   "baseQuestoes": 22,
+   "foraDoEdital": false,
+   "ordem": 9
+  },
+  {
+   "id": "Geografia#10",
+   "aba": "Geografia",
+   "nome": "Assunto 11 de Geografia",
+   "incidencia": 3.1,
+   "baseQuestoes": 18,
+   "foraDoEdital": false,
+   "ordem": 10
+  },
+  {
+   "id": "Geografia#11",
+   "aba": "Geografia",
+   "nome": "Assunto 12 de Geografia",
+   "incidencia": 3.3,
+   "baseQuestoes": 20,
+   "foraDoEdital": false,
+   "ordem": 11
+  },
+  {
+   "id": "Geografia#12",
+   "aba": "Geografia",
+   "nome": "Assunto 13 de Geografia",
+   "incidencia": 3.3,
+   "baseQuestoes": 20,
+   "foraDoEdital": false,
+   "ordem": 12
+  },
+  {
+   "id": "Geografia#13",
+   "aba": "Geografia",
+   "nome": "Assunto 14 de Geografia",
+   "incidencia": 2.8,
+   "baseQuestoes": 16,
+   "foraDoEdital": false,
+   "ordem": 13
+  },
+  {
+   "id": "Geografia#14",
+   "aba": "Geografia",
+   "nome": "Assunto 15 de Geografia",
+   "incidencia": 2.5,
+   "baseQuestoes": 12,
+   "foraDoEdital": false,
+   "ordem": 14
+  },
+  {
+   "id": "Geografia#15",
+   "aba": "Geografia",
+   "nome": "Assunto 16 de Geografia",
+   "incidencia": 2.3,
+   "baseQuestoes": 11,
+   "foraDoEdital": false,
+   "ordem": 15
+  },
+  {
+   "id": "Geografia#16",
+   "aba": "Geografia",
+   "nome": "Assunto 17 de Geografia",
+   "incidencia": 2.3,
+   "baseQuestoes": 10,
+   "foraDoEdital": false,
+   "ordem": 16
+  },
+  {
+   "id": "Geografia#17",
+   "aba": "Geografia",
+   "nome": "Assunto 18 de Geografia",
+   "incidencia": 2.3,
+   "baseQuestoes": 11,
+   "foraDoEdital": false,
+   "ordem": 17
+  },
+  {
+   "id": "Geografia#18",
+   "aba": "Geografia",
+   "nome": "Assunto 19 de Geografia",
+   "incidencia": 4.2,
+   "baseQuestoes": 24,
+   "foraDoEdital": false,
+   "ordem": 18
+  },
+  {
+   "id": "Geografia#19",
+   "aba": "Geografia",
+   "nome": "Assunto 20 de Geografia",
+   "incidencia": 2.0,
+   "baseQuestoes": 10,
+   "foraDoEdital": false,
+   "ordem": 19
+  },
+  {
+   "id": "Geografia#20",
+   "aba": "Geografia",
+   "nome": "Assunto 21 de Geografia",
+   "incidencia": 1.7,
+   "baseQuestoes": 5,
+   "foraDoEdital": false,
+   "ordem": 20
+  },
+  {
+   "id": "Geografia#21",
+   "aba": "Geografia",
+   "nome": "Assunto 22 de Geografia",
+   "incidencia": 1.8,
+   "baseQuestoes": 8,
+   "foraDoEdital": false,
+   "ordem": 21
+  },
+  {
+   "id": "Geografia#22",
+   "aba": "Geografia",
+   "nome": "Assunto 23 de Geografia",
+   "incidencia": 1.8,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 22
+  },
+  {
+   "id": "Geografia#23",
+   "aba": "Geografia",
+   "nome": "Assunto 24 de Geografia",
+   "incidencia": 1.8,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 23
+  },
+  {
+   "id": "Geografia#24",
+   "aba": "Geografia",
+   "nome": "Assunto 25 de Geografia",
+   "incidencia": 1.8,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 24
+  },
+  {
+   "id": "Geografia#25",
+   "aba": "Geografia",
+   "nome": "Assunto 26 de Geografia",
+   "incidencia": 1.8,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 25
+  },
+  {
+   "id": "Geografia#26",
+   "aba": "Geografia",
+   "nome": "Assunto 27 de Geografia",
+   "incidencia": 1.7,
+   "baseQuestoes": 6,
+   "foraDoEdital": false,
+   "ordem": 26
+  },
+  {
+   "id": "Geografia#27",
+   "aba": "Geografia",
+   "nome": "Assunto 28 de Geografia",
+   "incidencia": 1.7,
+   "baseQuestoes": 5,
+   "foraDoEdital": false,
+   "ordem": 27
+  },
+  {
+   "id": "Geografia#28",
+   "aba": "Geografia",
+   "nome": "Assunto 29 de Geografia",
+   "incidencia": 0.5,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 28
+  },
+  {
+   "id": "Geografia#29",
+   "aba": "Geografia",
+   "nome": "Assunto 30 de Geografia",
+   "incidencia": 0.5,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 29
+  },
+  {
+   "id": "Geografia#30",
+   "aba": "Geografia",
+   "nome": "Assunto 31 de Geografia",
+   "incidencia": 0.5,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 30
+  },
+  {
+   "id": "Geografia#31",
+   "aba": "Geografia",
+   "nome": "Assunto 32 de Geografia",
+   "incidencia": 0.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 31
+  },
+  {
+   "id": "Geografia#32",
+   "aba": "Geografia",
+   "nome": "Assunto 33 de Geografia",
+   "incidencia": 0.5,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 32
+  },
+  {
+   "id": "Geografia#33",
+   "aba": "Geografia",
+   "nome": "Assunto 34 de Geografia",
+   "incidencia": 0.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 33
+  },
+  {
+   "id": "Geografia#34",
+   "aba": "Geografia",
+   "nome": "Assunto 35 de Geografia",
+   "incidencia": 0.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 34
+  },
+  {
+   "id": "Geografia#35",
+   "aba": "Geografia",
+   "nome": "Assunto 36 de Geografia",
+   "incidencia": 0.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 35
+  },
+  {
+   "id": "Geografia#36",
+   "aba": "Geografia",
+   "nome": "Assunto 37 de Geografia",
+   "incidencia": 0.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 36
+  },
+  {
+   "id": "Geografia#novo-a-37",
+   "aba": "Geografia",
+   "nome": "Assunto 38 de Geografia",
+   "incidencia": 0.5,
+   "baseQuestoes": 4,
+   "foraDoEdital": false,
+   "ordem": 37
+  },
+  {
+   "id": "Geografia#novo-a-38",
+   "aba": "Geografia",
+   "nome": "Assunto 39 de Geografia",
+   "incidencia": 0.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 38
+  },
+  {
+   "id": "Geografia#novo-a-39",
+   "aba": "Geografia",
+   "nome": "Assunto 40 de Geografia",
+   "incidencia": 0.2,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 39
+  },
+  {
+   "id": "Geografia#novo-b-40",
+   "aba": "Geografia",
+   "nome": "Assunto 41 de Geografia",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 40
+  },
+  {
+   "id": "Geografia#novo-b-41",
+   "aba": "Geografia",
+   "nome": "Assunto 42 de Geografia",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 41
+  },
+  {
+   "id": "Geografia#novo-b-42",
+   "aba": "Geografia",
+   "nome": "Assunto 43 de Geografia",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 42
+  },
+  {
+   "id": "Geografia#novo-b-43",
+   "aba": "Geografia",
+   "nome": "Assunto 44 de Geografia",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 43
+  },
+  {
+   "id": "Geografia#novo-b-44",
+   "aba": "Geografia",
+   "nome": "Assunto 45 de Geografia",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 44
+  },
+  {
+   "id": "Geografia#novo-b-45",
+   "aba": "Geografia",
+   "nome": "Assunto 46 de Geografia",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 45
+  },
+  {
+   "id": "Direito Administrativo#0",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 1 de Direito Administrativo",
+   "incidencia": 30.5,
+   "baseQuestoes": 40,
+   "foraDoEdital": false,
+   "ordem": 0
+  },
+  {
+   "id": "Direito Administrativo#1",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 2 de Direito Administrativo",
+   "incidencia": 26.6,
+   "baseQuestoes": 19,
+   "foraDoEdital": false,
+   "ordem": 1
+  },
+  {
+   "id": "Direito Administrativo#2",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 3 de Direito Administrativo",
+   "incidencia": 26.6,
+   "baseQuestoes": 19,
+   "foraDoEdital": false,
+   "ordem": 2
+  },
+  {
+   "id": "Direito Administrativo#3",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 4 de Direito Administrativo",
+   "incidencia": 26.6,
+   "baseQuestoes": 18,
+   "foraDoEdital": false,
+   "ordem": 3
+  },
+  {
+   "id": "Direito Administrativo#4",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 5 de Direito Administrativo",
+   "incidencia": 21.9,
+   "baseQuestoes": 15,
+   "foraDoEdital": false,
+   "ordem": 4
+  },
+  {
+   "id": "Direito Administrativo#5",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 6 de Direito Administrativo",
+   "incidencia": 21.9,
+   "baseQuestoes": 15,
+   "foraDoEdital": false,
+   "ordem": 5
+  },
+  {
+   "id": "Direito Administrativo#6",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 7 de Direito Administrativo",
+   "incidencia": 14.6,
+   "baseQuestoes": 14,
+   "foraDoEdital": false,
+   "ordem": 6
+  },
+  {
+   "id": "Direito Administrativo#7",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 8 de Direito Administrativo",
+   "incidencia": 14.6,
+   "baseQuestoes": 14,
+   "foraDoEdital": false,
+   "ordem": 7
+  },
+  {
+   "id": "Direito Administrativo#8",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 9 de Direito Administrativo",
+   "incidencia": 9.9,
+   "baseQuestoes": 10,
+   "foraDoEdital": false,
+   "ordem": 8
+  },
+  {
+   "id": "Direito Administrativo#9",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 10 de Direito Administrativo",
+   "incidencia": 3.9,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 9
+  },
+  {
+   "id": "Direito Administrativo#10",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 11 de Direito Administrativo",
+   "incidencia": 1.1,
+   "baseQuestoes": 5,
+   "foraDoEdital": false,
+   "ordem": 10
+  },
+  {
+   "id": "Direito Administrativo#11",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 12 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 59,
+   "foraDoEdital": true,
+   "ordem": 11
+  },
+  {
+   "id": "Direito Administrativo#12",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 13 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 37,
+   "foraDoEdital": true,
+   "ordem": 12
+  },
+  {
+   "id": "Direito Administrativo#13",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 14 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 27,
+   "foraDoEdital": true,
+   "ordem": 13
+  },
+  {
+   "id": "Direito Administrativo#14",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 15 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 16,
+   "foraDoEdital": true,
+   "ordem": 14
+  },
+  {
+   "id": "Direito Administrativo#15",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 16 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 16,
+   "foraDoEdital": true,
+   "ordem": 15
+  },
+  {
+   "id": "Direito Administrativo#16",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 17 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 12,
+   "foraDoEdital": true,
+   "ordem": 16
+  },
+  {
+   "id": "Direito Administrativo#17",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 18 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 6,
+   "foraDoEdital": true,
+   "ordem": 17
+  },
+  {
+   "id": "Direito Administrativo#18",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 19 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 3,
+   "foraDoEdital": true,
+   "ordem": 18
+  },
+  {
+   "id": "Direito Administrativo#19",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 20 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 5,
+   "foraDoEdital": true,
+   "ordem": 19
+  },
+  {
+   "id": "Direito Administrativo#20",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 21 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 5,
+   "foraDoEdital": true,
+   "ordem": 20
+  },
+  {
+   "id": "Direito Administrativo#21",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 22 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 3,
+   "foraDoEdital": true,
+   "ordem": 21
+  },
+  {
+   "id": "Direito Administrativo#22",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 23 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 5,
+   "foraDoEdital": true,
+   "ordem": 22
+  },
+  {
+   "id": "Direito Administrativo#novo-a-23",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 24 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 23
+  },
+  {
+   "id": "Direito Administrativo#novo-b-24",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 25 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 24
+  },
+  {
+   "id": "Direito Administrativo#novo-b-25",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 26 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 25
+  },
+  {
+   "id": "Direito Administrativo#novo-b-26",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 27 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 26
+  },
+  {
+   "id": "Direito Administrativo#novo-b-27",
+   "aba": "Direito Administrativo",
+   "nome": "Assunto 28 de Direito Administrativo",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 27
+  },
+  {
+   "id": "Ética#0",
+   "aba": "Ética",
+   "nome": "Assunto 1 de Ética",
+   "incidencia": 32.3,
+   "baseQuestoes": 6,
+   "foraDoEdital": false,
+   "ordem": 0
+  },
+  {
+   "id": "Ética#1",
+   "aba": "Ética",
+   "nome": "Assunto 2 de Ética",
+   "incidencia": 30.8,
+   "baseQuestoes": 4,
+   "foraDoEdital": false,
+   "ordem": 1
+  },
+  {
+   "id": "Ética#2",
+   "aba": "Ética",
+   "nome": "Assunto 3 de Ética",
+   "incidencia": 25.5,
+   "baseQuestoes": 1,
+   "foraDoEdital": false,
+   "ordem": 2
+  },
+  {
+   "id": "Ética#3",
+   "aba": "Ética",
+   "nome": "Assunto 4 de Ética",
+   "incidencia": 14.8,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 3
+  },
+  {
+   "id": "Ética#novo-b-4",
+   "aba": "Ética",
+   "nome": "Assunto 5 de Ética",
+   "incidencia": null,
+   "baseQuestoes": 0,
+   "foraDoEdital": false,
+   "ordem": 4
+  },
+  {
+   "id": "Tecnologia da Informação#0",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 1 de Tecnologia da Informação",
+   "incidencia": 25.4,
+   "baseQuestoes": 52,
+   "foraDoEdital": false,
+   "ordem": 0
+  },
+  {
+   "id": "Tecnologia da Informação#1",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 2 de Tecnologia da Informação",
+   "incidencia": 23.5,
+   "baseQuestoes": 32,
+   "foraDoEdital": false,
+   "ordem": 1
+  },
+  {
+   "id": "Tecnologia da Informação#2",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 3 de Tecnologia da Informação",
+   "incidencia": 21.5,
+   "baseQuestoes": 27,
+   "foraDoEdital": false,
+   "ordem": 2
+  },
+  {
+   "id": "Tecnologia da Informação#3",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 4 de Tecnologia da Informação",
+   "incidencia": 15.5,
+   "baseQuestoes": 19,
+   "foraDoEdital": false,
+   "ordem": 3
+  },
+  {
+   "id": "Tecnologia da Informação#4",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 5 de Tecnologia da Informação",
+   "incidencia": 16.4,
+   "baseQuestoes": 21,
+   "foraDoEdital": false,
+   "ordem": 4
+  },
+  {
+   "id": "Tecnologia da Informação#5",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 6 de Tecnologia da Informação",
+   "incidencia": 15.5,
+   "baseQuestoes": 19,
+   "foraDoEdital": false,
+   "ordem": 5
+  },
+  {
+   "id": "Tecnologia da Informação#6",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 7 de Tecnologia da Informação",
+   "incidencia": 4.5,
+   "baseQuestoes": 13,
+   "foraDoEdital": false,
+   "ordem": 6
+  },
+  {
+   "id": "Tecnologia da Informação#7",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 8 de Tecnologia da Informação",
+   "incidencia": 3.3,
+   "baseQuestoes": 12,
+   "foraDoEdital": false,
+   "ordem": 7
+  },
+  {
+   "id": "Tecnologia da Informação#8",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 9 de Tecnologia da Informação",
+   "incidencia": 2.7,
+   "baseQuestoes": 8,
+   "foraDoEdital": false,
+   "ordem": 8
+  },
+  {
+   "id": "Tecnologia da Informação#9",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 10 de Tecnologia da Informação",
+   "incidencia": 1.8,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 9
+  },
+  {
+   "id": "Tecnologia da Informação#10",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 11 de Tecnologia da Informação",
+   "incidencia": 1.8,
+   "baseQuestoes": 6,
+   "foraDoEdital": false,
+   "ordem": 10
+  },
+  {
+   "id": "Tecnologia da Informação#11",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 12 de Tecnologia da Informação",
+   "incidencia": 1.8,
+   "baseQuestoes": 6,
+   "foraDoEdital": false,
+   "ordem": 11
+  },
+  {
+   "id": "Tecnologia da Informação#12",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 13 de Tecnologia da Informação",
+   "incidencia": 1.4,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 12
+  },
+  {
+   "id": "Tecnologia da Informação#13",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 14 de Tecnologia da Informação",
+   "incidencia": 1.8,
+   "baseQuestoes": 7,
+   "foraDoEdital": false,
+   "ordem": 13
+  },
+  {
+   "id": "Tecnologia da Informação#14",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 15 de Tecnologia da Informação",
+   "incidencia": 1.7,
+   "baseQuestoes": 5,
+   "foraDoEdital": false,
+   "ordem": 14
+  },
+  {
+   "id": "Tecnologia da Informação#15",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 16 de Tecnologia da Informação",
+   "incidencia": 1.7,
+   "baseQuestoes": 5,
+   "foraDoEdital": false,
+   "ordem": 15
+  },
+  {
+   "id": "Tecnologia da Informação#16",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 17 de Tecnologia da Informação",
+   "incidencia": 1.7,
+   "baseQuestoes": 4,
+   "foraDoEdital": false,
+   "ordem": 16
+  },
+  {
+   "id": "Tecnologia da Informação#17",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 18 de Tecnologia da Informação",
+   "incidencia": 1.4,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 17
+  },
+  {
+   "id": "Tecnologia da Informação#18",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 19 de Tecnologia da Informação",
+   "incidencia": 1.4,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 18
+  },
+  {
+   "id": "Tecnologia da Informação#19",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 20 de Tecnologia da Informação",
+   "incidencia": 1.4,
+   "baseQuestoes": 3,
+   "foraDoEdital": false,
+   "ordem": 19
+  },
+  {
+   "id": "Tecnologia da Informação#20",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 21 de Tecnologia da Informação",
+   "incidencia": 0.8,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 20
+  },
+  {
+   "id": "Tecnologia da Informação#21",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 22 de Tecnologia da Informação",
+   "incidencia": 0.8,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 21
+  },
+  {
+   "id": "Tecnologia da Informação#22",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 23 de Tecnologia da Informação",
+   "incidencia": 0.8,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 22
+  },
+  {
+   "id": "Tecnologia da Informação#23",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 24 de Tecnologia da Informação",
+   "incidencia": 0.8,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 23
+  },
+  {
+   "id": "Tecnologia da Informação#24",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 25 de Tecnologia da Informação",
+   "incidencia": 0.8,
+   "baseQuestoes": 2,
+   "foraDoEdital": false,
+   "ordem": 24
+  },
+  {
+   "id": "Tecnologia da Informação#25",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 26 de Tecnologia da Informação",
+   "incidencia": null,
+   "baseQuestoes": 51,
+   "foraDoEdital": true,
+   "ordem": 25
+  },
+  {
+   "id": "Tecnologia da Informação#26",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 27 de Tecnologia da Informação",
+   "incidencia": null,
+   "baseQuestoes": 25,
+   "foraDoEdital": true,
+   "ordem": 26
+  },
+  {
+   "id": "Tecnologia da Informação#27",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 28 de Tecnologia da Informação",
+   "incidencia": null,
+   "baseQuestoes": 15,
+   "foraDoEdital": true,
+   "ordem": 27
+  },
+  {
+   "id": "Tecnologia da Informação#28",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 29 de Tecnologia da Informação",
+   "incidencia": null,
+   "baseQuestoes": 12,
+   "foraDoEdital": true,
+   "ordem": 28
+  },
+  {
+   "id": "Tecnologia da Informação#29",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 30 de Tecnologia da Informação",
+   "incidencia": null,
+   "baseQuestoes": 10,
+   "foraDoEdital": true,
+   "ordem": 29
+  },
+  {
+   "id": "Tecnologia da Informação#30",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 31 de Tecnologia da Informação",
+   "incidencia": null,
+   "baseQuestoes": 8,
+   "foraDoEdital": true,
+   "ordem": 30
+  },
+  {
+   "id": "Tecnologia da Informação#31",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 32 de Tecnologia da Informação",
+   "incidencia": null,
+   "baseQuestoes": 6,
+   "foraDoEdital": true,
+   "ordem": 31
+  },
+  {
+   "id": "Tecnologia da Informação#32",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 33 de Tecnologia da Informação",
+   "incidencia": null,
+   "baseQuestoes": 3,
+   "foraDoEdital": true,
+   "ordem": 32
+  },
+  {
+   "id": "Tecnologia da Informação#33",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 34 de Tecnologia da Informação",
+   "incidencia": null,
+   "baseQuestoes": 3,
+   "foraDoEdital": true,
+   "ordem": 33
+  },
+  {
+   "id": "Tecnologia da Informação#34",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 35 de Tecnologia da Informação",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 34
+  },
+  {
+   "id": "Tecnologia da Informação#35",
+   "aba": "Tecnologia da Informação",
+   "nome": "Assunto 36 de Tecnologia da Informação",
+   "incidencia": null,
+   "baseQuestoes": 2,
+   "foraDoEdital": true,
+   "ordem": 35
+  }
+ ],
+ "registrosGuerrilha": [
+  {
+   "id": "gue-Raciocínio Lógico-0",
+   "temaId": "Raciocínio Lógico#4",
+   "data": "2026-09-30",
+   "feitas": 9,
+   "acertos": 7
+  },
+  {
+   "id": "gue-Raciocínio Lógico-1",
+   "temaId": "Raciocínio Lógico#1",
+   "data": "2026-09-30",
+   "feitas": 6,
+   "acertos": 6
+  },
+  {
+   "id": "gue-Raciocínio Lógico-2",
+   "temaId": "Raciocínio Lógico#2",
+   "data": "2026-10-07",
+   "feitas": 14,
+   "acertos": 9
+  },
+  {
+   "id": "gue-Raciocínio Lógico-3",
+   "temaId": "Raciocínio Lógico#0",
+   "data": "2026-10-16",
+   "feitas": 12,
+   "acertos": 8
+  }
+ ]
+}
