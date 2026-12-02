@@ -11,7 +11,7 @@ Responder sempre em **português do Brasil**, simples, sem jargão. Explicar pas
 - Vite + React + TypeScript; testes com Vitest. Só no navegador.
 - Dados: Firebase (Firestore + login Google), configurado pelo `.env.local` (`VITE_FB_*`; modelo em `.env.example`, passo a passo em `INSTALAR.md`). Sem o `.env.local` o app roda "só neste aparelho" (`firebaseConfigurado` em `src/dados/firebase.ts`). Funciona sem internet.
 - O nome do app ("Até a Posse") fica numa constante só (`src/nomeApp.ts`), e também no `public/manifest.webmanifest` (nome completo, igual ao da loja: "Até a Posse: Organizar Estudos"; nome curto: "Até a Posse"). No topo o nome aparece igual em todos os temas.
-- `public/`: app instalável (PWA) com `manifest.webmanifest`, ícones e `sw.js` (service worker à mão, sem dependência); `privacidade.html` é a política de privacidade, ligada nos Ajustes. Os ícones (estante com três livros e chapéu de formatura, fundo verde) vêm de `ferramentas/gerar_icones.py`. `.well-known/assetlinks.json` é provisório (a impressão digital da chave do pacote Android entra depois).
+- `public/`: app instalável (PWA) com `manifest.webmanifest`, ícones e `sw.js` (service worker à mão, sem dependência); `privacidade.html` é a política de privacidade e `sobre.html` a página "O que é e como funciona" (ligadas nos Ajustes; a `sobre` também na tela Entrar); `robots.txt`, `sitemap.xml` e `compartilhar.png` (imagem de compartilhamento, de `ferramentas/gerar_compartilhar.py`) são para a busca; o endereço `ateaposse.web.app` aparece nesses arquivos e no `index.html` (ver `INSTALAR.md`). Os ícones (estante com três livros e chapéu de formatura, fundo verde) vêm de `ferramentas/gerar_icones.py`. `.well-known/assetlinks.json` é provisório (a impressão digital da chave do pacote Android entra depois).
 
 ## Comandos
 
@@ -52,6 +52,36 @@ Outros arquivos:
 9. **Textos sempre em dia, no mesmo commit:** o `SPEC.md` (sempre que mudar como o app funciona), o `README.md` (como instalar, testar, o que o app faz e a contagem de testes) e o `CLAUDE.md` da parte que mudou.
 10. Não escrever dado pessoal nem de uma prova real em código, testes ou textos: exemplos sempre genéricos.
 
+## Padrão de commit
+
+Só commitar com o "sim" da pessoa. Formato:
+
+```
+tipo: resumo curto do que mudou
+
+- O que mudou (um item por assunto)
+- Por que, quando não for óbvio
+
+Co-Authored-By: ...
+```
+
+| Tipo | Quando usar |
+| --- | --- |
+| `novo` | função, tela ou página nova |
+| `correção` | conserto de defeito |
+| `visual` | só aparência |
+| `regra` | mudou uma regra de estudo ou de conta |
+| `textos` | só `.md` ou textos do app |
+| `testes` | só testes |
+| `ajuste` | o resto: limpeza, bibliotecas, configuração |
+
+- Em português simples, resumo com até 72 letras, sem ponto final, dizendo o resultado ("correção: app abre sem internet depois de ver a privacidade").
+- **Um assunto por commit.** Dois assuntos independentes = dois commits. Os `.md` e os testes da mudança vão no mesmo commit dela.
+- Antes: `npm test` inteiro e `npm run build` passando.
+- Mudou o cache do `sw.js`? Dizer o número novo na lista.
+- Nenhum dado pessoal na mensagem. Autor sempre com e-mail `noreply`.
+- A linha `Co-Authored-By` entra quando o Claude ajudou.
+
 ## Armadilhas
 
 - **Revisão de 4 grupos = posição na fila, nunca número da aula.** Uma versão antiga bugou exatamente aqui. A aula B da sessão n é a da sessão n-1 da fila (C = n-4, D = n-8), e a fila pode estar fora da ordem dos números. Detalhes em `src/motor/CLAUDE.md` e no `SPEC.md` (seção 3).
@@ -59,7 +89,7 @@ Outros arquivos:
 - **O app nunca recoloca uma matéria sozinho.** Ele avisa que a matéria está numa sessão anterior à que os dados mostram e mostra a prova; quem aperta "Recolocar" é a pessoa.
 - **A sessão atual de uma matéria nunca volta para trás** ao juntar dados de dois aparelhos (`mesclarMaterias`).
 - **A aula nunca volta para Leitura sozinha.** Só a pessoa, com "Fase: Leitura".
-- **Service worker (`public/sw.js`) só roda no build** (`import.meta.env.PROD` em `src/main.tsx`), nunca no dev (5180). Mudou arquivo guardado? Trocar o número do cache (hoje `ciclo-v5`) em `sw.js` para forçar atualização. Testar sem internet só no 5181: abrir, recarregar uma vez, parar o servidor e recarregar.
+- **Service worker (`public/sw.js`) só roda no build** (`import.meta.env.PROD` em `src/main.tsx`), nunca no dev (5180). Mudou arquivo guardado? Trocar o número do cache (hoje `ciclo-v6`) em `sw.js` para forçar atualização. Testar sem internet só no 5181: abrir, recarregar uma vez, parar o servidor e recarregar.
 - **Cópia de segurança:** o arquivo baixado se chama `ate-a-posse-copia-dd-mm-aaaa.json`, mas o identificador interno dentro dele continua `ciclo-caveira` DE PROPÓSITO, para as cópias antigas abrirem. Não trocar.
 - **Só as portas 5180 e 5181.**
 - **Recursos ocultos:** não religar `src/recursosOcultos.ts` sem a pessoa pedir.

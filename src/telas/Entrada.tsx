@@ -52,6 +52,9 @@ export function Portao({ children }: { children: ReactNode }) {
         )}
         <button className="btn" onClick={nuvem.usarLocal}>Usar só neste aparelho</button>
       </div>
+      <p className="vazio">
+        <a href="./sobre.html" target="_blank" rel="noopener" style={{ display: 'inline-block', padding: '10px 0' }}>O que é e como funciona</a>
+      </p>
     </section>
   );
 }

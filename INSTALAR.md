@@ -123,6 +123,13 @@ Só faça esta parte se quiser o app num endereço da internet. Se for usar só 
 
 4. Para o login Google funcionar nesse endereço, no console do Firebase vá em **Authentication > Settings > Authorized domains** (ou **Configurações > Domínios autorizados**) e confira se o domínio `SEU-PROJETO.web.app` está na lista. Normalmente já está.
 
+5. **Troque o endereço do site.** Os arquivos abaixo trazem o endereço `ateaposse.web.app` (usado pelos buscadores e na hora de compartilhar o link). Se você publica a sua própria cópia, troque esse endereço pelo seu em todos eles, antes do `npm run build`:
+
+   - `index.html` (link canônico e as metas de compartilhamento);
+   - `public/sobre.html` (link canônico e metas de compartilhamento);
+   - `public/robots.txt` (linha do mapa do site);
+   - `public/sitemap.xml` (os três endereços).
+
 Para publicar tudo de uma vez (regras e site), use `npx firebase deploy`.
 
 ---

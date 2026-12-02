@@ -109,6 +109,7 @@ button, input, select { font: inherit; }
 
 .rotulo { margin: 0; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--bone-dim); }
 .vazio { color: var(--bone-dim); margin: 0; }
+.vazio a { color: inherit; } /* o azul padrão do navegador some nos temas escuros */
 .num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
 
 /* ---------- Hoje ---------- */

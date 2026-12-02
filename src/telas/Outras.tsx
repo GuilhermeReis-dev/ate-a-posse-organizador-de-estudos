@@ -689,7 +689,11 @@ export function Ajustes() {
       </section>
       <CopiaSeguranca />
       <EspacoNuvem />
-      <p className="vazio"><a href="./privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></p>
+      <p className="vazio">
+        <a href="./privacidade.html" target="_blank" rel="noopener" style={{ display: 'inline-block', padding: '10px 0' }}>Política de privacidade</a>
+        {' · '}
+        <a href="./sobre.html" target="_blank" rel="noopener" style={{ display: 'inline-block', padding: '10px 0' }}>Sobre o app</a>
+      </p>
     </div>
   );
 }

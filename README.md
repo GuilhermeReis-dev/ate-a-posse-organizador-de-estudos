@@ -15,7 +15,7 @@ O app começa **vazio**. Você cadastra as suas matérias, as aulas de cada uma 
 
 Para ajudar: o Hoje mostra os **Primeiros passos** enquanto o app está vazio (eles também ficam nos Ajustes), e cada tela tem um ícone **"i"** que explica como usá-la.
 
-Dá para **instalar o app na tela inicial** do celular ou do PC pelo próprio navegador, e ele **funciona sem internet**. A política de privacidade está em [public/privacidade.html](public/privacidade.html).
+Dá para **instalar o app na tela inicial** do celular ou do PC pelo próprio navegador, e ele **funciona sem internet**. A política de privacidade está em [public/privacidade.html](public/privacidade.html). A página [public/sobre.html](public/sobre.html) explica o app, passo a passo.
 
 ## Como usar os dados
 
