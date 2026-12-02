@@ -125,7 +125,7 @@ Só faça esta parte se quiser o app num endereço da internet. Se for usar só 
 
 5. **Troque o endereço do site.** Os arquivos abaixo trazem o endereço `ateaposse.web.app` (usado pelos buscadores e na hora de compartilhar o link). Se você publica a sua própria cópia, troque esse endereço pelo seu em todos eles, antes do `npm run build`:
 
-   - `index.html` (link canônico e as metas de compartilhamento);
+   - `index.html` (link canônico e as metas de compartilhamento; a linha `google-site-verification` é do site original: troque pela sua ou apague);
    - `public/sobre.html` (link canônico e metas de compartilhamento);
    - `public/robots.txt` (linha do mapa do site);
    - `public/sitemap.xml` (os três endereços).
