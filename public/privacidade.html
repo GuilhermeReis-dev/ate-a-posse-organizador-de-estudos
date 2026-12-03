@@ -19,7 +19,7 @@
 <body>
 <main>
   <h1>Política de privacidade — Até a Posse</h1>
-  <p class="data">Atualizada em 02/12/2026</p>
+  <p class="data">Atualizada em 03/12/2026</p>
 
   <p>O Até a Posse é um app de ciclo de estudos que roda no seu navegador. Esta página explica, em palavras simples, quais dados ele guarda e onde.</p>
 
@@ -29,19 +29,21 @@
   <h2>Onde os dados ficam</h2>
   <ul>
     <li><strong>No seu aparelho:</strong> uma cópia fica sempre no armazenamento do navegador (localStorage). Alguns itens ficam só no aparelho, como a música escolhida para o fim do bloco, o tema do aparelho e o cronômetro em andamento.</li>
-    <li><strong>Na nuvem, só se você entrar com Google:</strong> os dados do app são gravados no Firestore, o banco do Firebase ligado a este app, separados por conta (cada pessoa só tem a sua área). Sem entrar, nada sai do seu aparelho. Se o app estiver sem Firebase configurado, o login nem aparece e tudo fica só no aparelho.</li>
+    <li><strong>Na nuvem, só se você entrar com Google:</strong> os dados do app são gravados no Firestore, o banco do Firebase ligado a este app, separados por conta (cada pessoa só tem a sua área). Sem entrar, os seus dados de estudo não saem do aparelho. Se o app estiver sem Firebase configurado, o login nem aparece e tudo fica só no aparelho.</li>
   </ul>
 
   <h2>O que o login com Google usa</h2>
-  <p>O login é feito pelo Firebase Authentication, numa janela do próprio Google. O app usa apenas a identificação da sua conta (um código interno e o e-mail, que aparece nos Ajustes para você saber em qual conta está). O app nunca vê a sua senha do Google.</p>
+  <p>O login é feito pelo Firebase Authentication, numa janela do próprio Google. O app usa só um código interno da sua conta, para separar os seus dados dos das outras pessoas, e o e-mail, que aparece nos Ajustes para você saber em qual conta está. O app nunca vê a sua senha do Google.</p>
+  <p>Ao entrar, o Google também envia o nome e a foto da sua conta. O app não mostra nem usa o nome e a foto, mas o Firebase Authentication pode guardá-los no cadastro de login, junto com o e-mail, o código interno e as datas de criação da conta e do último acesso. Uma cópia desses dados fica no seu navegador enquanto você estiver conectado. Por segurança, o Firebase também registra o endereço IP e o tipo de navegador, e o processamento do login é feito nos Estados Unidos. Veja <a href="https://firebase.google.com/support/privacy">a página de privacidade do Firebase</a>.</p>
 
   <h2>Anúncios, venda de dados e rastreamento</h2>
-  <p>O app não tem anúncios, não tem ferramentas de análise ou rastreamento (como Google Analytics) e não vende nem compartilha seus dados com ninguém. As únicas conversas com a internet são as do login Google e as do Firestore, quando você entra na sua conta.</p>
+  <p>O app não tem anúncios, não tem ferramentas de análise ou rastreamento (como Google Analytics) e não vende os seus dados. Se você entrar com Google, o login e os dados da nuvem ficam nos servidores do Google (Firebase), que presta esse serviço ao app; fora isso, eles não são passados a ninguém. O app só usa a internet para carregar as próprias páginas (a hospedagem, que também é do Firebase, pode registrar o endereço IP) e, com login, para falar com o Google e o Firestore.</p>
 
   <h2>Como apagar seus dados</h2>
   <ul>
     <li><strong>No aparelho:</strong> ao apagar os dados da nuvem, escolha apagar também os dados deste aparelho. Ou apague os dados do site nas configurações do navegador (ou desinstale o app, se o instalou na tela inicial). Isso apaga a cópia local, a música e os ajustes daquele aparelho.</li>
-    <li><strong>Na nuvem:</strong> entre no app, vá em Ajustes e toque em "Apagar meus dados da nuvem". O app pede confirmação, apaga para sempre os seus dados guardados na nuvem e sai da sua conta. Depois ele pergunta se você quer apagar também os dados deste aparelho. Se preferir, também dá para pedir a remoção a quem mantém o Firebase usado pelo app (veja abaixo); quem instalou o próprio Firebase pode apagar os dados direto no console dele.</li>
+    <li><strong>Na nuvem:</strong> entre no app, vá em Ajustes e toque em "Apagar meus dados da nuvem". O app pede confirmação, apaga para sempre os seus dados de estudo guardados na nuvem e sai da sua conta. Depois ele pergunta se você quer apagar também os dados deste aparelho. Se preferir, também dá para pedir a remoção a quem mantém o Firebase usado pelo app (veja abaixo); quem instalou o próprio Firebase pode apagar os dados direto no console dele.</li>
+    <li><strong>No cadastro de login:</strong> o botão acima não apaga o cadastro do Firebase Authentication (e-mail, nome, foto e código interno). Para apagar também esse cadastro, escreva para o e-mail de contato abaixo, usando o mesmo e-mail da conta.</li>
   </ul>
 
   <h2>Quem instala o próprio Firebase</h2>
