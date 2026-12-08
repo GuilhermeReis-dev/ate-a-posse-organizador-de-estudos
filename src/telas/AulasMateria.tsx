@@ -51,7 +51,10 @@ export function AulasMateria({ m, onFechar }: { m: Materia; onFechar: () => void
             <p className="vazio">As aulas novas entram no fim da fila. Use "Aula 01 - Tema": o que vem antes do " - " é o nome da aula e o resto é o tema.</p>
           </>
         )}
-        {linhas.length === 0 && <p className="vazio">Nenhuma aula ainda. Cole a lista acima para começar.</p>}
+        {m.modo === 'guerrilha' && (
+          <p className="vazio">Matéria em Guerrilha: ela usa assuntos, não aulas. Para adicionar, feche esta janela, abra a aba Guerrilha e toque em "+ Adicionar assunto".</p>
+        )}
+        {m.modo !== 'guerrilha' && linhas.length === 0 && <p className="vazio">Nenhuma aula ainda. Cole a lista acima para começar.</p>}
         {linhas.length > 0 && <p className="vazio">Toque em Ficha para ver ou mudar PDF/site, incidência e a faixa laranja. Para juntar aulas, marque 2 ou mais que ainda não foram abertas.</p>}
         <ul className="lista-ordem">
           {linhas.map((l, i) => (
@@ -84,11 +87,13 @@ export function AulasMateria({ m, onFechar }: { m: Materia; onFechar: () => void
         </ul>
         {tirando && <p className="aviso-baixa">Tirar a aula a esconde da fila. Só dá para tirar aulas que ainda não foram abertas.</p>}
         <div className="controles">
-          <button className="btn" disabled={marcadasValidas.length < 2}
-            onClick={() => { agir({ tipo: 'juntarAulas', materiaId: m.id, aulaIds: marcadasValidas }); setMarcadas([]); }}>
-            Juntar{marcadasValidas.length >= 2 ? ` (${marcadasValidas.length})` : ''}
-          </button>
-          <button className="btn" onClick={() => setOrdem(true)}>Mudar ordem das aulas</button>
+          {linhas.length > 0 && <>
+            <button className="btn" disabled={marcadasValidas.length < 2}
+              onClick={() => { agir({ tipo: 'juntarAulas', materiaId: m.id, aulaIds: marcadasValidas }); setMarcadas([]); }}>
+              Juntar{marcadasValidas.length >= 2 ? ` (${marcadasValidas.length})` : ''}
+            </button>
+            <button className="btn" onClick={() => setOrdem(true)}>Mudar ordem das aulas</button>
+          </>}
           <button className="btn" onClick={onFechar}>Fechar</button>
         </div>
       </div>

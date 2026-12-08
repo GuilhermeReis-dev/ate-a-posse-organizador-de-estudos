@@ -258,12 +258,22 @@ function EditarAulaAtual({ nome, minutos, total, valor, onSalvar, onFechar, onOr
             <label>Parte da prova (opcional)<input type="text" value={parte} onChange={(e) => setParte(e.target.value)} placeholder="ex.: P1" /></label>
           </div>
         )}
-        <p className="rotulo" style={{ marginTop: 12 }}>Aula atual</p>
-        <div className="contador">
-          <button className="btn" onClick={() => setV(Math.max(0, v - 1))} aria-label="Menos uma">−</button>
-          <span className="num">{v} <small>de {total}</small></span>
-          <button className="btn" onClick={() => setV(Math.min(total, v + 1))} aria-label="Mais uma">+</button>
-        </div>
+        {/* Sem aulas, o contador "0 de 0" não faz nada: no lugar dele vai o caminho para cadastrar. */}
+        <p className="rotulo" style={{ marginTop: 12 }}>{total ? 'Aula atual' : 'Aulas'}</p>
+        {total > 0 ? (
+          <div className="contador">
+            <button className="btn" onClick={() => setV(Math.max(0, v - 1))} aria-label="Menos uma">−</button>
+            <span className="num">{v} <small>de {total}</small></span>
+            <button className="btn" onClick={() => setV(Math.min(total, v + 1))} aria-label="Mais uma">+</button>
+          </div>
+        ) : emGuerrilha ? (
+          <p className="vazio">Matéria em Guerrilha: ela usa assuntos, não aulas. Para adicionar, abra a aba Guerrilha.</p>
+        ) : (
+          <>
+            <p className="vazio">Esta matéria ainda não tem aulas.</p>
+            <div className="controles"><button className="btn btn-destaque" onClick={onOrdem}>Adicionar aulas</button></div>
+          </>
+        )}
         <label className="linha">Minutos no ciclo
           <input inputMode="numeric" value={min} onChange={(e) => setMin(e.target.value.replace(/\D/g, ''))} />
         </label>
@@ -275,7 +285,7 @@ function EditarAulaAtual({ nome, minutos, total, valor, onSalvar, onFechar, onOr
           }}>Salvar</button>
           <button className="btn" onClick={onFechar}>Cancelar</button>
         </div>
-        <div className="controles"><button className="btn btn-destaque" onClick={onOrdem}>Aulas: fichas e ordem</button></div>
+        {(total > 0 || emGuerrilha) && <div className="controles"><button className="btn btn-destaque" onClick={onOrdem}>Aulas: fichas e ordem</button></div>}
         {/* Colocar em guerrilha (17/11/2026): igual a Raciocínio Lógico. Só some quando a matéria já está em guerrilha. */}
         {!confirmarTirar && <div className="controles"><button className="btn" onClick={() => setConfirmarTirar(true)}>Tirar do ciclo</button></div>}
         {confirmarTirar && (
@@ -387,7 +397,11 @@ function AdicionarMateria({ opcoes, onAdicionar, onFechar }: {
 export function Guerrilha() {
   const { estado, agir } = useEstado();
   const ocultas = estado.config.abasOcultas ?? [];
-  const todas = [...new Set(estado.temas.map((t) => t.aba))];
+  // Matéria em guerrilha ganha a aba mesmo sem assunto: é nela que fica o "+ Adicionar assunto".
+  const todas = [...new Set([
+    ...estado.temas.map((t) => t.aba),
+    ...estado.materias.flatMap((m) => (m.modo === 'guerrilha' && m.abaGuerrilha ? [m.abaGuerrilha] : [])),
+  ])];
   const abas = todas.filter((a) => !ocultas.includes(a));
   // Abre direto na matéria da vez no ciclo, se ela está em guerrilha (17/11/2026).
   const daVezNoCiclo = estado.materias.find((m) => m.id === slotAtual(estado.ciclo)?.materiaId);

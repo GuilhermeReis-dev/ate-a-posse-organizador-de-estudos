@@ -226,7 +226,7 @@ Ao salvar, o app cria a matéria (`criarMateria`) e a põe no ciclo (`adicionarA
 
 **Editar a matéria** (tocar nela): nome, matéria de conta e prova (`editarMateria`; o id nunca muda), e **Tirar do ciclo** (com confirmação; `tirarDoCiclo`). Cada linha mostra tempo, total de aulas, aula atual, % feito e previsão de término pelo ritmo ("Sem aulas" quando a matéria não tem nenhuma). Dá para mudar a ordem do ciclo e os minutos de uma vaga.
 
-**Aulas: fichas e ordem** (nos detalhes da matéria):
+**Aulas: fichas e ordem** (nos detalhes da matéria). Matéria ainda sem aulas mostra no lugar o botão **Adicionar aulas** (que abre a mesma janela), sem o contador de aula atual. Matéria em guerrilha não tem o campo de colar: a janela manda para a aba Guerrilha.
 
 - **Colar aulas:** "Cole as aulas, uma por linha". Uma linha como "Aula 01 - Tema" vira rótulo e tema (`adicionarAulas`). As aulas entram no fim da fila.
 - **Juntar aulas:** marcar 2 ou mais aulas ainda não abertas e sem registro e tocar em **Juntar** (`juntarAulas`).
@@ -242,7 +242,7 @@ Abre na matéria da vez. Duas visões, e o app lembra a última: **Por aula** (u
 
 ### 5.5 Tática de Guerrilha
 
-A Guerrilha começa vazia, e a tela explica como começar: **+ Adicionar assunto** (nome, incidência opcional em %, base de questões e "fora do edital").
+A Guerrilha começa vazia, e a tela explica como começar. Toda matéria em guerrilha tem a sua aba, mesmo sem nenhum assunto, com o botão **+ Adicionar assunto** (nome, incidência opcional em %, base de questões e "fora do edital").
 
 - Uma lista por matéria, do maior % de incidência para o menor, com os "fora do edital" no fim. Assunto sem incidência fica no fim do grupo, como "sem dado". Dá para ocultar abas ("Matérias ocultas").
 - **Abre na matéria da vez:** se a matéria da vez no ciclo está em guerrilha, a aba já abre na lista dela e rola até o assunto da vez. Senão, abre na primeira aba.

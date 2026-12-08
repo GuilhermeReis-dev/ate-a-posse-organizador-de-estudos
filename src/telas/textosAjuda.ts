@@ -19,7 +19,7 @@ export const AJUDA_DA_TELA: Record<TelaComAjuda, { titulo: string; passos: strin
     passos: [
       'Toque em "Nova matéria" para cadastrar: nome, minutos de cada bloco e como você estuda ("Lendo aulas" ou "Guerrilha").',
       'Toque numa matéria do ciclo para mudar nome, minutos, ordem, ou tirá-la do ciclo.',
-      'Em "Aulas: fichas e ordem" você cola as aulas (uma por linha), junta duas ou mais e muda a ordem da fila.',
+      'Matéria nova: toque nela e em "Adicionar aulas" para colar as aulas (uma por linha). Depois, em "Aulas: fichas e ordem", você junta duas ou mais e muda a ordem da fila.',
       'A coluna "Termina" é uma previsão pelo seu ritmo; no começo ela muda bastante.',
     ],
   },
@@ -72,7 +72,7 @@ export const AJUDA_DA_TELA: Record<TelaComAjuda, { titulo: string; passos: strin
 
 export const PRIMEIROS_PASSOS: string[] = [
   'Abra a aba Matérias e toque em "Nova matéria". Escreva o nome, os minutos de cada bloco de estudo e escolha como você estuda: "Lendo aulas" (fila de aulas, com revisões) ou "Guerrilha" (assuntos soltos). Marque "Matéria de conta" se ela for de cálculo: nela, se sobrar pouco tempo no bloco, ele conta como concluído no dia seguinte.',
-  'Toque na matéria e em "Aulas: fichas e ordem". Cole as aulas, uma por linha, na ordem em que vai estudar. Se duas aulas formam uma só, marque as duas e toque em "Juntar".',
+  'Nas matérias "Lendo aulas": toque na matéria e em "Adicionar aulas" (depois o botão se chama "Aulas: fichas e ordem"). Cole as aulas, uma por linha, na ordem em que vai estudar. Se duas aulas formam uma só, marque as duas e toque em "Juntar".',
   'Monte o ciclo: toda matéria nova já entra no fim dele. Para mudar a ordem, toque em "Mudar a ordem". O ciclo é a sequência de blocos que o app repete.',
   'Para matérias em guerrilha, abra a aba Guerrilha e toque em "+ Adicionar assunto". Cada assunto pode ter incidência (o % que ele cai) e base de questões.',
   'Se quiser, ponha a data da prova nos Ajustes (ícone do perfil, no topo). O Hoje passa a contar os dias que faltam.',
