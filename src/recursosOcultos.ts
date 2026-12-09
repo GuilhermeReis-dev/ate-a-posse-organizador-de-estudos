@@ -9,4 +9,6 @@ export const RECURSOS_OCULTOS = {
   cadernoErros: false,
   /** Abinha "Prioridades" do Desempenho, a nota estimada e os campos de prova (questões e parte) na matéria. */
   prioridades: false,
+  /** Bloco "Recursos em teste" dos Ajustes (hoje só o "Substituir matéria" do Hoje). */
+  recursosEmTeste: false,
 } as const;

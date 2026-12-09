@@ -627,7 +627,7 @@ function HorasNoDia() {
 }
 
 export function Ajustes() {
-  const { estado, agir } = useEstado();
+  const { estado, agir, nuvem } = useEstado();
   return (
     <div className="tela tela-estreita">
       <section className="painel">
@@ -660,11 +660,13 @@ export function Ajustes() {
               onClick={() => agir({ tipo: 'config', campos: { rotuloGrupo: v } })}>{n}</button>
           ))}
         </div>
+        {RECURSOS_OCULTOS.recursosEmTeste && <>
         <p className="rotulo" style={{ marginTop: 12 }}>Recursos em teste</p>
         <label className="chave">
           <span>Substituir matéria<small>No Hoje: estudar outra matéria agora; a da vez troca de lugar só nesta volta</small></span>
           <input type="checkbox" role="switch" checked={!!estado.config.testeSubstituir} onChange={(e) => agir({ tipo: 'config', campos: { testeSubstituir: e.target.checked } })} />
         </label>
+        </>}
         <p className="rotulo" style={{ marginTop: 12 }}>Tamanho da letra</p>
         <div className="seg">
           {([['p', 'Pequeno'], ['m', 'Médio'], ['g', 'Grande']] as const).map(([v, n]) => (
@@ -702,7 +704,7 @@ export function Ajustes() {
         {estado.config.som && <SomDoFim />}
       </section>
       <CopiaSeguranca />
-      <EspacoNuvem />
+      {nuvem.usuario && <EspacoNuvem />}
       <p className="vazio">
         <a href="./privacidade.html" target="_blank" rel="noopener" style={{ display: 'inline-block', padding: '10px 0' }}>Política de privacidade</a>
         {' · '}

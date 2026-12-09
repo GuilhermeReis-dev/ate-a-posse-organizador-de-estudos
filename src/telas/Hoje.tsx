@@ -214,7 +214,7 @@ export function Hoje({ irParaRevisao, chegouLink }: { irParaRevisao?: (materiaId
         </div>
         <p className="vazio">Estudar abre o cronômetro e conta o tempo. Não muda a aula nem a sessão.</p>
         {estado.substituicao && <AvisoSubstituicao />}
-        {estado.config.testeSubstituir && !estado.substituicao && (
+        {RECURSOS_OCULTOS.recursosEmTeste && estado.config.testeSubstituir && !estado.substituicao && (
           <div className="controles"><button className="btn btn-teste" onClick={() => setSubstituindo(true)}>Substituir matéria (teste)</button></div>
         )}
         <blockquote className="frase-dia frase-hoje">

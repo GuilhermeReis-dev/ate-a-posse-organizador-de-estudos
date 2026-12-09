@@ -21,6 +21,7 @@ Mostra o que o motor calcula e chama as ações de `src/dados/estado.tsx`. Nenhu
   - `CadernoErros.tsx` — abinha "Caderno de erros" da Guerrilha: lê a pasta de cadernos pelo `src/dados/pastaCaderno.ts` e mostra o que `lerCaderno` (motor) devolve.
   - Abinha "Prioridades" (Desempenho), interruptor e tutorial da nota estimada (Ajustes) e campos de prova na matéria: tudo atrás de `prioridades`. Os textos de ajuda não citam a Prioridades.
   - Botões "Abrir no Notes" / "Pôr link do caderno no Notes" (Hoje e `FichaAula.tsx`) e os campos de caderno e "Nomes no TEC" da ficha.
+  - Bloco "Recursos em teste" dos Ajustes (Substituir matéria; também o cartão no Hoje): atrás de `recursosEmTeste`. O "Espaço na nuvem" dos Ajustes só aparece com login.
 - **Ajuda "i" e "Primeiros passos"**: o botão "i" e a caixa dos Primeiros passos ficam em `Ajuda.tsx`; todos os textos (de cada tela, dos Primeiros passos e do tutorial da nota estimada) ficam em `textosAjuda.ts`. Ao mudar o que uma tela faz, atualizar o texto dela nesse arquivo.
 - Fora da pasta: `src/App.tsx` (abas, topo com o ícone do perfil e a janela dos Ajustes, avisos) e `src/tema.css` (todo o visual, com um comentário no começo de cada bloco).
 
