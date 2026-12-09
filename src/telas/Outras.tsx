@@ -259,7 +259,7 @@ function EditarAulaAtual({ nome, minutos, total, valor, onSalvar, onFechar, onOr
           </div>
         )}
         {/* Sem aulas, o contador "0 de 0" não faz nada: no lugar dele vai o caminho para cadastrar. */}
-        <p className="rotulo" style={{ marginTop: 12 }}>{total ? 'Aula atual' : 'Aulas'}</p>
+        <p className="rotulo" style={{ marginTop: 12 }}>{total ? 'Em que aula você está' : 'Aulas'}</p>
         {total > 0 ? (
           <div className="contador">
             <button className="btn" onClick={() => setV(Math.max(0, v - 1))} aria-label="Menos uma">−</button>
@@ -285,7 +285,7 @@ function EditarAulaAtual({ nome, minutos, total, valor, onSalvar, onFechar, onOr
           }}>Salvar</button>
           <button className="btn" onClick={onFechar}>Cancelar</button>
         </div>
-        {(total > 0 || emGuerrilha) && <div className="controles"><button className="btn btn-destaque" onClick={onOrdem}>Aulas: fichas e ordem</button></div>}
+        {(total > 0 || emGuerrilha) && <div className="controles"><button className="btn btn-destaque" onClick={onOrdem}>Adicionar e organizar aulas</button></div>}
         {/* Colocar em guerrilha (17/11/2026): igual a Raciocínio Lógico. Só some quando a matéria já está em guerrilha. */}
         {!confirmarTirar && <div className="controles"><button className="btn" onClick={() => setConfirmarTirar(true)}>Tirar do ciclo</button></div>}
         {confirmarTirar && (

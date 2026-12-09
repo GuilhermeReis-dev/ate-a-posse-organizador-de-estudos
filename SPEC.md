@@ -226,7 +226,7 @@ Ao salvar, o app cria a matéria (`criarMateria`) e a põe no ciclo (`adicionarA
 
 **Editar a matéria** (tocar nela): nome, matéria de conta e prova (`editarMateria`; o id nunca muda), e **Tirar do ciclo** (com confirmação; `tirarDoCiclo`). Cada linha mostra tempo, total de aulas, aula atual, % feito e previsão de término pelo ritmo ("Sem aulas" quando a matéria não tem nenhuma). Dá para mudar a ordem do ciclo e os minutos de uma vaga.
 
-**Aulas: fichas e ordem** (nos detalhes da matéria). Matéria ainda sem aulas mostra no lugar o botão **Adicionar aulas** (que abre a mesma janela), sem o contador de aula atual. Matéria em guerrilha não tem o campo de colar: a janela manda para a aba Guerrilha.
+**Adicionar e organizar aulas** (nos detalhes da matéria). Matéria ainda sem aulas mostra no lugar o botão **Adicionar aulas** (que abre a mesma janela), sem o contador de aula atual. Matéria em guerrilha não tem o campo de colar: a janela manda para a aba Guerrilha.
 
 - **Colar aulas:** "Cole as aulas, uma por linha". Uma linha como "Aula 01 - Tema" vira rótulo e tema (`adicionarAulas`). As aulas entram no fim da fila.
 - **Juntar aulas:** marcar 2 ou mais aulas ainda não abertas e sem registro e tocar em **Juntar** (`juntarAulas`).
@@ -290,7 +290,7 @@ Tema e tamanho da letra (por aparelho), **Primeiros passos**, blocos no dia, **m
 6. **Grupo A adiantado:** sessão fechada + registrar o A da próxima → a sessão abre sozinha e aparece a revisão que falta.
 7. **Fantasma:** a próxima da fila é "—" → sessão só com revisões.
 8. **Terminar a matéria:** Matérias > tocar na matéria > Colocar em guerrilha → 45 min no ciclo, aba na Guerrilha → Hoje mostra só o próximo assunto.
-9. **Fora de ordem:** Matérias > tocar na matéria > Aulas: fichas e ordem > mudar a ordem do futuro → as revisões futuras se recalculam; o passado não muda.
+9. **Fora de ordem:** Matérias > tocar na matéria > Adicionar e organizar aulas > mudar a ordem do futuro → as revisões futuras se recalculam; o passado não muda.
 10. **Sem internet:** tudo funciona; quando voltar, sincroniza. Instalado pelo navegador (build), abre mesmo sem internet depois de ter sido aberto uma vez com internet.
 11. **Parei em:** preencher no fim do bloco de aula → dentro do cartão da aula no Hoje (também com o cronômetro aberto) e no Histórico; números e revisões iguais.
 12. **Finalizar faltando pouco:** 43 de 50 → Finalizar bloco → a pergunta avisa "conta o bloco inteiro: 50 min" → histórico "50 de 50 min · 43 no relógio", "completou", ciclo anda. Faltando 15 ou mais (com tolerância 15), fica o tempo real e "encerrou antes".

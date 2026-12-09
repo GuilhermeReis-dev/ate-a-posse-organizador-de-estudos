@@ -56,7 +56,7 @@ export function Revisao({ materiaInicial }: { materiaInicial?: string } = {}) {
           <span className="st-pulado">nula</span> <span className="st-proximo">próximo</span> <span className="st-futuro">futuro</span> <span className="st-nao_se_aplica">não se aplica</span>
         </p>
         <p className="vazio">Toque numa célula para lançar valor, marcar como nula ou desfazer.</p>
-        <p className="vazio">A ficha e a ordem das aulas ficam em Matérias: toque na matéria e em "Aulas: fichas e ordem".</p>
+        <p className="vazio">A ficha e a ordem das aulas ficam em Matérias: toque na matéria e em "Adicionar e organizar aulas".</p>
       </section>
 
       {celula && <DialogoCelula m={m} c={celula} onFechar={() => setAberta(null)} />}

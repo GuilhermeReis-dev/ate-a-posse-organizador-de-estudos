@@ -55,7 +55,7 @@ Depois, abra o endereço que aparecer no terminal (`http://localhost:5180`).
 npm test
 ```
 
-Em 2026-12-08, o resultado foi **462 testes em 25 arquivos, todos passando**. Leva uns 5 segundos.
+Em 2026-12-08, o resultado foi **463 testes em 25 arquivos, todos passando**. Leva uns 5 segundos.
 
 Para rodar só os testes de uma pasta, por exemplo a de revisão:
 

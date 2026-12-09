@@ -52,7 +52,7 @@ describe('adicionar aulas numa matéria nova', () => {
     await criarEAbrir('Guerrilha');
     expect(botao('Adicionar aulas')).toBeUndefined();
     expect(janela().textContent).toContain('aba Guerrilha');
-    await clicar('Aulas: fichas e ordem');
+    await clicar('Adicionar e organizar aulas');
     expect(janela().querySelector('textarea')).toBeNull();
     expect(janela().textContent).toContain('aba Guerrilha');
     expect(janela().textContent).not.toContain('Cole a lista acima');
@@ -65,5 +65,21 @@ describe('adicionar aulas numa matéria nova', () => {
     expect(botao('Direito')).toBeTruthy();
     expect(botao('+ Adicionar assunto')).toBeTruthy();
     expect(document.body.textContent).not.toContain('Nenhuma matéria em guerrilha ainda');
+  });
+
+  it('matéria com aulas diz "Em que aula você está", "0 de 1" junto, e o botão fala em adicionar', async () => {
+    await criarEAbrir('Lendo aulas');
+    await clicar('Adicionar aulas');
+    const campo = janela().querySelector('textarea')!;
+    await act(async () => {
+      Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value')!.set!.call(campo, 'Aula 01 - Tema');
+      campo.dispatchEvent(new Event('input', { bubbles: true }));
+    });
+    await clicar('Adicionar (1)');
+    await clicar('Fechar');
+    await clicar('Direito');
+    expect(janela().textContent).toContain('Em que aula você está');
+    expect(janela().querySelector('.contador .num')!.textContent).toBe('0 de 1');
+    expect(botao('Adicionar e organizar aulas')).toBeTruthy();
   });
 });
