@@ -240,7 +240,6 @@ export function Cronometro({ blocos, som, voz, tema = 'caveira', onSessao, onFec
 
   const iniciarOuPausar = () => {
     prepararAudio();
-    if ('Notification' in window && Notification.permission === 'default') void Notification.requestPermission();
     setS((x) => (x.desde ? { ...x, antes: x.antes + (Date.now() - x.desde), desde: null } : { ...x, desde: Date.now() }));
     setAgora(Date.now());
   };
