@@ -2,7 +2,7 @@
 
 ## O que é
 
-App de ciclo de estudos para qualquer concurso ou prova: ciclo de matérias, revisão de 4 grupos, Tática de Guerrilha, Cronômetro Caveira, histórico e desempenho (gráficos e prioridades). O app começa **vazio**: a pessoa cadastra matérias, aulas, ciclo e (se quiser) a data da prova. Não há ligação com planilhas. Integração com app de notas, links do TEC e caderno de erros por pasta existem no código, mas ficam ocultos pelo interruptor `src/recursosOcultos.ts` (tudo `false`, sem botão em nenhuma tela).
+App de ciclo de estudos para qualquer concurso ou prova: ciclo de matérias, revisão de 4 grupos, Tática de Guerrilha, Cronômetro Caveira, histórico e desempenho (gráficos; prioridades ocultas por enquanto). O app começa **vazio**: a pessoa cadastra matérias, aulas, ciclo e (se quiser) a data da prova. Não há ligação com planilhas. Integração com app de notas, links do TEC, caderno de erros por pasta e a aba Prioridades (com a nota estimada) existem no código, mas ficam ocultos pelo interruptor `src/recursosOcultos.ts` (tudo `false`, sem botão em nenhuma tela).
 
 Responder sempre em **português do Brasil**, simples, sem jargão. Explicar passo a passo, como para quem está começando.
 

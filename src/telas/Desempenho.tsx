@@ -4,9 +4,11 @@
 import { useState } from 'react';
 import { Graficos } from './Graficos';
 import { Prioridades } from './Prioridades';
+import { RECURSOS_OCULTOS } from '../recursosOcultos';
 
 export function Desempenho() {
   const [parte, setParte] = useState<'graficos' | 'prioridades'>('graficos');
+  if (!RECURSOS_OCULTOS.prioridades) return <div className="desempenho"><Graficos /></div>;
   return (
     <div className="desempenho">
       <div className="seg desempenho-abas" role="tablist" aria-label="Desempenho">

@@ -13,12 +13,13 @@ Mostra o que o motor calcula e chama as ações de `src/dados/estado.tsx`. Nenhu
 - `Outras.tsx` — três telas no mesmo arquivo: **Matérias**, **Guerrilha** e **Ajustes**. `GuerrilhaTema.tsx` é o detalhe do assunto.
 - `AulasMateria.tsx` — lista das aulas da matéria na ordem da fila; abre a `FichaAula.tsx` e a `ReordenarFila.tsx`. Fica em Matérias > tocar na matéria > "Adicionar e organizar aulas". A lista e a ficha usam a janela larga (`.alerta-card.largo`, 640 px) e os botões `.btn-destaque` (borda e texto na cor principal).
 - `Historico.tsx`, `Graficos.tsx`, `GraficosTempo.tsx`, `Prioridades.tsx`.
-- `Desempenho.tsx` — a aba Desempenho: abinhas "Gráficos" e "Prioridades" no topo, que mostram as duas telas acima sem mudar nada nelas.
+- `Desempenho.tsx` — a aba Desempenho: hoje só os Gráficos; as abinhas "Gráficos" e "Prioridades" só aparecem com `RECURSOS_OCULTOS.prioridades` ligado.
 - `Entrada.tsx` — login Google ou "Usar só neste aparelho".
 - `Observacao.tsx`, `ondeParei.ts` (tudo sai do estado, sem caso fixo de matéria), `faixas.ts` (cores pelo % e metas), `frases.ts` (frases do dia).
 - **Recursos ocultos** (desligados em `src/recursosOcultos.ts`: tudo `false`, nenhum botão, aba ou campo deles aparece):
   - `RegistroTec.tsx` — tela que recebe links de fora (`#registrar?...`).
   - `CadernoErros.tsx` — abinha "Caderno de erros" da Guerrilha: lê a pasta de cadernos pelo `src/dados/pastaCaderno.ts` e mostra o que `lerCaderno` (motor) devolve.
+  - Abinha "Prioridades" (Desempenho), interruptor e tutorial da nota estimada (Ajustes) e campos de prova na matéria: tudo atrás de `prioridades`. Os textos de ajuda não citam a Prioridades.
   - Botões "Abrir no Notes" / "Pôr link do caderno no Notes" (Hoje e `FichaAula.tsx`) e os campos de caderno e "Nomes no TEC" da ficha.
 - **Ajuda "i" e "Primeiros passos"**: o botão "i" e a caixa dos Primeiros passos ficam em `Ajuda.tsx`; todos os textos (de cada tela, dos Primeiros passos e do tutorial da nota estimada) ficam em `textosAjuda.ts`. Ao mudar o que uma tela faz, atualizar o texto dela nesse arquivo.
 - Fora da pasta: `src/App.tsx` (abas, topo com o ícone do perfil e a janela dos Ajustes, avisos) e `src/tema.css` (todo o visual, com um comentário no começo de cada bloco).

@@ -60,7 +60,8 @@ describe('ajuda "i" por tela', () => {
     await clicar(i);
     expect(janela.textContent).toContain(AJUDA_DA_TELA.ajustes.titulo);
     expect(janela.textContent).toContain('Primeiros passos');
-    expect(janela.textContent).toContain('Como cadastrar a prova (nota estimada)');
+    // Prioridades e nota estimada estão ocultas (recursosOcultos.prioridades = false).
+    expect(janela.textContent).not.toContain('Como cadastrar a prova (nota estimada)');
   });
 });
 

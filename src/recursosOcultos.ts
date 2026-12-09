@@ -7,4 +7,6 @@ export const RECURSOS_OCULTOS = {
   tec: false,
   /** Abinha "Caderno de erros" da Guerrilha (lê uma pasta escolhida pela pessoa). */
   cadernoErros: false,
+  /** Abinha "Prioridades" do Desempenho, a nota estimada e os campos de prova (questões e parte) na matéria. */
+  prioridades: false,
 } as const;

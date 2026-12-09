@@ -54,9 +54,7 @@ export const AJUDA_DA_TELA: Record<TelaComAjuda, { titulo: string; passos: strin
     titulo: 'Como usar o Desempenho',
     passos: [
       'Em "Gráficos" você vê seu acerto por matéria e o tempo estudado.',
-      'Em "Prioridades" o app mostra onde vale mais a pena estudar: aulas que caem muito e que você ainda erra.',
       'Quanto mais questões você registrar, mais certos ficam os números.',
-      'A nota estimada é opcional: ligue nos Ajustes.',
     ],
   },
   ajustes: {

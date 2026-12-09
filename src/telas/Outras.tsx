@@ -59,7 +59,7 @@ export function Materias() {
     setEntrando(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [entrando, estado.materias]);
-  const notaLigada = !!estado.config.mostrarNotaEstimada;
+  const notaLigada = RECURSOS_OCULTOS.prioridades && !!estado.config.mostrarNotaEstimada;
   const atual = estado.ciclo.slots.length ? estado.ciclo.indice % estado.ciclo.slots.length : -1;
   const totalMin = estado.ciclo.slots.reduce((s, x) => s + x.minutos, 0);
   const noCiclo = new Set(estado.ciclo.slots.map((s) => s.materiaId));
@@ -642,12 +642,12 @@ export function Ajustes() {
               onClick={() => agir({ tipo: 'config', campos: { formaGrafico: v } })}>{n}</button>
           ))}
         </div>
-        <label className="chave" style={{ marginTop: 10 }}>
+        {RECURSOS_OCULTOS.prioridades && <label className="chave" style={{ marginTop: 10 }}>
           <span>Nota estimada em Desempenho &gt; Prioridades<small>Mostra "Se a prova fosse hoje": quantas questões você faria, pelo seu % de acerto. Ligado, cada matéria ganha o campo "questões na prova".</small></span>
           <input type="checkbox" role="switch" checked={!!estado.config.mostrarNotaEstimada}
             onChange={(e) => agir({ tipo: 'config', campos: { mostrarNotaEstimada: e.target.checked } })} />
-        </label>
-        <TutorialNotaEstimada />
+        </label>}
+        {RECURSOS_OCULTOS.prioridades && <TutorialNotaEstimada />}
         <label className="linha">Data da prova (opcional)
           <input type="date" value={estado.config.dataProva ?? ''}
             onChange={(e) => agir({ tipo: 'config', campos: { dataProva: e.target.value } })} />

@@ -8,7 +8,7 @@ O Até a Posse é um app de ciclo de estudos para qualquer concurso ou prova. El
 - a **revisão de 4 grupos**;
 - a **Tática de Guerrilha** (revisão por assunto, para a reta final de uma matéria);
 - o **Cronômetro Caveira**;
-- **histórico** e **desempenho** (gráficos e prioridades).
+- **histórico** e **desempenho** (gráficos; prioridades ocultas por enquanto).
 
 A pergunta que o app responde numa tela só: **"o que eu faço agora?"**
 
@@ -267,10 +267,10 @@ Resumo (hoje e 7 dias), "Última coisa que estudei", sessões com filtro de mat�
 
 ### 5.7 Desempenho (Gráficos e Prioridades)
 
-Uma aba só, **Desempenho**, com duas abinhas no topo: **Gráficos** (abre nela) e **Prioridades**.
+Uma aba só, **Desempenho**. Hoje ela mostra só os **Gráficos**: a abinha **Prioridades** está **oculta** (`prioridades: false` em `src/recursosOcultos.ts`; o código continua), porque depende de campos da nota estimada e confunde. Ligado, a aba volta com as duas abinhas, **Gráficos** (abre nela) e **Prioridades**.
 
 - **Gráficos:** desempenho geral, por matéria e por grupo, por dentro de cada matéria, guerrilha, tempo por dia/semana, tempo por matéria e calendário de dias estudados. Barras ou pizza em Ajustes.
-- **Prioridades** (só com a nota estimada ligada, ver 5.8): nota estimada na prova (questões da matéria x % de acerto, com um bloco por parte da prova; sem parte, um bloco só) e "Onde ganhar mais pontos".
+- **Prioridades** (oculta por enquanto; só aparece ligando o interruptor e, para a nota, com a nota estimada ligada, ver 5.8): nota estimada na prova (questões da matéria x % de acerto, com um bloco por parte da prova; sem parte, um bloco só) e "Onde ganhar mais pontos".
 
 ### 5.8 Ajustes (pelo ícone do perfil)
 
@@ -278,7 +278,7 @@ Tema e tamanho da letra (por aparelho), **Primeiros passos**, blocos no dia, **m
 
 **Apagar meus dados da nuvem** (só aparece com login, na área da conta): botão vermelho. Pede confirmação ("Isso apaga para sempre...", explicando que apaga os dados da nuvem e o cadastro de login neste app, não a conta Google). Ao confirmar, o Google pede para confirmar a conta de novo (`reauthenticateWithPopup`); se falhar ou for cancelado, nada é apagado e a pessoa continua conectada ("Nada foi apagado"). Com a conta confirmada, o envio automático para a nuvem é parado (para não regravar), todas as partes de `users/{uid}/dados` são apagadas de uma vez (lote) e o cadastro de login é apagado (`deleteUser`, que já encerra a sessão). Se só o cadastro falhar, os dados já sumiram: o envio segue parado, o app sai da conta e mostra um aviso dizendo que o pedido para apagar o cadastro está na Política de privacidade. Depois pergunta **"Apagar também os dados deste aparelho?"**: **Sim** zera tudo e o app volta a ficar vazio; **Não** continua só neste aparelho com os dados que já estavam aqui. Se der erro: mostra a mensagem, religa o envio e a pessoa continua conectada. É a única exceção à regra de não apagar dados (pedido explícito da pessoa, exigência das lojas de aplicativos). Código: `apagarNuvem` (`dados/nuvem.tsx`), `zerarTudo` (`dados/estado.tsx`), componente `Conta` (`telas/Outras.tsx`).
 
-**Nota estimada** (interruptor, desligado por padrão): liga a Prioridades e os campos de prova no cadastro de matéria. Um **tutorial** nos Ajustes explica o passo a passo: ligar o interruptor, cadastrar em cada matéria quantas questões ela tem na prova e a qual parte ela pertence, e depois ver a nota estimada na aba Desempenho > Prioridades.
+**Nota estimada** (oculta por enquanto junto com a Prioridades: o interruptor, o tutorial e os campos de prova na matéria não aparecem; antes, interruptor desligado por padrão): liga a Prioridades e os campos de prova no cadastro de matéria. Um **tutorial** nos Ajustes explica o passo a passo: ligar o interruptor, cadastrar em cada matéria quantas questões ela tem na prova e a qual parte ela pertence, e depois ver a nota estimada na aba Desempenho > Prioridades.
 
 ---
 
@@ -300,7 +300,7 @@ Tema e tamanho da letra (por aparelho), **Primeiros passos**, blocos no dia, **m
 14. **Etapa da aula:** com a teoria terminada e o Grupo A por fazer, o Hoje mostra "Etapa · Aula 01 · Teoria terminada · falta o Grupo A" → Finalizar bloco → abre a tela de questões (sem página) → "Não é isso: estudei aula" → tela de leitura com a aula marcada e "Teoria desta aula: já terminada" → salvar só a página não devolve a aula para Leitura.
 15. **Juntar e tirar aula:** Matérias > Aulas > marcar 2 aulas não abertas > Juntar (vira uma, no lugar da primeira); Tirar numa aula não aberta (some das telas, fica `apagado`).
 16. **Data da prova:** Ajustes > Data da prova → Hoje mostra "Faltam N dias para a prova"; Limpar data tira a linha.
-17. **Nota estimada:** Ajustes > ligar a nota estimada → cadastrar questões e parte da prova nas matérias → Desempenho > Prioridades mostra a nota por parte.
+17. **Nota estimada (oculta por enquanto):** Ajustes > ligar a nota estimada → cadastrar questões e parte da prova nas matérias → Desempenho > Prioridades mostra a nota por parte.
 18. **Apagar meus dados da nuvem:** entrar com login > Ajustes > "Apagar meus dados da nuvem" → confirmar → o Google pede para confirmar a conta → os dados da nuvem e o cadastro de login somem e o app sai da conta (se o cadastro falhar, aparece um aviso) → responder "Apagar também os dados deste aparelho?" (Sim: app vazio; Não: fica só neste aparelho). Com erro nos dados, ou se a conta Google não for confirmada, mostra a mensagem e continua conectado.
 
 ---
