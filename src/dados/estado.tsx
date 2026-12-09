@@ -606,13 +606,21 @@ function reduzir(e: EstadoApp, a: Acao): EstadoApp {
     }
     case 'ondeParei':
       return { ...e, materias: e.materias.map((m) => (m.id === a.materiaId ? { ...m, ondeParei: a.ondeParei } : m)) };
-    case 'editarAula':
+    case 'editarAula': {
+      const campos = { ...a.campos };
+      // Nome (rótulo) e tema: sem espaços nas pontas; nome em branco não vale (fica o antigo).
+      if (typeof campos.rotulo === 'string') {
+        const r = campos.rotulo.trim();
+        if (r) campos.rotulo = r; else delete campos.rotulo;
+      }
+      if (typeof campos.tema === 'string') campos.tema = campos.tema.trim();
       return {
         ...e,
         materias: e.materias.map((m) =>
-          m.id !== a.materiaId ? m : { ...m, aulas: m.aulas.map((x) => (x.id === a.aulaId ? { ...x, ...a.campos } : x)) },
+          m.id !== a.materiaId ? m : { ...m, aulas: m.aulas.map((x) => (x.id === a.aulaId ? { ...x, ...campos } : x)) },
         ),
       };
+    }
     case 'terminarEstudo': {
       const slot = slotAtual(e.ciclo);
       if (!slot) return e;

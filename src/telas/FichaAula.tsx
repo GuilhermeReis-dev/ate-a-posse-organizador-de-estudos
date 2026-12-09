@@ -8,6 +8,8 @@ import { Aula, Fonte, Materia } from '../motor/tipos';
 
 export function FichaAula({ m, aula, onFechar }: { m: Materia; aula: Aula; onFechar: () => void }) {
   const { agir } = useEstado();
+  const [rotulo, setRotulo] = useState(aula.rotulo);
+  const [tema, setTema] = useState(aula.tema);
   const [temQuestoes, setTemQuestoes] = useState(aula.temQuestoes);
   const [fonteA, setFonteA] = useState<Fonte>(aula.fonteA);
   const [fonteRevisao, setFonteRevisao] = useState<Fonte>(aula.fonteRevisao);
@@ -27,7 +29,7 @@ export function FichaAula({ m, aula, onFechar }: { m: Materia; aula: Aula; onFec
   const idNotes = lerCadernoNotes(textoNotes);
   const notesValido = !noNotes || textoNotes.trim() === '' || idNotes !== null;
   const incidencia = inc.trim() === '' ? null : Number(inc.replace(',', '.'));
-  const valido = (incidencia === null || (incidencia >= 0 && incidencia <= 100)) && notesValido;
+  const valido = rotulo.trim() !== '' && (incidencia === null || (incidencia >= 0 && incidencia <= 100)) && notesValido;
   // Nome padrão do caderno no TEC: "Aula X - [assunto] - incidência 0% - [Base]"
   const sugestao = `${aula.rotulo} - ${aula.tema} - incidência ${inc || '0'}% - ${m.nome}`;
 
@@ -35,7 +37,7 @@ export function FichaAula({ m, aula, onFechar }: { m: Materia; aula: Aula; onFec
     agir({
       tipo: 'editarAula', materiaId: m.id, aulaId: aula.id,
       campos: {
-        temQuestoes, fonteA, fonteRevisao, incidencia, baixaPrioridade: laranja, obs: obs.trim() || undefined,
+        rotulo, tema, temQuestoes, fonteA, fonteRevisao, incidencia, baixaPrioridade: laranja, obs: obs.trim() || undefined,
         nomesTec: nomesTec.trim() || undefined,
         // Mesmo caderno: mantém o título que veio do Notes. Caderno trocado: o título antigo não vale mais.
         notas: noNotes && idNotes
@@ -64,6 +66,13 @@ export function FichaAula({ m, aula, onFechar }: { m: Materia; aula: Aula; onFec
       <div className="alerta-card form ficha largo" onClick={(e) => e.stopPropagation()}>
         <p className="rotulo">{m.nome} · ficha da aula</p>
         <h3>{aula.rotulo}{aula.curso ? ` (${aula.curso})` : ''} — {aula.tema}</h3>
+
+        <label className="linha">Nome da aula
+          <input type="text" value={rotulo} onChange={(e) => setRotulo(e.target.value)} placeholder="ex.: Aula 03" />
+        </label>
+        <label className="linha">Tema
+          <input type="text" value={tema} onChange={(e) => setTema(e.target.value)} placeholder="assunto da aula" />
+        </label>
 
         <label className="chave">
           <span>Tem questões<small>Desligado: as 4 células viram "não se aplica"</small></span>
@@ -141,7 +150,8 @@ export function FichaAula({ m, aula, onFechar }: { m: Materia; aula: Aula; onFec
           <input type="text" value={obs} onChange={(e) => setObs(e.target.value)} />
         </label>
 
-        {!valido && notesValido && <p className="aviso-baixa">A incidência precisa ser de 0 a 100.</p>}
+        {rotulo.trim() === '' && <p className="aviso-baixa">A aula precisa de um nome.</p>}
+        {rotulo.trim() !== '' && !valido && notesValido && <p className="aviso-baixa">A incidência precisa ser de 0 a 100.</p>}
         <div className="controles">
           <button className="btn primario" disabled={!valido} onClick={salvar}>Salvar</button>
           <button className="btn" onClick={onFechar}>Cancelar</button>

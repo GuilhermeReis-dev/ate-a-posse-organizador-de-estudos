@@ -582,6 +582,27 @@ describe('ficha da aula', () => {
   });
 });
 
+describe('ficha da aula: nome e tema', () => {
+  const aula = (e: EstadoApp, id: string) => materia(e, 'administrativo').aulas.find((a) => a.id === id)!;
+
+  it('corrige o nome (rótulo) e o tema; o id, a ordem e o resto não mudam', () => {
+    const antes = base();
+    const e = agir(antes, { tipo: 'editarAula', materiaId: 'administrativo', aulaId: '02', campos: { rotulo: '  Aula 2  ', tema: ' Novo tema ' } });
+    expect(aula(e, '02').rotulo).toBe('Aula 2');
+    expect(aula(e, '02').tema).toBe('Novo tema');
+    expect({ ...aula(e, '02'), rotulo: '', tema: '' }).toEqual({ ...aula(antes, '02'), rotulo: '', tema: '' });
+    expect(materia(e, 'administrativo').aulas.map((a) => a.id)).toEqual(materia(antes, 'administrativo').aulas.map((a) => a.id));
+    expect(aula(e, '03')).toEqual(aula(antes, '03'));
+  });
+
+  it('nome em branco não vale (fica o antigo); tema pode ficar vazio', () => {
+    const antes = base();
+    const e = agir(antes, { tipo: 'editarAula', materiaId: 'administrativo', aulaId: '02', campos: { rotulo: '   ', tema: '' } });
+    expect(aula(e, '02').rotulo).toBe(aula(antes, '02').rotulo);
+    expect(aula(e, '02').tema).toBe('');
+  });
+});
+
 describe('dados de outro aparelho', () => {
   it('a parte que chega substitui a daqui; as outras não mudam', () => {
     const e = base();

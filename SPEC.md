@@ -233,7 +233,7 @@ Ao salvar, o app cria a matéria (`criarMateria`) e a põe no ciclo (`adicionarA
 - **Colar aulas:** "Cole as aulas, uma por linha". Uma linha como "Aula 01 - Tema" vira rótulo e tema (`adicionarAulas`). As aulas entram no fim da fila.
 - **Juntar aulas:** marcar 2 ou mais aulas ainda não abertas e sem registro e tocar em **Juntar** (`juntarAulas`).
 - **Tirar aula:** só vale para aula ainda não aberta e sem registro. A aula fica guardada como `apagado: true` e some das telas (`tirarAula`).
-- **Ficha da aula:** tem questões ou não, PDF ou Site, onde fazer as revisões (B, C, D), **incidência** (opcional, em %; vazio = "sem dado"), **faixa laranja** de baixa prioridade e observação.
+- **Ficha da aula:** **nome** e **tema** da aula (dá para corrigir; o nome não pode ficar em branco), tem questões ou não, PDF ou Site, onde fazer as revisões (B, C, D), **incidência** (opcional, em %; vazio = "sem dado"), **faixa laranja** de baixa prioridade e observação.
 - **Mudar ordem das aulas:** muda só o futuro da fila (`AulasMateria.tsx`).
 
 **Colocar em guerrilha:** nos detalhes da matéria, com confirmação. A matéria passa para a Tática de Guerrilha (selo "Guerrilha", Hoje só com o próximo assunto), toda vaga dela no ciclo fica com **45 min** e a aba dela na Guerrilha sai de "Matérias ocultas". Aulas, fila, registros e a vez do ciclo não mudam. O botão some quando a matéria já está em guerrilha; não há botão para voltar (ação `colocarEmGuerrilha`).
