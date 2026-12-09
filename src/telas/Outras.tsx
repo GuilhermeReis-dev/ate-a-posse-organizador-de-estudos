@@ -274,7 +274,7 @@ function EditarAulaAtual({ nome, minutos, total, valor, onSalvar, onFechar, onOr
             <div className="controles"><button className="btn btn-destaque" onClick={onOrdem}>Adicionar aulas</button></div>
           </>
         )}
-        <label className="linha">Minutos no ciclo
+        <label className="linha">Minutos por sessão
           <input inputMode="numeric" value={min} onChange={(e) => setMin(e.target.value.replace(/\D/g, ''))} />
         </label>
         {!minValido && <p className="aviso-baixa">Use de 5 a 600 minutos.</p>}
@@ -380,7 +380,7 @@ function AdicionarMateria({ opcoes, onAdicionar, onFechar }: {
         <select value={id} onChange={(e) => setId(e.target.value)}>
           {opcoes.map((o) => <option key={o.id} value={o.id}>{o.nome} ({o.total} aulas)</option>)}
         </select>
-        <label className="linha">Minutos no ciclo
+        <label className="linha">Minutos por sessão
           <input inputMode="numeric" placeholder="ex.: 60" value={minutos} onChange={(e) => setMinutos(e.target.value.replace(/\D/g, ''))} />
         </label>
         <p className="vazio">Ela entra no fim do ciclo.</p>

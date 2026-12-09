@@ -448,7 +448,7 @@ describe('colocar matéria em guerrilha', () => {
       expect(e.ciclo.slots.find((x) => x.id === s.id)?.minutos).toBe(s.minutos);
     });
     expect(slotAtual(e.ciclo)?.id).toBe(slotAtual(antes.ciclo)?.id);
-    // Os minutos vão para a cópia dos dados de teste, como no "Minutos no ciclo".
+    // Os minutos vão para a cópia dos dados de teste, como no "Minutos por sessão".
   });
 
   it('Geografia: as duas vagas (55 e 50) viram 45', () => {
