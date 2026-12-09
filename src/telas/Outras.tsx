@@ -573,7 +573,7 @@ function AdicionarTema({ aba, onSalvar, onFechar }: {
 function BlocosFeitosHoje() {
   const { estado } = useEstado();
   const feitos = blocosFeitosNoDia(estado.sessoes, diaDeEstudo(new Date().toISOString()));
-  const { blocos } = montarPorConfig(estado.ciclo, { blocosNoDia: estado.config.blocosNoDia }, 0, feitos);
+  const { blocos } = montarPorConfig(estado.ciclo, { blocosNoDia: estado.config.blocosNoDia, blocosEscolhido: estado.config.blocosEscolhido }, 0, feitos);
   return (
     <p className="vazio horas-previa">
       {feitos === 0
@@ -676,7 +676,7 @@ export function Ajustes() {
         </div>
         <label className="linha">Blocos no dia
           <input type="number" min={1} max={12} value={estado.config.blocosNoDia}
-            onChange={(e) => agir({ tipo: 'config', campos: { blocosNoDia: Math.max(1, Number(e.target.value) || 1) } })} />
+            onChange={(e) => agir({ tipo: 'config', campos: { blocosNoDia: Math.max(1, Number(e.target.value) || 1), blocosEscolhido: true } })} />
         </label>
         {estado.config.diaPor !== 'horas' && <BlocosFeitosHoje />}
         <HorasNoDia />

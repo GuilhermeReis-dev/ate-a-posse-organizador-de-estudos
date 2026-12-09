@@ -118,3 +118,16 @@ describe('dia de estudo vira às 3h', () => {
     expect(montarPorConfig(ciclo, { blocosNoDia: 3, diaPor: 'horas', horasNoDia: 4 }, 0, 2).blocos).toBe(4);
   });
 });
+
+describe('matéria única no ciclo', () => {
+  const unica = { ...ciclo, slots: ciclo.slots.filter((s) => s.materiaId === ciclo.slots[0].materiaId).slice(0, 1) };
+  it('começa com 1 bloco, não com os 3 do padrão', () => {
+    expect(montarPorConfig({ ...unica, indice: 0 }, { blocosNoDia: 3 }, 0).blocos).toBe(1);
+  });
+  it('se a pessoa escolheu os blocos, vale o número dela', () => {
+    expect(montarPorConfig({ ...unica, indice: 0 }, { blocosNoDia: 3, blocosEscolhido: true }, 0).blocos).toBe(3);
+  });
+  it('com mais de uma matéria, segue o padrão de 3', () => {
+    expect(montarPorConfig(ciclo, { blocosNoDia: 3 }, 0).blocos).toBe(3);
+  });
+});

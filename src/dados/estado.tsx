@@ -61,7 +61,10 @@ export interface EstadoApp {
    */
   revs?: Record<string, number>;
   config: {
-    blocosNoDia: number; meta: number; som: boolean; voz: boolean; tema: Tema; minutosRevisao: number;
+    blocosNoDia: number;
+    /** A pessoa mexeu em "Blocos no dia": vale o número dela mesmo com uma matéria só no ciclo (senão, 1 bloco). */
+    blocosEscolhido?: boolean;
+    meta: number; som: boolean; voz: boolean; tema: Tema; minutosRevisao: number;
     /**
      * Meta POR MATÉRIA (verde = "mínimo feliz"): padrão 70%. A `meta` (75%) fica só para o desempenho geral.
      */

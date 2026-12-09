@@ -86,14 +86,16 @@ export function blocosFeitosNoDia(sessoes: Pick<SessaoEstudo, 'inicio' | 'result
  */
 export function montarPorConfig(
   e: EstadoCiclo,
-  config: { blocosNoDia: number; diaPor?: 'blocos' | 'horas'; horasNoDia?: number },
+  config: { blocosNoDia: number; blocosEscolhido?: boolean; diaPor?: 'blocos' | 'horas'; horasNoDia?: number },
   jaHojeMin: number,
   jaHojeBlocos = 0,
 ): { blocos: number; meta: MetaDoDia | null } {
+  // Com uma matéria só no ciclo e sem a pessoa ter escolhido os blocos, o padrão é 1 bloco (não 3 horas da mesma matéria).
+  const total = new Set(e.slots.map((s) => s.materiaId)).size === 1 && !config.blocosEscolhido ? 1 : config.blocosNoDia;
   if (config.diaPor !== 'horas' || !config.horasNoDia) {
-    const faltam = config.blocosNoDia - jaHojeBlocos;
-    return { blocos: faltam > 0 ? faltam : config.blocosNoDia, meta: null };
+    const faltam = total - jaHojeBlocos;
+    return { blocos: faltam > 0 ? faltam : total, meta: null };
   }
   const meta = metaDoDia(e, config.horasNoDia * 60, jaHojeMin);
-  return meta.blocos ? { blocos: meta.blocos, meta } : { blocos: config.blocosNoDia, meta };
+  return meta.blocos ? { blocos: meta.blocos, meta } : { blocos: total, meta };
 }

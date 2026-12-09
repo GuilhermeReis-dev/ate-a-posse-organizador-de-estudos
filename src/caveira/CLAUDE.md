@@ -2,7 +2,7 @@
 
 ## O que faz
 
-O Cronômetro Caveira dentro do Hoje: caveira que racha, olhos que apagam, sirene, voz, avisos. Os blocos vêm do ciclo. O que ele faz na tela está no `SPEC.md` §5.2.
+O Cronômetro Caveira dentro do Hoje: caveira que racha, olhos que apagam, sirene, voz, avisos. Os blocos vêm do ciclo (com uma matéria só e sem a pessoa ter mexido em "Blocos no dia", é 1 bloco: `montarPorConfig`). O que ele faz na tela está no `SPEC.md` §5.2.
 
 ## Arquivos
 
