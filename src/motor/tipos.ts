@@ -143,6 +143,8 @@ export interface Materia {
   pareiEm?: PareiEm;
   /** Total de aulas do curso (para o % de avanço). */
   totalAulas?: number;
+  /** Arquivada (criada por engano ou que não vale mais): sem vaga no ciclo e escondida das listas; nada é apagado. */
+  arquivada?: boolean;
   /** Matéria de conta: sobra pequena de um dia anterior fecha a vaga (motor/sobra.ts). */
   deConta?: boolean;
   /** Quantas questões a matéria vale na prova (só entra na nota estimada e no "onde ganhar" se for > 0). */

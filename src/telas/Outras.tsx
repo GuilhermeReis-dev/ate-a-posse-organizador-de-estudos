@@ -63,7 +63,8 @@ export function Materias() {
   const atual = estado.ciclo.slots.length ? estado.ciclo.indice % estado.ciclo.slots.length : -1;
   const totalMin = estado.ciclo.slots.reduce((s, x) => s + x.minutos, 0);
   const noCiclo = new Set(estado.ciclo.slots.map((s) => s.materiaId));
-  const fora = estado.materias.filter((m) => !noCiclo.has(m.id));
+  const fora = estado.materias.filter((m) => !noCiclo.has(m.id) && !m.arquivada);
+  const arquivadas = estado.materias.filter((m) => m.arquivada);
   const vagaEditando = estado.ciclo.slots.find((s) => s.id === editando);
   const mEditando = estado.materias.find((m) => m.id === vagaEditando?.materiaId);
   const hoje = new Date().toLocaleDateString('sv-SE');
@@ -132,6 +133,17 @@ export function Materias() {
           {estado.ciclo.slots.length > 1 && <button className="btn" onClick={() => setOrdemCiclo(true)}>Mudar ordem do ciclo</button>}
           {fora.length > 0 && <button className="btn" onClick={() => setAdicionando(true)}>Adicionar matéria ao ciclo</button>}
         </div>
+        {arquivadas.length > 0 && (
+          <details className="arquivadas">
+            <summary>Arquivadas ({arquivadas.length})</summary>
+            <p className="vazio">Matérias arquivadas ficam guardadas, mas fora do ciclo e das listas. Para usar de novo, toque em Desarquivar e depois em Adicionar matéria ao ciclo.</p>
+            <ul>
+              {arquivadas.map((m) => (
+                <li key={m.id}>{m.nome} <button className="btn" onClick={() => agir({ tipo: 'desarquivarMateria', materiaId: m.id })}>Desarquivar</button></li>
+              ))}
+            </ul>
+          </details>
+        )}
       </section>
 
       {mEditando && vagaEditando && (
@@ -152,6 +164,7 @@ export function Materias() {
           notaLigada={notaLigada}
           onCampos={(campos) => agir({ tipo: 'editarMateria', materiaId: mEditando.id, campos })}
           onTirar={() => { agir({ tipo: 'tirarDoCiclo', slotId: vagaEditando.id }); setEditando(null); }}
+          onArquivar={() => { agir({ tipo: 'arquivarMateria', materiaId: mEditando.id }); setEditando(null); }}
           onFechar={() => setEditando(null)}
         />
       )}
@@ -219,13 +232,14 @@ function OrdemCiclo({ onFechar }: { onFechar: () => void }) {
   );
 }
 
-function EditarAulaAtual({ nome, minutos, total, valor, onSalvar, onFechar, onOrdem, emGuerrilha, onGuerrilha, materia, notaLigada, onCampos, onTirar }: {
+function EditarAulaAtual({ nome, minutos, total, valor, onSalvar, onFechar, onOrdem, emGuerrilha, onGuerrilha, materia, notaLigada, onCampos, onTirar, onArquivar }: {
   nome: string; minutos: number; total: number; valor: number;
   onSalvar: (v: number, minutos: number) => void; onFechar: () => void; onOrdem: () => void;
   emGuerrilha: boolean; onGuerrilha: () => void;
   materia: Materia; notaLigada: boolean;
   onCampos: (c: { nome?: string; deConta?: boolean; questoesProva?: number; parteProva?: string }) => void;
   onTirar: () => void;
+  onArquivar: () => void;
 }) {
   const [v, setV] = useState(valor);
   const [nomeNovo, setNomeNovo] = useState(materia.nome);
@@ -233,6 +247,7 @@ function EditarAulaAtual({ nome, minutos, total, valor, onSalvar, onFechar, onOr
   const [questoes, setQuestoes] = useState(materia.questoesProva ? String(materia.questoesProva) : '');
   const [parte, setParte] = useState(materia.parteProva ?? '');
   const [confirmarTirar, setConfirmarTirar] = useState(false);
+  const [confirmarArquivar, setConfirmarArquivar] = useState(false);
   const nomeValido = nomeNovo.trim() !== '';
   const mudouCampos = nomeNovo.trim() !== materia.nome || deConta !== !!materia.deConta
     || (notaLigada && (questoes !== (materia.questoesProva ? String(materia.questoesProva) : '') || parte.trim() !== (materia.parteProva ?? '')));
@@ -294,6 +309,16 @@ function EditarAulaAtual({ nome, minutos, total, valor, onSalvar, onFechar, onOr
             <div className="controles">
               <button className="btn primario" onClick={onTirar}>Sim, tirar do ciclo</button>
               <button className="btn" onClick={() => setConfirmarTirar(false)}>Não</button>
+            </div>
+          </div>
+        )}
+        {!confirmarArquivar && <div className="controles"><button className="btn" onClick={() => setConfirmarArquivar(true)}>Arquivar matéria</button></div>}
+        {confirmarArquivar && (
+          <div className="aviso-baixa">
+            <p>Arquivar <strong>{nome}</strong>? Ela sai do ciclo e das listas, mas nada é apagado. Para trazer de volta: aba Matérias, "Arquivadas", Desarquivar.</p>
+            <div className="controles">
+              <button className="btn primario" onClick={onArquivar}>Sim, arquivar</button>
+              <button className="btn" onClick={() => setConfirmarArquivar(false)}>Não</button>
             </div>
           </div>
         )}

@@ -227,7 +227,7 @@ A aba começa vazia: "Nenhuma matéria ainda" e o botão **Nova matéria**.
 
 Ao salvar, o app cria a matéria (`criarMateria`) e a põe no ciclo (`adicionarAoCiclo`). O id vem do nome, sem acento.
 
-**Editar a matéria** (tocar nela): nome, matéria de conta e prova (`editarMateria`; o id nunca muda), e **Tirar do ciclo** (com confirmação; `tirarDoCiclo`). Cada linha mostra tempo, total de aulas, aula atual, % feito e previsão de término pelo ritmo ("Sem aulas" quando a matéria não tem nenhuma). Dá para mudar a ordem do ciclo e os minutos de uma vaga.
+**Editar a matéria** (tocar nela): nome, matéria de conta e prova (`editarMateria`; o id nunca muda), **Tirar do ciclo** (com confirmação; `tirarDoCiclo`) e **Arquivar matéria** (com confirmação; `arquivarMateria`: tira todas as vagas e marca `arquivada`, sem apagar nada; some do ciclo, de "Adicionar matéria ao ciclo" e do aviso de atraso; embaixo da lista, "Arquivadas" tem **Desarquivar**, que só tira a marca, e a matéria volta por "Adicionar matéria ao ciclo"). Cada linha mostra tempo, total de aulas, aula atual, % feito e previsão de término pelo ritmo ("Sem aulas" quando a matéria não tem nenhuma). Dá para mudar a ordem do ciclo e os minutos de uma vaga.
 
 **Adicionar e organizar aulas** (nos detalhes da matéria). Matéria ainda sem aulas mostra no lugar o botão **Adicionar aulas** (que abre a mesma janela), sem o contador de aula atual. Matéria em guerrilha não tem o campo de colar: a janela manda para a aba Guerrilha.
 

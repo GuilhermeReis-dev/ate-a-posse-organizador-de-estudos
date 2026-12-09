@@ -153,6 +153,9 @@ type Acao =
   | { tipo: 'tirarAula'; materiaId: string; aulaId: string }
   /** Tira a vaga do ciclo; a vez continua coerente (sessões antigas ficam no histórico). */
   | { tipo: 'tirarDoCiclo'; slotId: string }
+  /** Matéria criada por engano: tira todas as vagas do ciclo e marca `arquivada`. Nada é apagado; `desarquivarMateria` desfaz. */
+  | { tipo: 'arquivarMateria'; materiaId: string }
+  | { tipo: 'desarquivarMateria'; materiaId: string }
   /** Matérias > tocar na matéria > "Colocar em guerrilha" (17/11/2026): modo guerrilha, 45 min em toda vaga dela e a aba da guerrilha volta a aparecer. */
   | { tipo: 'colocarEmGuerrilha'; materiaId: string }
   /** Caderno de erros > "Li hoje" numa frase (29/11/2026). `chave` = "pasta|chave da frase"; `dia` = AAAA-MM-DD. */
@@ -576,6 +579,18 @@ function reduzir(e: EstadoApp, a: Acao): EstadoApp {
       else if (k === atual) { indice = atual >= slots.length ? 0 : atual; minutosFeitos = 0; }
       if (!slots.length) { indice = 0; minutosFeitos = 0; }
       return { ...e, ciclo: { ...e.ciclo, slots, indice, minutosFeitos }, substituicao: null };
+    }
+    case 'arquivarMateria': {
+      const m = e.materias.find((x) => x.id === a.materiaId);
+      if (!m || m.arquivada) return e;
+      let n = e;
+      for (const s of e.ciclo.slots.filter((x) => x.materiaId === m.id)) n = reduzir(n, { tipo: 'tirarDoCiclo', slotId: s.id });
+      return { ...n, materias: n.materias.map((x) => (x.id === m.id ? { ...x, arquivada: true } : x)) };
+    }
+    case 'desarquivarMateria': {
+      const m = e.materias.find((x) => x.id === a.materiaId);
+      if (!m || !m.arquivada) return e;
+      return { ...e, materias: e.materias.map((x) => (x.id === m.id ? { ...x, arquivada: false } : x)) };
     }
     case 'lerFraseCaderno': {
       // Já marcada nesse dia: nada muda (o "antes" fica o de verdade).

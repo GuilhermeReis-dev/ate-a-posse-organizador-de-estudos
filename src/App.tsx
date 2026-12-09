@@ -145,6 +145,7 @@ function AvisoAtraso() {
   const [ignorados, setIgnorados] = useState(lerIgnorados);
   const atrasos = useMemo(
     () => estado.materias.flatMap((m) => {
+      if (m.arquivada) return [];
       const a = atrasoDaMateria(m, estado.registros, estado.registrosAula ?? [], estado.aberturas ?? []);
       return a ? [{ ...a, nome: m.nome, agora: m.sessaoAtual > m.fila.length ? 'só revisões' : rotuloItem(m, m.fila[m.sessaoAtual - 1] ?? null) || 'o começo' }] : [];
     }),

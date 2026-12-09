@@ -18,7 +18,7 @@ export const AJUDA_DA_TELA: Record<TelaComAjuda, { titulo: string; passos: strin
     titulo: 'Como usar as Matérias',
     passos: [
       'Toque em "Nova matéria" para cadastrar: nome, minutos por sessão e como você estuda ("Lendo aulas" ou "Guerrilha").',
-      'Toque numa matéria do ciclo para mudar nome, minutos, ordem, ou tirá-la do ciclo.',
+      'Toque numa matéria do ciclo para mudar nome, minutos, ordem, tirá-la do ciclo ou arquivá-la (criou por engano? "Arquivar matéria"; nada é apagado e dá para desarquivar em "Arquivadas", embaixo da lista).',
       'Matéria nova: toque nela e em "Adicionar aulas" para colar as aulas (uma por linha). Depois, em "Adicionar e organizar aulas", você cola mais aulas, junta duas ou mais e muda a ordem da fila (botão "Mudar ordem das aulas").',
       'A coluna "Termina" é uma previsão pelo seu ritmo; no começo ela muda bastante.',
     ],

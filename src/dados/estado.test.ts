@@ -913,6 +913,48 @@ describe('tirar vaga do ciclo', () => {
   });
 });
 
+describe('arquivar matéria', () => {
+  const com = () => {
+    let e = estadoVazio();
+    for (const [id, nome] of [['a', 'A'], ['b', 'B']]) {
+      e = agir(e, { tipo: 'criarMateria', nome, minutos: 60, modo: 'leitura', deConta: false });
+      e = agir(e, { tipo: 'adicionarAoCiclo', materiaId: id, minutos: 60 });
+    }
+    return e;
+  };
+  it('marca arquivada, tira as vagas do ciclo e não apaga a matéria', () => {
+    const e = com();
+    const n = agir(e, { tipo: 'arquivarMateria', materiaId: 'a' });
+    expect(n.materias.find((m) => m.id === 'a')).toMatchObject({ arquivada: true, nome: 'A' });
+    expect(n.materias).toHaveLength(2);
+    expect(n.ciclo.slots.map((s) => s.materiaId)).toEqual(['b']);
+  });
+  it('arquiva também a matéria que já estava fora do ciclo', () => {
+    const e = com();
+    const fora = agir(e, { tipo: 'tirarDoCiclo', slotId: e.ciclo.slots[0].id });
+    expect(agir(fora, { tipo: 'arquivarMateria', materiaId: 'a' }).materias[0].arquivada).toBe(true);
+  });
+  it('desarquivar volta a matéria para a lista (sem vaga no ciclo)', () => {
+    const n = agir(agir(com(), { tipo: 'arquivarMateria', materiaId: 'a' }), { tipo: 'desarquivarMateria', materiaId: 'a' });
+    expect(n.materias[0].arquivada).toBeFalsy();
+    expect(n.ciclo.slots.map((s) => s.materiaId)).toEqual(['b']);
+  });
+  it('matéria que não existe, ou já arquivada: nada muda', () => {
+    const e = com();
+    expect(agir(e, { tipo: 'arquivarMateria', materiaId: 'nada' })).toBe(e);
+    const n = agir(e, { tipo: 'arquivarMateria', materiaId: 'a' });
+    expect(agir(n, { tipo: 'arquivarMateria', materiaId: 'a' })).toBe(n);
+    expect(agir(e, { tipo: 'desarquivarMateria', materiaId: 'a' })).toBe(e);
+  });
+  it('não perde sessões nem registros', () => {
+    let e = com();
+    e = agir(e, { tipo: 'terminarEstudo', inicio: '2026-11-05T10:00:00', minutos: 20, tipos: [], encerrar: false });
+    const n = agir(e, { tipo: 'arquivarMateria', materiaId: 'a' });
+    expect(n.sessoes).toHaveLength(e.sessoes.length);
+    expect(n.registros).toEqual(e.registros);
+  });
+});
+
 describe('ajustes da prova', () => {
   it('dataProva e mostrarNotaEstimada vão no config', () => {
     const e = agir(estadoVazio(), { tipo: 'config', campos: { dataProva: '2027-05-10', mostrarNotaEstimada: true } });
