@@ -729,14 +729,17 @@ function Conta() {
   const { nuvem, agir } = useEstado();
   const [erroApagar, setErroApagar] = useState<string | null>(null);
   const apagarNuvem = async () => {
-    if (!window.confirm('Isso apaga para sempre os seus dados da nuvem. Não dá para desfazer. Continuar?')) return;
+    if (!window.confirm('Isso apaga para sempre os seus dados da nuvem e o seu cadastro de login neste app (não apaga a sua conta Google). Não dá para desfazer. O Google vai pedir para você confirmar a conta. Continuar?')) return;
     setErroApagar(null);
+    let cadastroApagado = true;
     try {
-      await nuvem.apagarNuvem();
+      ({ cadastroApagado } = await nuvem.apagarNuvem());
     } catch (e) {
-      setErroApagar(`Não deu para apagar: ${e instanceof Error ? e.message : String(e)}. Você continua conectado.`);
+      if (e instanceof Error && e.name === 'ErroIdentidade') setErroApagar('Não deu para confirmar a conta no Google. Nada foi apagado. Você continua conectado.');
+      else setErroApagar(`Não deu para apagar: ${e instanceof Error ? e.message : String(e)}. Você continua conectado.`);
       return;
     }
+    if (!cadastroApagado) window.alert('Os seus dados da nuvem foram apagados e você saiu da conta, mas o cadastro de login não foi apagado. O pedido para apagar o cadastro está explicado na Política de privacidade.');
     if (window.confirm('Apagar também os dados deste aparelho?')) agir({ tipo: 'zerarTudo' });
     else nuvem.usarLocal();
   };

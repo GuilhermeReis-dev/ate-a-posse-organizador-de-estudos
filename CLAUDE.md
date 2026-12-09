@@ -89,7 +89,7 @@ Co-Authored-By: ...
 - **O app nunca recoloca uma matéria sozinho.** Ele avisa que a matéria está numa sessão anterior à que os dados mostram e mostra a prova; quem aperta "Recolocar" é a pessoa.
 - **A sessão atual de uma matéria nunca volta para trás** ao juntar dados de dois aparelhos (`mesclarMaterias`).
 - **A aula nunca volta para Leitura sozinha.** Só a pessoa, com "Fase: Leitura".
-- **Service worker (`public/sw.js`) só roda no build** (`import.meta.env.PROD` em `src/main.tsx`), nunca no dev (5180). Mudou arquivo guardado? Trocar o número do cache (hoje `ciclo-v6`) em `sw.js` para forçar atualização. Testar sem internet só no 5181: abrir, recarregar uma vez, parar o servidor e recarregar.
+- **Service worker (`public/sw.js`) só roda no build** (`import.meta.env.PROD` em `src/main.tsx`), nunca no dev (5180). Mudou arquivo guardado? Trocar o número do cache (hoje `ciclo-v7`) em `sw.js` para forçar atualização. Testar sem internet só no 5181: abrir, recarregar uma vez, parar o servidor e recarregar.
 - **Cópia de segurança:** o arquivo baixado se chama `ate-a-posse-copia-dd-mm-aaaa.json`, mas o identificador interno dentro dele continua `ciclo-caveira` DE PROPÓSITO, para as cópias antigas abrirem. Não trocar.
 - **Só as portas 5180 e 5181.**
 - **Recursos ocultos:** não religar `src/recursosOcultos.ts` sem a pessoa pedir.

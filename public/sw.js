@@ -1,6 +1,6 @@
 // Service worker do app: deixa o app funcionar sem internet.
 // Para forçar uma atualização do que está guardado, troque o número da versão abaixo.
-const CACHE = 'ciclo-v6';
+const CACHE = 'ciclo-v7';
 
 // O que é guardado já na instalação.
 const BASICOS = [

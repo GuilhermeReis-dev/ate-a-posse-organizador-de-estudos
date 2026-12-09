@@ -26,7 +26,7 @@ Você escolhe como guardar as suas informações:
 
 Mesmo com o Firebase, o app funciona sem internet. Quando a conexão volta, ele sincroniza sozinho.
 
-Nos Ajustes, com login, o botão **"Apagar meus dados da nuvem"** apaga os seus dados na nuvem e sai da conta (a política de privacidade explica os detalhes).
+Nos Ajustes, com login, o botão **"Apagar meus dados da nuvem"** apaga os seus dados na nuvem e o seu cadastro de login neste app (não a conta Google), e sai da conta (o Google pede para confirmar a conta antes; a política de privacidade explica os detalhes).
 
 ## Antes de começar
 
@@ -55,7 +55,7 @@ Depois, abra o endereço que aparecer no terminal (`http://localhost:5180`).
 npm test
 ```
 
-Em 2026-12-08, o resultado foi **463 testes em 25 arquivos, todos passando**. Leva uns 5 segundos.
+Em 2026-12-08, o resultado foi **467 testes em 25 arquivos, todos passando**. Leva uns 5 segundos.
 
 Para rodar só os testes de uma pasta, por exemplo a de revisão:
 

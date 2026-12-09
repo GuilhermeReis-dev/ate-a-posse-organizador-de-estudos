@@ -9,7 +9,7 @@
 import { onAuthStateChanged, User } from 'firebase/auth';
 import { collection, doc, onSnapshot, serverTimestamp, setDoc, writeBatch } from 'firebase/firestore';
 import { useEffect, useRef, useState } from 'react';
-import { auth, db, sair } from './firebase';
+import { apagarCadastro, auth, confirmarIdentidade, db, sair } from './firebase';
 
 /** Partes do estado que vão para a nuvem (o cronômetro rodando fica só no aparelho). */
 export const PARTES = [
@@ -42,8 +42,12 @@ export interface Nuvem {
   usarLocal: () => void;
   /** Primeira vez: envia os dados deste aparelho para a nuvem. */
   importar: () => Promise<void>;
-  /** Apaga todas as partes da nuvem desta conta e sai da conta. Com erro, lança e NÃO sai. */
-  apagarNuvem: () => Promise<void>;
+  /**
+   * Confirma a conta no Google, apaga todas as partes da nuvem e o cadastro de login. Se a identidade não for
+   * confirmada (erro de nome `ErroIdentidade`) ou os dados não forem apagados, lança e nada muda (continua conectado).
+   * Se só o cadastro falhar, os dados já sumiram: sai da conta e devolve `cadastroApagado: false`, sem lançar.
+   */
+  apagarNuvem: () => Promise<{ cadastroApagado: boolean }>;
   erro: string | null;
 }
 
@@ -154,8 +158,15 @@ export function useNuvem<T extends Record<Parte, unknown>>(estado: T, receber: (
     setConfirmada(true);
   };
 
-  const apagarNuvem = async () => {
-    if (!usuario || !db) return;
+  const apagarNuvem = async (): Promise<{ cadastroApagado: boolean }> => {
+    if (!usuario || !db) return { cadastroApagado: false };
+    try {
+      await confirmarIdentidade();
+    } catch {
+      const e = new Error('Não deu para confirmar a conta no Google.');
+      e.name = 'ErroIdentidade';
+      throw e;
+    }
     envioParado.current = true;
     try {
       const lote = writeBatch(db);
@@ -165,8 +176,14 @@ export function useNuvem<T extends Record<Parte, unknown>>(estado: T, receber: (
       envioParado.current = false;
       throw e;
     }
-    // Segue parado: o aparelho sai da conta e nada mais é enviado. Um novo login recomeça tudo.
-    await sair();
+    // Segue parado: nada mais é enviado. Um novo login recomeça tudo.
+    try {
+      await apagarCadastro(); // apagar o usuário já encerra a sessão
+      return { cadastroApagado: true };
+    } catch {
+      await sair();
+      return { cadastroApagado: false };
+    }
   };
 
   const usarLocal = () => {

@@ -3,7 +3,7 @@
 // Firestore com cache no aparelho: funciona sem internet e sincroniza quando a conexão volta.
 
 import { initializeApp } from 'firebase/app';
-import { Auth, getAuth, GoogleAuthProvider, signInWithPopup, signOut } from 'firebase/auth';
+import { Auth, deleteUser, getAuth, GoogleAuthProvider, reauthenticateWithPopup, signInWithPopup, signOut } from 'firebase/auth';
 import { Firestore, initializeFirestore, persistentLocalCache, persistentMultipleTabManager } from 'firebase/firestore';
 
 export const firebaseConfigurado = Boolean(import.meta.env.VITE_FB_API_KEY && import.meta.env.VITE_FB_PROJECT_ID);
@@ -37,4 +37,15 @@ export const entrarComGoogle = async () => {
 export const sair = async () => {
   if (!auth) return;
   return signOut(auth);
+};
+
+/** Pede ao Google para confirmar a conta de novo (janela). Lança se falhar ou se a pessoa fechar a janela. */
+export const confirmarIdentidade = async () => {
+  if (!auth || !auth.currentUser) throw new Error(SEM_FIREBASE);
+  await reauthenticateWithPopup(auth.currentUser, new GoogleAuthProvider());
+};
+/** Apaga o cadastro de login (Firebase Authentication) deste app. Já encerra a sessão. */
+export const apagarCadastro = async () => {
+  if (!auth || !auth.currentUser) throw new Error(SEM_FIREBASE);
+  await deleteUser(auth.currentUser);
 };
