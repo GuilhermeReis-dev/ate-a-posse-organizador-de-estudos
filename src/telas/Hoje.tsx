@@ -209,9 +209,10 @@ export function Hoje({ irParaRevisao, chegouLink }: { irParaRevisao?: (materiaId
           </div>
         )}
         <div className="controles">
-          <button className="btn primario" onClick={() => setCronometro(true)}>Estudar</button>
+          <button className="btn primario" onClick={() => setCronometro(true)} title="Abre o cronômetro para marcar o tempo de estudo desta matéria">Estudar</button>
           <button className="btn" onClick={() => setTrocando(true)}>Trocar matéria</button>
         </div>
+        <p className="vazio">Estudar abre o cronômetro e conta o tempo. Não muda a aula nem a sessão.</p>
         {estado.substituicao && <AvisoSubstituicao />}
         {estado.config.testeSubstituir && !estado.substituicao && (
           <div className="controles"><button className="btn btn-teste" onClick={() => setSubstituindo(true)}>Substituir matéria (teste)</button></div>
@@ -276,6 +277,7 @@ export function Hoje({ irParaRevisao, chegouLink }: { irParaRevisao?: (materiaId
                 {prox.aulaNova
                   ? prox.revisoes.length ? 'As questões (Grupo A) e as revisões aparecem quando terminar a teoria.' : 'As questões (Grupo A) aparecem quando terminar a teoria.'
                   : 'As revisões aparecem ao começar a sessão.'}
+                {' '}{prox.aulaNova ? 'Este botão só abre a sessão (sem cronômetro); o tempo você marca em Estudar.' : 'Este botão só abre a sessão (sem cronômetro).'}
               </p>
               <div className="tarefa-acoes">
                 <div className="botoes-tec">{prox.aulaNova?.fonteA !== 'site' && <BotaoNotes a={prox.aulaNova ?? undefined} materiaId={materia.id} />}</div>
