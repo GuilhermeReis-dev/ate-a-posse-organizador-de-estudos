@@ -70,14 +70,11 @@ export const AJUDA_DA_TELA: Record<TelaComAjuda, { titulo: string; passos: strin
 };
 
 export const PRIMEIROS_PASSOS: string[] = [
-  'Abra a aba Matérias e toque em "Nova matéria". Escreva o nome, os minutos por sessão e escolha como você estuda: "Lendo aulas" (fila de aulas, com revisões) ou "Guerrilha" (assuntos soltos). Marque "Matéria de conta" se ela for de cálculo: nela, se sobrar pouco tempo na sessão, ele conta como concluído no dia seguinte.',
-  'Nas matérias "Lendo aulas": toque na matéria e em "Adicionar aulas" (depois o botão se chama "Adicionar e organizar aulas"). Cole as aulas, uma por linha, na ordem em que vai estudar. Se duas aulas formam uma só, marque as duas e toque em "Juntar".',
-  'Monte o ciclo: toda matéria nova já entra no fim dele. Para mudar a ordem, toque em "Mudar ordem do ciclo". O ciclo é a sequência de blocos que o app repete.',
-  'Para matérias em guerrilha, abra a aba Guerrilha e toque em "+ Adicionar assunto". Cada assunto pode ter incidência (o % que ele cai) e base de questões.',
-  'Se quiser, ponha a data da prova nos Ajustes (ícone do perfil, no topo). O Hoje passa a contar os dias que faltam.',
-  'Estude pelo Hoje: ele mostra a matéria da vez. Leia a teoria, faça as questões e registre quantas fez e quantas acertou. Depois do bloco, o ciclo avança sozinho.',
-  'A revisão de 4 grupos cuida do resto: depois da aula (grupo A), as questões voltam nas sessões seguintes (grupos B, C e D). O Hoje e a aba Revisão mostram o que está pendente.',
-  'Use o cronômetro para marcar o tempo do bloco. Ele avisa no fim e, ao fechar, o app registra o tempo sozinho.',
+  'Na aba Matérias, toque em "Nova matéria": nome, minutos por sessão e como você estuda ("Lendo aulas" ou "Guerrilha").',
+  'Toque na matéria e em "Adicionar aulas": cole as aulas, uma por linha, na ordem em que vai estudar.',
+  'Se quiser, ponha a data da prova nos Ajustes (ícone do perfil, no topo).',
+  'Estude pelo Hoje: ele mostra a matéria da vez. O "i" de cada tela explica o resto.',
+  'Para usar como aplicativo, instale pelo menu do navegador ("Instalar app" ou "Adicionar à tela inicial").',
 ];
 
 export const TUTORIAL_NOTA_ESTIMADA: string[] = [

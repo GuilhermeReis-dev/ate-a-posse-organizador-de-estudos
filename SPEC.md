@@ -170,7 +170,7 @@ Visual em `src/tema.css`. Toda cor nova vai como variável nos três temas. Tem 
 
 ### 5.1 Hoje
 
-**App vazio:** sem matérias, o Hoje mostra a mensagem "Cadastre suas matérias na aba Matérias" e o cartão **Primeiros passos** (o passo a passo para começar: criar matérias, colar as aulas, montar o ciclo, ajustar a data da prova). O mesmo "Primeiros passos" fica sempre disponível nos Ajustes.
+**App vazio:** sem matérias, o Hoje mostra a mensagem "Cadastre suas matérias na aba Matérias" e o cartão **Primeiros passos** (5 passos curtos: criar matéria, colar as aulas, data da prova, estudar pelo Hoje, instalar o app). O mesmo "Primeiros passos" fica sempre disponível nos Ajustes.
 
 **Data da prova:** com a data cadastrada nos Ajustes, o Hoje mostra "Faltam N dias para a prova".
 
