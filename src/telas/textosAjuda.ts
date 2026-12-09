@@ -28,6 +28,7 @@ export const AJUDA_DA_TELA: Record<TelaComAjuda, { titulo: string; passos: strin
     passos: [
       'Cada aula tem 4 grupos de questões: A, B, C e D. O A é logo depois da aula; os outros voltam nas sessões seguintes.',
       'Escolha a matéria no alto. A tabela mostra o que já foi feito e o que falta.',
+      'O Grupo A só conta como feito com no mínimo 15 questões. Com menos, o percentual de acerto engana (poucas questões não mostram o quanto você fixou). Enquanto não chegar em 15, o cartão mostra "faltam N" e você pode somar mais questões depois.',
       'Toque numa célula para lançar quantas questões fez e quantas acertou. Tocar de novo permite anular ou desfazer.',
       'As cores mostram seu percentual de acerto comparado com a meta.',
     ],

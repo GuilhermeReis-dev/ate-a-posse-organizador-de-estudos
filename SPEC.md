@@ -93,7 +93,7 @@ Quem calcula "B da aula 06 = aula 05" erra, porque a fila não está na ordem do
 - **pulado** — só registros 0 e 0.
 - **parcial** — continua pendente, com os números somados, em três casos:
   - faltam partes obrigatórias;
-  - **Grupo A abaixo de 15 questões**: mostra "faltam N". A pessoa pode "Encerrar o Grupo A" quando não há questão suficiente;
+  - **Grupo A abaixo de 15 questões**: mostra "faltam N". A pessoa pode "Encerrar o Grupo A" quando não há questão suficiente; O cartão explica o porquê do mínimo (poucas questões fazem o percentual enganar); a ajuda da Revisão também.
   - **"Ainda não concluir"** no último registro: fica "em andamento" até registrar sem a opção ou "Concluir agora".
 - **pendente** — já venceu (`vence <= sessaoAtual`) e não tem registro. Na tela, só a próxima da sequência fica destacada ("próximo").
 - **futuro** — ainda não venceu.

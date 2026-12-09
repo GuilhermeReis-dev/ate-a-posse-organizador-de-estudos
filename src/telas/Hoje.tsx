@@ -486,7 +486,7 @@ function Tarefa({ c, materiaId, onRegistrar, parei }: { c: Celula; materiaId: st
         {fonte === 'site' && !temLink && <span className="chip aviso">Sem caderno</span>}
         <ChipIncidencia a={a} />
         {c.status === 'parcial' && c.faltam.length > 0 && <span className="chip aviso">falta: {c.faltam.join(', ')}</span>}
-        {c.faltamQuestoes !== undefined && <span className="chip aviso">{c.feitas} de {MINIMO_QUESTOES_A} questões · faltam {c.faltamQuestoes}</span>}
+        {c.faltamQuestoes !== undefined && <span className="chip aviso" title={`O Grupo A só conta como feito com ${MINIMO_QUESTOES_A} questões: é a amostra mínima para a revisão mostrar o quanto você realmente fixou.`}>{c.feitas} de {MINIMO_QUESTOES_A} questões · faltam {c.faltamQuestoes}</span>}
         {c.emAndamento && <span className="chip aviso">em andamento · {c.acertos}/{c.feitas}</span>}
       </p>
       {parei}
@@ -545,7 +545,7 @@ function FormRegistro({ m, c, onSalvar, onFechar }: {
         )}
         {acertos !== '' && a > f && <p className="aviso-baixa">Acertos não pode ser maior que feitas.</p>}
         {c.faltamQuestoes !== undefined && (
-          <p className="vazio">Já tem {c.feitas} de {MINIMO_QUESTOES_A} questões no Grupo A. Faltam {c.faltamQuestoes}.</p>
+          <p className="vazio">Já tem {c.feitas} de {MINIMO_QUESTOES_A} questões no Grupo A. Faltam {c.faltamQuestoes}. Dica: o mínimo de {MINIMO_QUESTOES_A} existe porque, com poucas questões, o percentual de acerto engana.</p>
         )}
         {c.emAndamento && <p className="vazio">Em andamento: já tem {c.acertos}/{c.feitas}. Salvar sem marcar abaixo conclui.</p>}
         <label className="chave">
