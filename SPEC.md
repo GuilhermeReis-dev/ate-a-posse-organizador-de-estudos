@@ -127,6 +127,8 @@ Na tela aparece como a linha **"Etapa · Aula 08 · Lendo a teoria"**, com os pa
 
 **A aula nunca volta para Leitura sozinha:** registro de aula salvo sem "terminei" não muda a fase de uma aula que já estava em Questões. Para voltar de propósito, a pessoa usa "Fase: Leitura" no Hoje.
 
+**Aula nova começa em Leitura:** matéria que ainda não abriu nenhuma sessão (sessão 0, sem fase anotada) aparece com "Fase: Leitura" marcada, não Questões.
+
 ### 3.6 Reordenar
 
 Só a parte da fila ainda NÃO estudada pode mudar de ordem (`reordenarFuturo`). Reordenar o passado mudaria as revisões já feitas: o motor recusa.

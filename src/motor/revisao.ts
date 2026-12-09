@@ -205,7 +205,10 @@ export function teoriaFinalizada(m: Materia, registros: RegistroQuestoes[]): boo
 
 /** Lendo a teoria da aula atual: as questões e revisões da sessão atual esperam. */
 export function emLeitura(m: Materia, registros: RegistroQuestoes[]): boolean {
-  return m.modo !== 'guerrilha' && m.ondeParei?.fase === 'leitura' && !teoriaFinalizada(m, registros);
+  if (m.modo === 'guerrilha') return false;
+  // Matéria que ainda não abriu nenhuma sessão (aula nova): começa em Leitura, não em Questões.
+  if (m.sessaoAtual === 0 && !m.ondeParei?.fase) return true;
+  return m.ondeParei?.fase === 'leitura' && !teoriaFinalizada(m, registros);
 }
 
 /**

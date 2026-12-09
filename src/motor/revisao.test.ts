@@ -452,6 +452,13 @@ describe('próximo passo: uma regra só para o Hoje, o fim do bloco e a Revisão
     expect(passos(lendo)).toEqual(['A 07', 'B 06']);
   });
 
+  it('aula nova (matéria sem nenhuma sessão aberta) começa em Leitura, não em Questões', () => {
+    const nova = { ...m, sessaoAtual: 0, ondeParei: undefined };
+    expect(emLeitura(nova, [])).toBe(true);
+    expect(emLeitura({ ...nova, ondeParei: { aulaId: '01', fase: 'questoes' as const, data: '2026-11-05' } }, [])).toBe(false);
+    expect(emLeitura({ ...nova, modo: 'guerrilha' as const }, [])).toBe(false);
+  });
+
   it('Grupo A da aula atual feito, nulo ou começado encerra a leitura', () => {
     const lendo = { ...m, ondeParei: { aulaId: '07', fase: 'leitura' as const, data: '2026-11-05' } };
     expect(teoriaFinalizada(lendo, dados.registros)).toBe(false);
