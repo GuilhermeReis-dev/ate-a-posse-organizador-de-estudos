@@ -12,6 +12,7 @@ import { atrasoDaMateria } from './motor/atraso';
 import { rotuloItem } from './motor/revisao';
 import { NOME_APP_INICIO, NOME_APP_FIM } from './nomeApp';
 import { Ajuda } from './telas/Ajuda';
+import { useJanelasAcessiveis } from './telas/janelasAcessiveis';
 
 const ABAS = [
   { id: 'hoje', nome: 'Hoje', Tela: Hoje },
@@ -24,6 +25,7 @@ const ABAS = [
 // Ajustes não é aba (26/11/2026): abre pelo ícone de perfil no topo, numa janela por cima (JanelaPerfil).
 
 export function App() {
+  useJanelasAcessiveis();
   const [aba, setAba] = useState<(typeof ABAS)[number]['id']>('hoje');
   // Matéria que o fim do bloco pediu para abrir na Revisão ("Registrar alguma revisão? Sim").
   const [revisaoDe, setRevisaoDe] = useState<{ id: string; vez: number }>();
