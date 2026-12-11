@@ -253,9 +253,11 @@ export function Cronometro({ blocos, som, voz, tema = 'caveira', onSessao, onFec
   const pararESalvar = () => {
     const inicioDoBloco = done > 0 ? plano.marks[done - 1] : 0;
     const minutos = Math.floor((decorrido - inicioDoBloco) / 60000);
+    if (minutos < 1 && estado !== 'done' && !window.confirm('Menos de 1 minuto estudado: esse tempo NÃO será salvo. Parar mesmo assim?')) return;
     if (minutos > 0 && estado !== 'done') {
       onSessao({ inicio: s.inicioBloco, minutos, encerrar: false, tipo: s.blocos[atual].tipo });
       aRegistrar.current.push({ bloco: s.blocos[atual], minutos, inicio: s.inicioBloco });
+      window.alert(`Salvo: ${minutos} min de ${s.blocos[atual].rotulo}.`);
     }
     pedirRegistro();
     gravar(null);
