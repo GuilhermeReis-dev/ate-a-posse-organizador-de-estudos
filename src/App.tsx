@@ -40,7 +40,7 @@ export function App() {
           <Portao>
             <div hidden={aba !== 'hoje'}>
               <Ajuda tela="hoje" />
-              <Hoje irParaRevisao={(id) => { setRevisaoDe((x) => ({ id, vez: (x?.vez ?? 0) + 1 })); setAba('revisao'); }} chegouLink={() => setAba('hoje')} />
+              <Hoje irParaRevisao={(id) => { setRevisaoDe((x) => ({ id, vez: (x?.vez ?? 0) + 1 })); setAba('revisao'); }} chegouLink={() => setAba('hoje')} irParaMaterias={() => { setRevisaoDe(undefined); setAba('materias'); }} />
             </div>
             {aba !== 'hoje' && <Ajuda tela={aba} />}
             {aba === 'revisao' ? <Revisao key={revisaoDe?.vez} materiaInicial={revisaoDe?.id} /> : aba !== 'hoje' && <Tela />}

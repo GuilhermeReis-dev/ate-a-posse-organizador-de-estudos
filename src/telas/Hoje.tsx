@@ -32,7 +32,7 @@ import { etapaDaMateria } from '../motor/etapa';
 import { EtapaLinha } from './EtapaLinha';
 
 
-export function Hoje({ irParaRevisao, chegouLink }: { irParaRevisao?: (materiaId: string) => void; chegouLink?: () => void } = {}) {
+export function Hoje({ irParaRevisao, chegouLink, irParaMaterias }: { irParaRevisao?: (materiaId: string) => void; chegouLink?: () => void; irParaMaterias?: () => void } = {}) {
   const { estado, agir } = useEstado();
   // Abre sozinho se ficou um cronômetro em andamento (app recarregado ou fechado sem querer).
   const [cronometro, setCronometro] = useState(() => {
@@ -82,6 +82,7 @@ export function Hoje({ irParaRevisao, chegouLink }: { irParaRevisao?: (materiaId
       <div className="tela tela-hoje">
         {textoProva && <p className="vazio faixa-prova">{textoProva}</p>}
         <p className="vazio">Cadastre suas matérias na aba Matérias.</p>
+        {irParaMaterias && <button className="btn primario" onClick={irParaMaterias}>Ir para Matérias</button>}
         <PrimeirosPassos aberto />
       </div>
     );
