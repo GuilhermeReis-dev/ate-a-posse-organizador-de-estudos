@@ -96,6 +96,11 @@ button, input, select { font: inherit; }
   color: var(--bone-dim); font-size: 14px; white-space: nowrap; cursor: pointer;
 }
 .abas button[aria-current="page"] { background: var(--blood); color: var(--bone); }
+/* Celular: as 6 abas dividem a largura e cabem sem rolar */
+@media (max-width: 520px) {
+  .abas { gap: 0; padding-left: 2px; padding-right: 2px; }
+  .abas button { flex: 1 0 auto; padding-left: 2px; padding-right: 2px; font-size: clamp(10px, 3vw, 14px); letter-spacing: 0; }
+}
 
 .tela { display: grid; gap: 14px; }
 
