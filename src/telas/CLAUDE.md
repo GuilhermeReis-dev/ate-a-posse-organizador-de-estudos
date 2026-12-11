@@ -37,6 +37,7 @@ Mostra o que o motor calcula e chama as ações de `src/dados/estado.tsx`. Nenhu
 - **Nenhuma tela guarda matéria, aula ou prova escrita no código:** tudo vem do estado.
 - **Três temas** (Leve = padrão, Noite, Caveira), escolhidos por aparelho. Toda cor nova é variável CSS definida nos três. Conferir as telas nos três.
 - **Tem que ficar bom** em celular dobrável fechado (estreito) e aberto (quase quadrado), no tablet deitado e no PC.
+- **Cronômetro no celular:** a linha de botões (Iniciar, Parar e salvar) fica grudada no pé da tela (`position: sticky` em `tema.css`), para o Iniciar aparecer sem rolar.
 - **Hoje no PC sem barra de rolagem dentro das colunas.** Não voltar a dar altura fixa às colunas: com o cronômetro aberto, quem encolhe é a caveira (`tema.css`, bloco "PC com o cronômetro aberto"). Conferir com letra Média numa tela de 1048×863 e com o zoom do Chrome baixo.
 - **Aula de baixa prioridade** = faixa laranja pastel `rgb(255, 219, 178)`, só cor, sem texto.
 - **Aula sem % (`incidencia: null`) mostra "sem dado"** no chip do Hoje, na Revisão ("- sem dado"), na lista de aulas e na ficha. Nunca mostrar 0% para aula sem dado.
