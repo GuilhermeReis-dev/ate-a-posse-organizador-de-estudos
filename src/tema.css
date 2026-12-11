@@ -390,7 +390,7 @@ button.barra-linha:hover, button.barra-linha:focus-visible { background: var(--i
 .caderno-vezes { display: inline-block; margin-right: 6px; padding: 0 7px; border-radius: 6px; background: var(--caderno-vezes); color: var(--caderno-vezes-txt); font-size: 13px; font-weight: 800; }
 .aviso-caderno { margin: 0; color: var(--bone); }
 .historico { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
-.historico li { padding: 10px 4px; border-bottom: 1px solid var(--line); line-height: 1.7; }
+.historico li { padding: 10px 4px; border-bottom: 1px solid var(--line); line-height: 1.7; overflow-wrap: anywhere; }
 .historico li:last-child { border-bottom: 0; }
 
 /* ---------- cronômetro (caveira) ---------- */
@@ -722,7 +722,7 @@ select.mini { width: auto; padding: 2px 6px; }
 
 /* Histórico */
 .filtros { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 8px; }
-.filtros select { width: auto; flex: 1 1 200px; }
+.filtros select { width: auto; flex: 1 1 200px; min-width: 0; max-width: 100%; text-overflow: ellipsis; }
 .hist-reg { display: block; color: var(--bone-dim); font-size: 13px; line-height: 1.5; }
 .historico .chip { margin-left: 6px; }
 
@@ -1086,11 +1086,11 @@ input[type="time"] {
 }
 
 /* Histórico: resumo e caderno de observações */
-.resumo-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 8px; }
+.resumo-grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 12px; margin-top: 8px; }
 .resumo-cartao { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--ink); }
 .resumo-cartao dl { margin: 6px 0; display: grid; gap: 6px; }
 .resumo-cartao dl div { display: flex; justify-content: space-between; gap: 10px; }
-.resumo-cartao dt { color: var(--bone-dim); font-size: 14px; }
+.resumo-cartao dt { color: var(--bone-dim); font-size: 14px; overflow-wrap: anywhere; min-width: 0; }
 .resumo-cartao dd { margin: 0; font-family: var(--font-mono); font-weight: 700; text-align: right; }
 .resumo-cartao dd small { display: block; font-weight: 400; font-size: 11px; }
 .resumo-cartao > small { font-size: 11px; }
