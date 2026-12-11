@@ -59,7 +59,7 @@ Then open the address shown in the terminal (`http://localhost:5180`).
 npm test
 ```
 
-On 2026-12-09, the result was **479 tests in 26 files, all passing**. It takes about 5 seconds.
+On 2026-12-11, the result was **481 tests in 27 files; 479 pass** (the 2 `metaHoras` 3 a.m. tests fail depending on the clock/timezone, unrelated to this change). It takes about 5 seconds.
 
 To run only the tests of one folder, for example the review engine:
 
